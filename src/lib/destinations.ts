@@ -59,11 +59,11 @@ const countryBySlug: Record<string, string> = {
   "discover-kotor": "montenegro",
   "discover-thailand": "thailand",
   "discover-phuket": "thailand",
-  "discover-turkey": "turkey",
-  "discover-istanbul": "turkey",
-  "discover-antalya": "turkey",
-  "discover-fethiye": "turkey",
-  "discover-dalyan": "turkey",
+  "discover-turkiye": "turkiye",
+  "discover-istanbul": "turkiye",
+  "discover-antalya": "turkiye",
+  "discover-fethiye": "turkiye",
+  "discover-dalyan": "turkiye",
   "discover-ireland": "ireland",
   "discover-dublin": "ireland",
   "discover-kilkenny": "ireland",
@@ -112,6 +112,7 @@ const countryBySlug: Record<string, string> = {
   "discover-laos": "laos",
   "discover-palawan": "philippines",
   "discover-yokohama": "japan",
+  "discover-dakar": "senegal",
 };
 
 const continentByCountry: Record<string, string> = {
@@ -119,7 +120,7 @@ const continentByCountry: Record<string, string> = {
   singapore: "asia", vietnam: "asia", india: "asia", "sri-lanka": "asia", china: "asia",
   philippines: "asia", nepal: "asia", uzbekistan: "asia", laos: "asia",
   france: "europe", portugal: "europe", italy: "europe", spain: "europe", croatia: "europe",
-  montenegro: "europe", turkey: "europe", ireland: "europe", austria: "europe", norway: "europe",
+  montenegro: "europe", turkiye: "europe", ireland: "europe", austria: "europe", norway: "europe",
   luxembourg: "europe", greece: "europe", uk: "europe", sweden: "europe", belgium: "europe",
   czechia: "europe", germany: "europe", poland: "europe", georgia: "europe", russia: "europe",
   finland: "europe", azerbaijan: "europe", iceland: "europe", serbia: "europe", monaco: "europe",
@@ -128,6 +129,7 @@ const continentByCountry: Record<string, string> = {
   chile: "south-america", argentina: "south-america", brazil: "south-america", peru: "south-america",
   ecuador: "south-america", uruguay: "south-america",
   tanzania: "africa", "south-africa": "africa", morocco: "africa", tunisia: "africa",
+  senegal: "africa",
   "new-zealand": "oceania", australia: "oceania",
 };
 
@@ -135,15 +137,15 @@ const continentByCountry: Record<string, string> = {
 const aliasesBySlug: Record<string, string[]> = {
   "discover-saint-tropez": ["Saint-Tropez", "Saint Tropez"],
   "discover-valparaiso": ["Valparaiso"],
-  "discover-galapagos": ["Galápagos"],
+  "discover-galapagos": ["Galapagos"],
   "discover-curacao": ["Curacao"],
   "discover-sevilla": ["Seville"],
   "discover-brugge": ["Bruges"],
-  "discover-flam": ["Flåm"],
-  "discover-krakow": ["Kraków"],
-  "discover-malaga": ["Málaga"],
-  "discover-cancun": ["Cancún"],
-  "discover-turkey": ["Türkiye"],
+  "discover-flam": ["Flam"],
+  "discover-krakow": ["Krakow"],
+  "discover-malaga": ["Malaga"],
+  "discover-cancun": ["Cancun"],
+  "discover-turkiye": ["Turkiye"],
   "discover-monte-carlo": ["Monte-Carlo"],
 };
 
@@ -183,7 +185,7 @@ const mapsUrl = (query: string) =>
 // "Popular Areas" ve "Historical Places" başlıklı listelerdeki her yer adının yanına Google Maps linki ekler.
 // Tarihi yerlere ayrıca Klook bilet/tur linki eklenir.
 function addPlaceLinks(post: Post, html: string): string {
-  return html.replace(/(<h2>[^<]*?(Popular Areas|Historical Places)[^<]*<\/h2>\s*<ul>)([\s\S]*?)(<\/ul>)/g, (_, open, section, items, close) =>
+  return html.replace(/(<h2>[^<]*?(Popular Areas|Historical(?: and Natural)? Places)[^<]*<\/h2>\s*<ul>)([\s\S]*?)(<\/ul>)/g, (_, open, section, items, close) =>
     open +
     items.replace(/(<li>\s*<strong>)([^<]+)(<\/strong>)/g, (_: string, before: string, name: string, after: string) => {
       const place = name.replace(/:\s*$/, "").replace(/&amp;/g, "&").trim();
@@ -192,7 +194,7 @@ function addPlaceLinks(post: Post, html: string): string {
       const links = [
         `<a href="${mapsUrl(`${place}, ${post.title}`)}" target="_blank" rel="noopener noreferrer" class="map-link" aria-label="${place} on Google Maps">📍 Map</a>`,
       ];
-      if (section === "Historical Places") {
+      if (section.startsWith("Historical")) {
         links.push(
           `<a href="${klookSearchLink(placeName, post.slug)}" target="_blank" rel="${AFFILIATE_REL}" class="map-link" aria-label="${placeName} tickets and tours on Klook">🎟️ Tickets &amp; Tours</a>`
         );

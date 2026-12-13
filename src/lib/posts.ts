@@ -125,7 +125,7 @@ export const posts = [
         <h2>What Are the Most Popular Areas to Visit in Mexico?</h2>
         <ul>
           <li><strong>Mexico City:</strong> The capital blends colonial architecture, vibrant street life, and world-class museums like the National Museum of Anthropology.</li>
-          <li><strong>Cancún:</strong> Known for its beautiful beaches, luxurious resorts, and nightlife on the Yucatan Peninsula.</li>
+          <li><strong>Cancun:</strong> Known for its beautiful beaches, luxurious resorts, and nightlife on the Yucatan Peninsula.</li>
           <li><strong>Guadalajara:</strong> The birthplace of mariachi music and tequila, full of cultural events and historic buildings.</li>
           <li><strong>Oaxaca:</strong> A city rich in indigenous culture, colorful markets, and traditional crafts.</li>
           <li><strong>San Miguel de Allende:</strong> A UNESCO World Heritage Site with charming colonial streets and art galleries.</li>
@@ -153,7 +153,7 @@ export const posts = [
         <h2>What Are the Best Historical Places to Visit in Mexico?</h2>
         <ul>
           <li><strong>Teotihuacan:</strong> Home to the massive Pyramids of the Sun and Moon, built before the Aztecs.</li>
-          <li><strong>Chichén Itza:</strong> A UNESCO World Heritage Site and one of the New Seven Wonders of the World, showcasing Mayan architecture.</li>
+          <li><strong>Chichen Itza:</strong> A UNESCO World Heritage Site and one of the New Seven Wonders of the World, showcasing Mayan architecture.</li>
           <li><strong>Templo Mayor:</strong> The ruins of a major Aztec temple in the heart of Mexico City.</li>
           <li><strong>Monte Alban:</strong> Ancient Zapotec city located near Oaxaca with panoramic views and stone carvings.</li>
           <li><strong>Palacio de Bellas Artes:</strong> A cultural icon of Mexico City that hosts art exhibits and performances.</li>
@@ -178,19 +178,19 @@ export const posts = [
     
         <h2>What Are the Most Popular Areas to Visit in Paris?</h2>
         <ul>
-          <li><strong>Champs-Élysées:</strong> A world-famous avenue lined with theaters, cafés, and luxury shops, leading to the Arc de Triomphe.</li>
-          <li><strong>Montmartre:</strong> A bohemian neighborhood known for the Sacré-Cœur Basilica and its artistic history.</li>
+          <li><strong>Champs-Elysees:</strong> A world-famous avenue lined with theaters, cafes, and luxury shops, leading to the Arc de Triomphe.</li>
+          <li><strong>Montmartre:</strong> A bohemian neighborhood known for the Sacre-Coeur Basilica and its artistic history.</li>
           <li><strong>Le Marais:</strong> A trendy area full of boutiques, art galleries, and historic mansions.</li>
           <li><strong>Latin Quarter:</strong> A lively district with narrow streets, student life, and classic Parisian charm.</li>
-          <li><strong>Saint-Germain-des-Prés:</strong> Known for its intellectual and literary heritage, cozy cafés, and chic boutiques.</li>
-          <li><strong>La Défense:</strong> The modern business district, filled with skyscrapers and futuristic architecture.</li>
+          <li><strong>Saint-Germain-des-Pres:</strong> Known for its intellectual and literary heritage, cozy cafes, and chic boutiques.</li>
+          <li><strong>La Defense:</strong> The modern business district, filled with skyscrapers and futuristic architecture.</li>
         </ul>
     
         <h2>What Are the Best Products to Buy in Paris?</h2>
         <ul>
           <li><strong>French Perfume:</strong> Paris is the heart of luxury fragrance with iconic brands like Chanel, Dior, and Guerlain.</li>
           <li><strong>Fashion and Couture:</strong> Home to global fashion houses, Paris offers haute couture and stylish streetwear.</li>
-          <li><strong>Macarons:</strong> Colorful and delicate pastries available at famous patisseries like Ladurée and Pierre Hermé.</li>
+          <li><strong>Macarons:</strong> Colorful and delicate pastries available at famous patisseries like Laduree and Pierre Herme.</li>
           <li><strong>French Wine and Champagne:</strong> Widely sold in Paris from every region of France, perfect for gifts or personal enjoyment.</li>
           <li><strong>Art Prints and Books:</strong> Montmartre and Shakespeare & Co. are perfect places for unique art and literature finds.</li>
         </ul>
@@ -200,7 +200,7 @@ export const posts = [
           <li><strong>Croissant:</strong> A buttery, flaky pastry that defines the Parisian breakfast.</li>
           <li><strong>Escargots:</strong> Snails cooked with garlic and parsley butter — a delicacy of French cuisine.</li>
           <li><strong>Coq au Vin:</strong> A hearty dish made with chicken braised in wine, mushrooms, and onions.</li>
-          <li><strong>Crêpes:</strong> Thin pancakes filled with sweet or savory ingredients, sold in cafés and street stands alike.</li>
+          <li><strong>Crepes:</strong> Thin pancakes filled with sweet or savory ingredients, sold in cafes and street stands alike.</li>
           <li><strong>French Cheese:</strong> From Brie to Roquefort, Paris is heaven for cheese lovers, best enjoyed with a baguette and wine.</li>
         </ul>
     
@@ -210,7 +210,7 @@ export const posts = [
           <li><strong>Notre-Dame Cathedral:</strong> A masterpiece of Gothic architecture with a history dating back to the 12th century.</li>
           <li><strong>Louvre Museum:</strong> The world's largest art museum, home to the Mona Lisa and countless masterpieces.</li>
           <li><strong>Palace of Versailles:</strong> Just outside Paris, this former royal residence boasts stunning gardens and opulent halls.</li>
-          <li><strong>Panthéon:</strong> A neoclassical monument housing the remains of famous French figures like Voltaire and Marie Curie.</li>
+          <li><strong>Pantheon:</strong> A neoclassical monument housing the remains of famous French figures like Voltaire and Marie Curie.</li>
         </ul>
     
         <hr/>
@@ -226,14 +226,14 @@ export const posts = [
     summary:
       "Puerto Vallarta, located on Mexico’s Pacific coast, is a charming beach town known for its stunning sunsets, vibrant local culture, delicious cuisine, and rich history. Whether you're strolling through cobblestone streets or relaxing on golden beaches, this coastal gem offers something for every kind of traveler. Discover the top areas, products, foods, and historical sites in Puerto Vallarta.",
     metaDescription:
-      "Puerto Vallarta travel guide: best beaches, the Malecón, local food and culture tips for Mexico's charming Pacific coast beach town.",
+      "Puerto Vallarta travel guide: best beaches, the Malecon, local food and culture tips for Mexico's charming Pacific coast beach town.",
     content: `
         <p>Puerto Vallarta, located on Mexico’s Pacific coast, is a charming beach town known for its stunning sunsets, vibrant local culture, delicious cuisine, and rich history. Whether you're strolling through cobblestone streets or relaxing on golden beaches, this coastal gem offers something for every kind of traveler. Discover the top areas, products, foods, and historical sites in Puerto Vallarta.</p>
     
         <h2>What Are the Most Popular Areas to Visit in Puerto Vallarta?</h2>
         <ul>
           <li><strong>Zona Romantica (Romantic Zone):</strong> A lively neighborhood with colorful buildings, beach bars, LGBTQ+ friendly venues, and charming boutiques.</li>
-          <li><strong>Malecón:</strong> A scenic oceanfront boardwalk lined with sculptures, shops, street performers, and restaurants.</li>
+          <li><strong>Malecon:</strong> A scenic oceanfront boardwalk lined with sculptures, shops, street performers, and restaurants.</li>
           <li><strong>Marina Vallarta:</strong> A luxurious area with upscale hotels, yachts, golf courses, and fine dining.</li>
           <li><strong>Conchas Chinas:</strong> A quiet, upscale residential area known for beautiful beaches and oceanfront villas.</li>
           <li><strong>Centro (Downtown):</strong> The heart of the city, full of colonial architecture, churches, and local markets.</li>
@@ -250,7 +250,7 @@ export const posts = [
     
         <h2>What Are the Must-Try Foods in Puerto Vallarta?</h2>
         <ul>
-          <li><strong>Birria Tacos:</strong> A savory, spicy stew meat taco, often served with consommé for dipping.</li>
+          <li><strong>Birria Tacos:</strong> A savory, spicy stew meat taco, often served with consomme for dipping.</li>
           <li><strong>Mariscos (Seafood):</strong> Ceviche, shrimp tacos, and grilled fish are staples of the coastal cuisine.</li>
           <li><strong>Tamal de Elote:</strong> A sweet corn tamale, usually eaten as a snack or dessert.</li>
           <li><strong>Tuba Drink:</strong> A traditional drink made from fermented coconut sap, served over ice with nuts and fruit.</li>
@@ -259,7 +259,7 @@ export const posts = [
     
         <h2>What Are the Best Historical Places to Visit in Puerto Vallarta?</h2>
         <ul>
-          <li><strong>Parroquia de Nuestra Señora de Guadalupe:</strong> The iconic crown-topped church and the spiritual heart of Puerto Vallarta.</li>
+          <li><strong>Parroquia de Nuestra Senora de Guadalupe:</strong> The iconic crown-topped church and the spiritual heart of Puerto Vallarta.</li>
           <li><strong>Isla Cuale:</strong> A small island in the middle of the Cuale River, featuring museums, artisan markets, and quiet walkways.</li>
           <li><strong>Casa Kimberly:</strong> The former home of Elizabeth Taylor and Richard Burton, now a boutique hotel and restaurant.</li>
           <li><strong>El Faro Lighthouse (Marina):</strong> A small lighthouse with panoramic views over the marina and ocean.</li>
@@ -287,7 +287,7 @@ export const posts = [
         <ul>
           <li><strong>Paris:</strong> The capital city, known for the Eiffel Tower, art museums, luxury shopping, and romantic ambiance.</li>
           <li><strong>Provence:</strong> A scenic region famous for lavender fields, vineyards, hilltop villages, and Mediterranean flair.</li>
-          <li><strong>French Riviera (Côte d’Azur):</strong> Glamorous coastal towns like Nice, Cannes, and Saint-Tropez with beautiful beaches and nightlife.</li>
+          <li><strong>French Riviera (Cote d’Azur):</strong> Glamorous coastal towns like Nice, Cannes, and Saint-Tropez with beautiful beaches and nightlife.</li>
           <li><strong>Loire Valley:</strong> Renowned for its fairytale castles, charming countryside, and world-class wines.</li>
           <li><strong>Alsace:</strong> A unique blend of French and German influences, with half-timbered houses and fantastic Christmas markets.</li>
           <li><strong>Normandy:</strong> A coastal region steeped in WWII history, with stunning cliffs and the famous Mont-Saint-Michel.</li>
@@ -297,8 +297,8 @@ export const posts = [
         <ul>
           <li><strong>French Wine:</strong> Bordeaux, Burgundy, Champagne — France is a global leader in fine wines.</li>
           <li><strong>Perfume:</strong> Iconic fragrances from brands like Chanel, Dior, and Guerlain.</li>
-          <li><strong>Luxury Fashion:</strong> Paris is home to haute couture fashion houses such as Louis Vuitton, Hermès, and Yves Saint Laurent.</li>
-          <li><strong>French Cheese:</strong> Over 400 varieties, including Brie, Camembert, Roquefort, and Comté.</li>
+          <li><strong>Luxury Fashion:</strong> Paris is home to haute couture fashion houses such as Louis Vuitton, Hermes, and Yves Saint Laurent.</li>
+          <li><strong>French Cheese:</strong> Over 400 varieties, including Brie, Camembert, Roquefort, and Comte.</li>
           <li><strong>Macarons and Chocolates:</strong> Sweet treats that are both gourmet and beautiful to gift or enjoy.</li>
         </ul>
     
@@ -308,7 +308,7 @@ export const posts = [
           <li><strong>Croissant:</strong> Buttery, flaky, and essential for a French breakfast.</li>
           <li><strong>Boeuf Bourguignon:</strong> A slow-cooked beef stew made with red wine, vegetables, and herbs from Burgundy.</li>
           <li><strong>Duck Confit:</strong> Crispy duck leg cooked in its own fat, served with potatoes or lentils.</li>
-          <li><strong>Crème Brûlée:</strong> A creamy vanilla custard with a caramelized sugar crust — a French dessert classic.</li>
+          <li><strong>Creme Brulee:</strong> A creamy vanilla custard with a caramelized sugar crust — a French dessert classic.</li>
         </ul>
     
         <h2>What Are the Best Historical Places to Visit in France?</h2>
@@ -321,7 +321,7 @@ export const posts = [
         </ul>
     
         <hr/>
-        <p>Whether you’re tasting your way through French cuisine, strolling through lavender fields, exploring historic châteaux, or relaxing on Mediterranean beaches, France captivates visitors with its timeless charm and cultural richness. It’s a country where every region tells a story — and every visit becomes a cherished memory.</p>
+        <p>Whether you’re tasting your way through French cuisine, strolling through lavender fields, exploring historic chateaux, or relaxing on Mediterranean beaches, France captivates visitors with its timeless charm and cultural richness. It’s a country where every region tells a story — and every visit becomes a cherished memory.</p>
       `,
     image: "/images/france.jpg",
   },
@@ -630,7 +630,7 @@ export const posts = [
           <li><strong>Whitebait Fritters:</strong> A local delicacy often served with lemon and toast.</li>
           <li><strong>Feijoa Desserts:</strong> New Zealanders love feijoas in cakes, chutneys, and ice creams.</li>
           <li><strong>Paua (Abalone):</strong> Served in pies or grilled, a unique and flavorful seafood dish.</li>
-          <li><strong>Flat White:</strong> A creamy espresso drink that's a Kiwi favorite, perfect from a Ponsonby café.</li>
+          <li><strong>Flat White:</strong> A creamy espresso drink that's a Kiwi favorite, perfect from a Ponsonby cafe.</li>
         </ul>
     
         <h2>What Are the Best Historical Places to Visit in Auckland?</h2>
@@ -662,7 +662,7 @@ export const posts = [
         <h2>What Are the Most Popular Areas to Visit in Chile?</h2>
         <ul>
           <li><strong>Santiago:</strong> The capital city is a hub for art, culture, shopping, and mountain views with easy access to both ski resorts and vineyards.</li>
-          <li><strong>Valparaíso:</strong> A colorful port city known for its bohemian vibe, hillside funiculars, and vibrant street art.</li>
+          <li><strong>Valparaiso:</strong> A colorful port city known for its bohemian vibe, hillside funiculars, and vibrant street art.</li>
           <li><strong>San Pedro de Atacama:</strong> A gateway to the Atacama Desert with salt flats, geysers, and star-filled skies.</li>
           <li><strong>Puerto Varas:</strong> A scenic town in the Lake District known for German heritage, volcano views, and adventure sports.</li>
           <li><strong>Patagonia (Torres del Paine):</strong> A national park famous for trekking, glaciers, turquoise lakes, and dramatic mountain peaks.</li>
@@ -671,7 +671,7 @@ export const posts = [
     
         <h2>What Are the Best Products to Buy in Chile?</h2>
         <ul>
-          <li><strong>Chilean Wine:</strong> Renowned worldwide, especially Carménère, Cabernet Sauvignon, and Sauvignon Blanc.</li>
+          <li><strong>Chilean Wine:</strong> Renowned worldwide, especially Carmenere, Cabernet Sauvignon, and Sauvignon Blanc.</li>
           <li><strong>Lapis Lazuli:</strong> A semi-precious blue stone found only in Chile and Afghanistan, used in jewelry and crafts.</li>
           <li><strong>Handwoven Textiles:</strong> Traditional wool ponchos, scarves, and blankets made by Mapuche artisans.</li>
           <li><strong>Copper Crafts:</strong> As one of the world’s top copper producers, Chile offers unique copper art and decor items.</li>
@@ -691,8 +691,8 @@ export const posts = [
         <ul>
           <li><strong>La Moneda Palace (Santiago):</strong> The presidential palace and symbol of Chilean political history.</li>
           <li><strong>Humberstone and Santa Laura:</strong> Former saltpeter mining towns in the Atacama Desert and UNESCO World Heritage Sites.</li>
-          <li><strong>Valparaíso Historic Quarter:</strong> A UNESCO site filled with colonial-era buildings and historic elevators (ascensores).</li>
-          <li><strong>Chiloé Churches:</strong> Beautiful wooden churches built by Jesuit missionaries, many listed as UNESCO heritage sites.</li>
+          <li><strong>Valparaiso Historic Quarter:</strong> A UNESCO site filled with colonial-era buildings and historic elevators (ascensores).</li>
+          <li><strong>Chiloe Churches:</strong> Beautiful wooden churches built by Jesuit missionaries, many listed as UNESCO heritage sites.</li>
           <li><strong>Moai Statues (Easter Island):</strong> Giant stone figures that offer a glimpse into the spiritual and cultural history of the Rapa Nui people.</li>
         </ul>
     
@@ -703,35 +703,35 @@ export const posts = [
   },
   {
     slug: "discover-valparaiso",
-    title: "Valparaíso",
+    title: "Valparaiso",
     keywords:
-      "Valparaíso travel guide, Best places to visit in Valparaíso, Valparaíso Chile attractions, Valparaíso historical sites, Street art in Valparaíso, Chile coastal cities, What to eat in Valparaíso, Valparaíso culture, Chile bohemian cities, Valparaíso travel tips",
+      "Valparaiso travel guide, Best places to visit in Valparaiso, Valparaiso Chile attractions, Valparaiso historical sites, Street art in Valparaiso, Chile coastal cities, What to eat in Valparaiso, Valparaiso culture, Chile bohemian cities, Valparaiso travel tips",
     summary:
-      "Valparaíso, often called the cultural capital of Chile, is a vibrant port city famous for its steep hills, colorful houses, street art, and bohemian atmosphere. This UNESCO World Heritage Site blends maritime history with contemporary creativity, making it a must-see destination along Chile’s coast.",
+      "Valparaiso, often called the cultural capital of Chile, is a vibrant port city famous for its steep hills, colorful houses, street art, and bohemian atmosphere. This UNESCO World Heritage Site blends maritime history with contemporary creativity, making it a must-see destination along Chile’s coast.",
     metaDescription:
-      "Valparaíso travel guide: colorful hills, street art, funiculars, seafood and bohemian culture in Chile's UNESCO-listed port city.",
+      "Valparaiso travel guide: colorful hills, street art, funiculars, seafood and bohemian culture in Chile's UNESCO-listed port city.",
     content: `
-        <p>Valparaíso, often called the cultural capital of Chile, is a vibrant port city famous for its steep hills, colorful houses, street art, and bohemian atmosphere. This UNESCO World Heritage Site blends maritime history with contemporary creativity, making it a must-see destination along Chile’s coast.</p>
+        <p>Valparaiso, often called the cultural capital of Chile, is a vibrant port city famous for its steep hills, colorful houses, street art, and bohemian atmosphere. This UNESCO World Heritage Site blends maritime history with contemporary creativity, making it a must-see destination along Chile’s coast.</p>
     
-        <h2>What Are the Most Popular Areas to Visit in Valparaíso?</h2>
+        <h2>What Are the Most Popular Areas to Visit in Valparaiso?</h2>
         <ul>
           <li><strong>Cerro Alegre:</strong> A charming hillside neighborhood filled with boutique hotels, art galleries, and panoramic views.</li>
-          <li><strong>Cerro Concepción:</strong> Known for its cobblestone streets, vibrant murals, and cozy cafes with sea views.</li>
+          <li><strong>Cerro Concepcion:</strong> Known for its cobblestone streets, vibrant murals, and cozy cafes with sea views.</li>
           <li><strong>Plaza Sotomayor:</strong> The city's historic main square surrounded by grand buildings, including the Naval Headquarters.</li>
           <li><strong>Muelle Prat:</strong> The main port and harbor area where visitors can enjoy seafood and boat tours.</li>
-          <li><strong>Mercado Cardonal:</strong> A traditional market offering local produce, fish, and a look into everyday life in Valparaíso.</li>
+          <li><strong>Mercado Cardonal:</strong> A traditional market offering local produce, fish, and a look into everyday life in Valparaiso.</li>
         </ul>
     
-        <h2>What Are the Best Products to Buy in Valparaíso?</h2>
+        <h2>What Are the Best Products to Buy in Valparaiso?</h2>
         <ul>
-          <li><strong>Local Art and Murals:</strong> Prints, postcards, and canvas reproductions of Valparaíso’s iconic street art.</li>
+          <li><strong>Local Art and Murals:</strong> Prints, postcards, and canvas reproductions of Valparaiso’s iconic street art.</li>
           <li><strong>Handmade Jewelry:</strong> Especially items crafted with copper and lapis lazuli, Chile’s signature stone.</li>
           <li><strong>Artisan Crafts:</strong> Ceramics, textiles, and home decor made by local artists and designers.</li>
           <li><strong>Vintage Books and Antiques:</strong> Found in small shops throughout the historic hills.</li>
           <li><strong>Chilean Wine and Pisco:</strong> Often sold in boutique stores, perfect for souvenirs or gifts.</li>
         </ul>
     
-        <h2>What Are the Must-Try Foods in Valparaíso?</h2>
+        <h2>What Are the Must-Try Foods in Valparaiso?</h2>
         <ul>
           <li><strong>Chorrillana:</strong> A hearty local dish of fries topped with beef, onions, and eggs — perfect for sharing.</li>
           <li><strong>Empanadas de Mariscos:</strong> Seafood empanadas packed with crab, shrimp, or mussels.</li>
@@ -740,17 +740,17 @@ export const posts = [
           <li><strong>Fresh Seafood:</strong> From ceviche to grilled fish, the port’s catch is always fresh and delicious.</li>
         </ul>
     
-        <h2>What Are the Best Historical Places to Visit in Valparaíso?</h2>
+        <h2>What Are the Best Historical Places to Visit in Valparaiso?</h2>
         <ul>
-          <li><strong>Ascensores (Funiculars):</strong> Historic elevators like Ascensor Artillería and Ascensor Reina Victoria that connect the hills with the lower city.</li>
+          <li><strong>Ascensores (Funiculars):</strong> Historic elevators like Ascensor Artilleria and Ascensor Reina Victoria that connect the hills with the lower city.</li>
           <li><strong>La Sebastiana:</strong> One of Pablo Neruda’s homes, now a museum filled with quirky art and ocean views.</li>
           <li><strong>Historic Quarter (UNESCO Site):</strong> A preserved area of 19th-century architecture, painted homes, and narrow passageways.</li>
           <li><strong>Palacio Baburizza:</strong> A beautiful mansion-turned-museum showcasing fine art and period decor.</li>
-          <li><strong>Iglesia La Matriz:</strong> One of Valparaíso’s oldest churches, symbolizing the city's colonial religious heritage.</li>
+          <li><strong>Iglesia La Matriz:</strong> One of Valparaiso’s oldest churches, symbolizing the city's colonial religious heritage.</li>
         </ul>
     
         <hr/>
-        <p>Valparaíso captures the heart with its fusion of tradition and creativity. Whether you’re wandering through mural-filled alleys, sampling seafood by the docks, or riding century-old elevators, the city offers an unforgettable blend of culture, charm, and color that keeps travelers coming back.</p>
+        <p>Valparaiso captures the heart with its fusion of tradition and creativity. Whether you’re wandering through mural-filled alleys, sampling seafood by the docks, or riding century-old elevators, the city offers an unforgettable blend of culture, charm, and color that keeps travelers coming back.</p>
       `,
     image: "/images/valparaiso.jpg",
   },
@@ -790,21 +790,21 @@ export const posts = [
           <li><strong>Pastel de Nata:</strong> A creamy custard tart with a crispy, flaky crust — best enjoyed warm with cinnamon.</li>
           <li><strong>Bacalhau:</strong> Salted cod prepared in hundreds of traditional ways across the country.</li>
           <li><strong>Francesinha:</strong> A Porto specialty — a sandwich layered with meat, covered in melted cheese and spicy sauce.</li>
-          <li><strong>Caldo Verde:</strong> A comforting kale and potato soup often served with chouriço (sausage).</li>
+          <li><strong>Caldo Verde:</strong> A comforting kale and potato soup often served with chourico (sausage).</li>
           <li><strong>Grilled Sardines:</strong> Especially popular in summer festivals, served with bread or potatoes.</li>
         </ul>
     
         <h2>What Are the Best Historical Places to Visit in Portugal?</h2>
         <ul>
-          <li><strong>Jerónimos Monastery (Lisbon):</strong> A masterpiece of Manueline architecture and a UNESCO World Heritage Site.</li>
-          <li><strong>Tower of Belém:</strong> A 16th-century defensive tower that once guarded the entrance to Lisbon's harbor.</li>
+          <li><strong>Jeronimos Monastery (Lisbon):</strong> A masterpiece of Manueline architecture and a UNESCO World Heritage Site.</li>
+          <li><strong>Tower of Belem:</strong> A 16th-century defensive tower that once guarded the entrance to Lisbon's harbor.</li>
           <li><strong>Pena Palace (Sintra):</strong> A colorful Romanticist palace perched atop the Sintra mountains.</li>
           <li><strong>University of Coimbra:</strong> One of the oldest universities in the world, with a magnificent baroque library.</li>
-          <li><strong>Castelo de São Jorge (Lisbon):</strong> An iconic Moorish castle with panoramic views over the capital.</li>
+          <li><strong>Castelo de Sao Jorge (Lisbon):</strong> An iconic Moorish castle with panoramic views over the capital.</li>
         </ul>
     
         <hr/>
-        <p>Portugal charms visitors with its blend of old-world elegance and coastal beauty. Whether you're sipping wine by the Douro River, exploring medieval castles, or tasting delicious pastries in a sunny café, Portugal offers experiences that are both rich in culture and soul-soothing in nature.</p>
+        <p>Portugal charms visitors with its blend of old-world elegance and coastal beauty. Whether you're sipping wine by the Douro River, exploring medieval castles, or tasting delicious pastries in a sunny cafe, Portugal offers experiences that are both rich in culture and soul-soothing in nature.</p>
       `,
     image: "/images/portugal.jpg",
   },
@@ -826,7 +826,7 @@ export const posts = [
           <li><strong>Marina de Faro:</strong> A scenic waterfront area with cafes, boats, and views over the Ria Formosa lagoon.</li>
           <li><strong>Ria Formosa Natural Park:</strong> A protected lagoon system ideal for birdwatching, kayaking, and boat trips to nearby islands.</li>
           <li><strong>Praia de Faro:</strong> The city's main beach, located on a barrier island and perfect for sunbathing, surfing, and relaxing.</li>
-          <li><strong>Rua de Santo António:</strong> A lively pedestrian street lined with shops, boutiques, and traditional bakeries.</li>
+          <li><strong>Rua de Santo Antonio:</strong> A lively pedestrian street lined with shops, boutiques, and traditional bakeries.</li>
         </ul>
     
         <h2>What Are the Best Products to Buy in Faro?</h2>
@@ -844,12 +844,12 @@ export const posts = [
           <li><strong>Arroz de Marisco:</strong> A seafood rice dish, similar to paella, full of clams, shrimp, and mussels.</li>
           <li><strong>Grilled Sardines:</strong> A summertime favorite, seasoned simply and grilled to perfection.</li>
           <li><strong>Dom Rodrigo:</strong> A sweet dessert made from egg yolks, almonds, and sugar, wrapped in colorful foil.</li>
-          <li><strong>Pastéis de Nata:</strong> Creamy custard tarts with flaky pastry — available in nearly every bakery in Faro.</li>
+          <li><strong>Pasteis de Nata:</strong> Creamy custard tarts with flaky pastry — available in nearly every bakery in Faro.</li>
         </ul>
     
         <h2>What Are the Best Historical Places to Visit in Faro?</h2>
         <ul>
-          <li><strong>Faro Cathedral (Sé de Faro):</strong> Located in the heart of the Old Town, this cathedral features Gothic, Renaissance, and Baroque elements.</li>
+          <li><strong>Faro Cathedral (Se de Faro):</strong> Located in the heart of the Old Town, this cathedral features Gothic, Renaissance, and Baroque elements.</li>
           <li><strong>Arco da Vila:</strong> An elegant 19th-century archway leading into the Old Town, built over an ancient Moorish gate.</li>
           <li><strong>Municipal Museum (Museu Municipal de Faro):</strong> Housed in a 16th-century convent, showcasing Roman artifacts and religious art.</li>
           <li><strong>Church of Nossa Senhora do Carmo:</strong> Famous for its Bone Chapel (Capela dos Ossos), decorated with the bones of over 1,000 monks.</li>
@@ -876,9 +876,9 @@ export const posts = [
         <h2>What Are the Most Popular Areas to Visit in Argentina?</h2>
         <ul>
           <li><strong>Buenos Aires:</strong> The bustling capital known for tango, historic neighborhoods like San Telmo, and the colorful streets of La Boca.</li>
-          <li><strong>Patagonia:</strong> A region of breathtaking landscapes, glaciers, and hiking trails — including El Calafate and El Chaltén.</li>
+          <li><strong>Patagonia:</strong> A region of breathtaking landscapes, glaciers, and hiking trails — including El Calafate and El Chalten.</li>
           <li><strong>Mendoza:</strong> Argentina’s wine capital nestled at the foot of the Andes, perfect for wine tours and mountain views.</li>
-          <li><strong>Iguazú Falls:</strong> One of the world’s most spectacular waterfall systems, located in the tropical north.</li>
+          <li><strong>Iguazu Falls:</strong> One of the world’s most spectacular waterfall systems, located in the tropical north.</li>
           <li><strong>Salta & Jujuy:</strong> Northwestern regions known for colonial towns, colorful mountains, and indigenous heritage.</li>
           <li><strong>Bariloche:</strong> A Swiss-style town in the Andes, famous for lakes, skiing, and chocolate.</li>
         </ul>
@@ -905,9 +905,9 @@ export const posts = [
         <ul>
           <li><strong>Casa Rosada (Buenos Aires):</strong> The presidential palace and a symbol of Argentine politics and history.</li>
           <li><strong>Cueva de las Manos (Santa Cruz):</strong> A UNESCO World Heritage site with ancient cave paintings over 9,000 years old.</li>
-          <li><strong>Córdoba’s Jesuit Block:</strong> A historic complex with churches and universities from the colonial period.</li>
-          <li><strong>San Ignacio Miní:</strong> Ruins of a 17th-century Jesuit mission located in Misiones province.</li>
-          <li><strong>Recoleta Cemetery:</strong> One of the world’s most beautiful cemeteries, home to the tomb of Eva Perón.</li>
+          <li><strong>Cordoba’s Jesuit Block:</strong> A historic complex with churches and universities from the colonial period.</li>
+          <li><strong>San Ignacio Mini:</strong> Ruins of a 17th-century Jesuit mission located in Misiones province.</li>
+          <li><strong>Recoleta Cemetery:</strong> One of the world’s most beautiful cemeteries, home to the tomb of Eva Peron.</li>
         </ul>
     
         <hr/>
@@ -930,10 +930,10 @@ export const posts = [
         <h2>What Are the Most Popular Areas to Visit in Mendoza?</h2>
         <ul>
           <li><strong>City Center (Microcentro):</strong> Mendoza’s heart, filled with leafy plazas, cafes, and colonial architecture like Plaza Independencia and Peatonal Sarmiento.</li>
-          <li><strong>Maipú:</strong> One of Mendoza's oldest wine-producing regions, home to boutique wineries and traditional bodegas.</li>
+          <li><strong>Maipu:</strong> One of Mendoza's oldest wine-producing regions, home to boutique wineries and traditional bodegas.</li>
           <li><strong>Lujan de Cuyo:</strong> A prestigious wine area known for world-renowned Malbec and high-end vineyards.</li>
           <li><strong>Valle de Uco:</strong> A picturesque valley at higher altitudes, offering cutting-edge wineries with views of the Andes.</li>
-          <li><strong>Parque General San Martín:</strong> A vast green space in the city with a lake, rose garden, zoo, and Cerro de la Gloria monument.</li>
+          <li><strong>Parque General San Martin:</strong> A vast green space in the city with a lake, rose garden, zoo, and Cerro de la Gloria monument.</li>
         </ul>
     
         <h2>What Are the Best Products to Buy in Mendoza?</h2>
@@ -957,9 +957,9 @@ export const posts = [
         <h2>What Are the Best Historical Places to Visit in Mendoza?</h2>
         <ul>
           <li><strong>Plaza Independencia:</strong> The main square of Mendoza, surrounded by cultural buildings and a lively atmosphere.</li>
-          <li><strong>Cerro de la Gloria:</strong> A hilltop monument honoring General San Martín and his army’s crossing of the Andes.</li>
+          <li><strong>Cerro de la Gloria:</strong> A hilltop monument honoring General San Martin and his army’s crossing of the Andes.</li>
           <li><strong>Ruins of San Francisco Church:</strong> A 19th-century church destroyed by the 1861 earthquake — now a historic site.</li>
-          <li><strong>Casa de San Martín:</strong> A replica museum dedicated to General José de San Martín, Argentina’s independence hero.</li>
+          <li><strong>Casa de San Martin:</strong> A replica museum dedicated to General Jose de San Martin, Argentina’s independence hero.</li>
           <li><strong>Historical Museum of the Foundational Area:</strong> Built on the original site of Mendoza’s founding, displaying archaeological finds and colonial history.</li>
         </ul>
     
@@ -1037,38 +1037,38 @@ export const posts = [
         <h2>What Are the Most Popular Areas to Visit in Brazil?</h2>
         <ul>
           <li><strong>Rio de Janeiro:</strong> Famous for Christ the Redeemer, Copacabana and Ipanema beaches, and the energetic Carnival festival.</li>
-          <li><strong>São Paulo:</strong> Brazil’s largest city and economic hub, known for its nightlife, museums, and diverse gastronomy.</li>
+          <li><strong>Sao Paulo:</strong> Brazil’s largest city and economic hub, known for its nightlife, museums, and diverse gastronomy.</li>
           <li><strong>Salvador:</strong> A cultural gem in Bahia with Afro-Brazilian traditions, colonial architecture, and vibrant music.</li>
           <li><strong>Amazon Rainforest (Manaus):</strong> Explore rich biodiversity and Indigenous heritage in the world’s largest tropical rainforest.</li>
-          <li><strong>Florianópolis:</strong> An island city with pristine beaches, surfing, and laid-back coastal vibes.</li>
-          <li><strong>Iguazu Falls (Foz do Iguaçu):</strong> One of the world's most spectacular waterfall systems, located on the border with Argentina.</li>
+          <li><strong>Florianopolis:</strong> An island city with pristine beaches, surfing, and laid-back coastal vibes.</li>
+          <li><strong>Iguazu Falls (Foz do Iguacu):</strong> One of the world's most spectacular waterfall systems, located on the border with Argentina.</li>
         </ul>
     
         <h2>What Are the Best Products to Buy in Brazil?</h2>
         <ul>
-          <li><strong>Coffee:</strong> Brazil is the world’s leading coffee producer, offering high-quality beans from regions like Minas Gerais and São Paulo.</li>
+          <li><strong>Coffee:</strong> Brazil is the world’s leading coffee producer, offering high-quality beans from regions like Minas Gerais and Sao Paulo.</li>
           <li><strong>Havaianas:</strong> Iconic flip-flops that are comfortable, colorful, and a global symbol of Brazilian beach culture.</li>
-          <li><strong>Açaí Products:</strong> Superfood bowls, powders, and juices made from Amazonian açaí berries.</li>
+          <li><strong>Acai Products:</strong> Superfood bowls, powders, and juices made from Amazonian acai berries.</li>
           <li><strong>Brazilian Gemstones:</strong> Including amethysts, tourmalines, and emeralds — often crafted into beautiful jewelry.</li>
-          <li><strong>Cachaça:</strong> A sugarcane spirit used in Brazil’s national cocktail, the Caipirinha.</li>
+          <li><strong>Cachaca:</strong> A sugarcane spirit used in Brazil’s national cocktail, the Caipirinha.</li>
         </ul>
     
         <h2>What Are the Must-Try Foods in Brazil?</h2>
         <ul>
           <li><strong>Feijoada:</strong> A hearty black bean and pork stew, considered Brazil’s national dish.</li>
-          <li><strong>Pão de Queijo:</strong> Chewy cheese bread made from cassava flour — a snack loved across the country.</li>
-          <li><strong>Moqueca:</strong> A rich seafood stew with coconut milk, peppers, and dendê oil, popular in Bahia.</li>
+          <li><strong>Pao de Queijo:</strong> Chewy cheese bread made from cassava flour — a snack loved across the country.</li>
+          <li><strong>Moqueca:</strong> A rich seafood stew with coconut milk, peppers, and dende oil, popular in Bahia.</li>
           <li><strong>Brigadeiro:</strong> A beloved chocolate truffle made with condensed milk, cocoa powder, and chocolate sprinkles.</li>
-          <li><strong>Acarajé:</strong> Deep-fried black-eyed pea fritters filled with shrimp and vatapa, a street food favorite in Salvador.</li>
+          <li><strong>Acaraje:</strong> Deep-fried black-eyed pea fritters filled with shrimp and vatapa, a street food favorite in Salvador.</li>
         </ul>
     
         <h2>What Are the Best Historical Places to Visit in Brazil?</h2>
         <ul>
           <li><strong>Pelourinho (Salvador):</strong> A UNESCO World Heritage Site known for its colorful colonial buildings and Afro-Brazilian culture.</li>
           <li><strong>Ouro Preto (Minas Gerais):</strong> A historic mining town filled with baroque churches and cobblestone streets.</li>
-          <li><strong>Brasília:</strong> The modernist capital city designed by architect Oscar Niemeyer, known for its unique urban planning.</li>
-          <li><strong>São Miguel das Missões:</strong> The ruins of a Jesuit mission from the 17th century, now a UNESCO site.</li>
-          <li><strong>Imperial Museum (Petrópolis):</strong> A palace-turned-museum showcasing the Brazilian Empire’s legacy.</li>
+          <li><strong>Brasilia:</strong> The modernist capital city designed by architect Oscar Niemeyer, known for its unique urban planning.</li>
+          <li><strong>Sao Miguel das Missoes:</strong> The ruins of a Jesuit mission from the 17th century, now a UNESCO site.</li>
+          <li><strong>Imperial Museum (Petropolis):</strong> A palace-turned-museum showcasing the Brazilian Empire’s legacy.</li>
         </ul>
     
         <hr/>
@@ -1104,24 +1104,24 @@ export const posts = [
           <li><strong>Carioca Art:</strong> Paintings, crafts, and sculptures inspired by Rio’s culture and landscapes.</li>
           <li><strong>Samba Instruments:</strong> Drums and percussion instruments used during Carnival and street parades.</li>
           <li><strong>Brazilian Jewelry:</strong> Handcrafted pieces often made with gemstones and natural materials.</li>
-          <li><strong>Coffee & Cachaça:</strong> Premium local brands are sold in markets and boutiques across the city.</li>
+          <li><strong>Coffee & Cachaca:</strong> Premium local brands are sold in markets and boutiques across the city.</li>
         </ul>
     
         <h2>What Are the Must-Try Foods in Rio de Janeiro?</h2>
         <ul>
           <li><strong>Feijoada:</strong> A rich black bean stew with pork, served with rice, farofa, and orange slices — often enjoyed on weekends.</li>
-          <li><strong>Pão de Queijo:</strong> Chewy cheese balls made from cassava flour, perfect for breakfast or a snack.</li>
+          <li><strong>Pao de Queijo:</strong> Chewy cheese balls made from cassava flour, perfect for breakfast or a snack.</li>
           <li><strong>Coxinha:</strong> Fried chicken croquettes shaped like teardrops — a beloved street food item.</li>
           <li><strong>Churrasco:</strong> Brazilian-style barbecue featuring grilled meats served at all-you-can-eat steakhouses.</li>
-          <li><strong>Açaí Bowls:</strong> Popular among locals for their refreshing taste and energy boost, topped with fruits and granola.</li>
+          <li><strong>Acai Bowls:</strong> Popular among locals for their refreshing taste and energy boost, topped with fruits and granola.</li>
         </ul>
     
         <h2>What Are the Best Historical Places to Visit in Rio de Janeiro?</h2>
         <ul>
           <li><strong>Christ the Redeemer:</strong> One of the New Seven Wonders of the World, this towering statue overlooks the city from Corcovado Mountain.</li>
-          <li><strong>Maracanã Stadium:</strong> A historic football stadium that has hosted World Cup finals and Olympic events.</li>
-          <li><strong>Selarón Steps:</strong> A colorful mosaic staircase created by Chilean artist Jorge Selarón, linking Lapa and Santa Teresa.</li>
-          <li><strong>Imperial Palace (Paço Imperial):</strong> A colonial-era building that once served as the residence of Portuguese royalty.</li>
+          <li><strong>Maracana Stadium:</strong> A historic football stadium that has hosted World Cup finals and Olympic events.</li>
+          <li><strong>Selaron Steps:</strong> A colorful mosaic staircase created by Chilean artist Jorge Selaron, linking Lapa and Santa Teresa.</li>
+          <li><strong>Imperial Palace (Paco Imperial):</strong> A colonial-era building that once served as the residence of Portuguese royalty.</li>
           <li><strong>Morro da Urca & Sugarloaf Mountain:</strong> Take a cable car ride for panoramic views and a dose of history at this iconic natural landmark.</li>
         </ul>
     
@@ -1164,7 +1164,7 @@ export const posts = [
         <h2>What Are the Must-Try Foods in Italy?</h2>
         <ul>
           <li><strong>Pizza Napoletana:</strong> A must-try in Naples, with its soft, chewy crust and fresh toppings.</li>
-          <li><strong>Pasta:</strong> From tagliatelle al ragù in Bologna to spaghetti alle vongole in the south, pasta is central to Italian cuisine.</li>
+          <li><strong>Pasta:</strong> From tagliatelle al ragu in Bologna to spaghetti alle vongole in the south, pasta is central to Italian cuisine.</li>
           <li><strong>Gelato:</strong> Creamier and denser than ice cream, Italian gelato is a sweet essential in every city.</li>
           <li><strong>Tiramisu:</strong> A layered dessert of coffee-soaked ladyfingers, mascarpone, and cocoa.</li>
           <li><strong>Risotto:</strong> Particularly famous in Milan, risotto alla Milanese is creamy and flavored with saffron.</li>
@@ -1219,7 +1219,7 @@ export const posts = [
           <li><strong>Cacio e Pepe:</strong> A simple but rich pasta made with pecorino cheese and black pepper.</li>
           <li><strong>Carbonara:</strong> A Roman classic made with egg, cheese, guanciale, and pepper—no cream!</li>
           <li><strong>Saltimbocca alla Romana:</strong> Veal cutlets topped with prosciutto and sage in a white wine sauce.</li>
-          <li><strong>Supplì:</strong> Fried rice balls filled with mozzarella, often found as street food or appetizers.</li>
+          <li><strong>Suppli:</strong> Fried rice balls filled with mozzarella, often found as street food or appetizers.</li>
           <li><strong>Roman-style Pizza:</strong> Thin and crispy, served in rectangular slices at pizzerias and bakeries.</li>
         </ul>
     
@@ -1273,7 +1273,7 @@ export const posts = [
           <li><strong>Lomo Saltado:</strong> A stir-fry of beef, onions, tomatoes, and soy sauce served with rice and fries — a fusion of Peruvian and Chinese cuisine.</li>
           <li><strong>Aji de Gallina:</strong> Shredded chicken in a creamy, spicy yellow pepper sauce served with rice and potatoes.</li>
           <li><strong>Anticuchos:</strong> Grilled meat skewers, traditionally made with beef heart, often served with potatoes and corn.</li>
-          <li><strong>Papas a la Huancaína:</strong> Sliced potatoes topped with a rich, spicy cheese sauce made from yellow peppers and queso fresco.</li>
+          <li><strong>Papas a la Huancaina:</strong> Sliced potatoes topped with a rich, spicy cheese sauce made from yellow peppers and queso fresco.</li>
         </ul>
     
         <h2>What Are the Best Historical Places to Visit in Peru?</h2>
@@ -1304,7 +1304,7 @@ export const posts = [
     
         <h2>What Are the Most Popular Areas to Visit in Spain?</h2>
         <ul>
-          <li><strong>Barcelona:</strong> A dynamic city known for Gaudí’s architecture, Mediterranean beaches, and artistic flair.</li>
+          <li><strong>Barcelona:</strong> A dynamic city known for Gaudi’s architecture, Mediterranean beaches, and artistic flair.</li>
           <li><strong>Madrid:</strong> The capital of Spain and cultural heart, home to the Royal Palace, Prado Museum, and vibrant nightlife.</li>
           <li><strong>Seville:</strong> Famous for flamenco dancing, Moorish architecture, and its grand cathedral.</li>
           <li><strong>Granada:</strong> Home to the majestic Alhambra palace, blending Islamic and Spanish Renaissance influences.</li>
@@ -1318,13 +1318,13 @@ export const posts = [
           <li><strong>Leather Goods:</strong> Especially from Andalusia, known for handcrafted shoes, belts, and bags.</li>
           <li><strong>Spanish Wine:</strong> Rioja, Ribera del Duero, and Cava are internationally renowned Spanish wines.</li>
           <li><strong>Handmade Fans and Ceramics:</strong> Traditional souvenirs found in cities like Seville and Toledo.</li>
-          <li><strong>Jamón Ibérico:</strong> Cured Iberian ham, a delicacy often bought vacuum-packed by tourists.</li>
+          <li><strong>Jamon Iberico:</strong> Cured Iberian ham, a delicacy often bought vacuum-packed by tourists.</li>
         </ul>
     
         <h2>What Are the Must-Try Foods in Spain?</h2>
         <ul>
           <li><strong>Paella:</strong> A saffron-infused rice dish from Valencia with seafood, meat, or vegetables.</li>
-          <li><strong>Tortilla Española:</strong> A thick Spanish omelet made with potatoes and onions.</li>
+          <li><strong>Tortilla Espanola:</strong> A thick Spanish omelet made with potatoes and onions.</li>
           <li><strong>Tapas:</strong> Small plates of food like patatas bravas, croquetas, and gambas al ajillo, often shared among friends.</li>
           <li><strong>Gazpacho:</strong> A refreshing cold tomato soup popular in the warmer southern regions.</li>
           <li><strong>Churros con Chocolate:</strong> Fried dough sticks served with thick hot chocolate — a favorite breakfast or dessert.</li>
@@ -1333,7 +1333,7 @@ export const posts = [
         <h2>What Are the Best Historical Places to Visit in Spain?</h2>
         <ul>
           <li><strong>Alhambra (Granada):</strong> A stunning palace-fortress complex showcasing Islamic architecture in southern Spain.</li>
-          <li><strong>Sagrada Família (Barcelona):</strong> Gaudí’s iconic unfinished basilica and a masterpiece of modernist architecture.</li>
+          <li><strong>Sagrada Familia (Barcelona):</strong> Gaudi’s iconic unfinished basilica and a masterpiece of modernist architecture.</li>
           <li><strong>El Escorial (near Madrid):</strong> A royal palace and monastery that reflects Spain’s imperial past.</li>
           <li><strong>Cathedral of Santiago de Compostela:</strong> The destination of the famous pilgrimage route, the Camino de Santiago.</li>
           <li><strong>Roman Aqueduct (Segovia):</strong> A remarkably preserved ancient Roman structure still standing after nearly 2,000 years.</li>
@@ -1350,18 +1350,18 @@ export const posts = [
     keywords:
       "Barcelona travel guide, Best places in Barcelona, What to do in Barcelona, Barcelona cuisine, Gaudi architecture, Barcelona shopping, Tapas in Barcelona, Historical places in Barcelona, Barcelona food culture, Things to see in Barcelona",
     summary:
-      "Barcelona, the vibrant capital of Catalonia, is a city where art, architecture, cuisine, and seaside charm blend into a uniquely Mediterranean experience. Whether you're drawn by Gaudí's iconic works or bustling local markets, Barcelona has something for every traveler.",
+      "Barcelona, the vibrant capital of Catalonia, is a city where art, architecture, cuisine, and seaside charm blend into a uniquely Mediterranean experience. Whether you're drawn by Gaudi's iconic works or bustling local markets, Barcelona has something for every traveler.",
     metaDescription:
-      "Barcelona travel guide: Gaudí's Sagrada Família, the Gothic Quarter, beaches, tapas and markets in Catalonia's vibrant capital.",
+      "Barcelona travel guide: Gaudi's Sagrada Familia, the Gothic Quarter, beaches, tapas and markets in Catalonia's vibrant capital.",
     content: `
-        <p>Barcelona, the vibrant capital of Catalonia, is a city where art, architecture, cuisine, and seaside charm blend into a uniquely Mediterranean experience. Whether you're drawn by Gaudí's iconic works or bustling local markets, Barcelona has something for every traveler.</p>
+        <p>Barcelona, the vibrant capital of Catalonia, is a city where art, architecture, cuisine, and seaside charm blend into a uniquely Mediterranean experience. Whether you're drawn by Gaudi's iconic works or bustling local markets, Barcelona has something for every traveler.</p>
     
         <h2>What Are the Most Popular Areas to Visit in Barcelona?</h2>
         <ul>
-          <li><strong>Gothic Quarter (Barri Gòtic):</strong> A maze of medieval streets with historic buildings, charming plazas, and tapas bars.</li>
+          <li><strong>Gothic Quarter (Barri Gotic):</strong> A maze of medieval streets with historic buildings, charming plazas, and tapas bars.</li>
           <li><strong>El Raval:</strong> A culturally diverse neighborhood filled with art spaces, cafes, and vintage shops.</li>
-          <li><strong>Eixample:</strong> Known for its wide boulevards and modernist architecture, including the Sagrada Família and Casa Batlló.</li>
-          <li><strong>Gràcia:</strong> A bohemian district with a local village feel, trendy boutiques, and lively plazas.</li>
+          <li><strong>Eixample:</strong> Known for its wide boulevards and modernist architecture, including the Sagrada Familia and Casa Batllo.</li>
+          <li><strong>Gracia:</strong> A bohemian district with a local village feel, trendy boutiques, and lively plazas.</li>
           <li><strong>Barceloneta:</strong> A seaside area popular for its beach, seafood restaurants, and boardwalk.</li>
         </ul>
     
@@ -1370,30 +1370,30 @@ export const posts = [
           <li><strong>Catalan Ceramics:</strong> Hand-painted tiles, plates, and mosaics inspired by modernist and traditional designs.</li>
           <li><strong>Espardenyes:</strong> Traditional Catalan canvas shoes, handmade and often seen during festivals.</li>
           <li><strong>Local Wines and Cava:</strong> Sparkling Catalan wine from nearby vineyards makes a great souvenir.</li>
-          <li><strong>Gaudí-Inspired Art:</strong> Mosaics, replicas, and souvenirs influenced by Antoni Gaudí’s works.</li>
-          <li><strong>Turrón and Sweets:</strong> Especially popular during holidays, these nougat-based treats are delicious gifts.</li>
+          <li><strong>Gaudi-Inspired Art:</strong> Mosaics, replicas, and souvenirs influenced by Antoni Gaudi’s works.</li>
+          <li><strong>Turron and Sweets:</strong> Especially popular during holidays, these nougat-based treats are delicious gifts.</li>
         </ul>
     
         <h2>What Are the Must-Try Foods in Barcelona?</h2>
         <ul>
-          <li><strong>Pa amb Tomàquet:</strong> Bread rubbed with tomato and olive oil, often served with ham or cheese.</li>
-          <li><strong>Tapas:</strong> Try local favorites like bombas (meat-stuffed potatoes), anchovies, and grilled padrón peppers.</li>
+          <li><strong>Pa amb Tomaquet:</strong> Bread rubbed with tomato and olive oil, often served with ham or cheese.</li>
+          <li><strong>Tapas:</strong> Try local favorites like bombas (meat-stuffed potatoes), anchovies, and grilled padron peppers.</li>
           <li><strong>Escalivada:</strong> Roasted vegetables like eggplant and peppers, served with olive oil.</li>
-          <li><strong>Fideuà:</strong> A noodle-based version of paella, typically made with seafood.</li>
-          <li><strong>Crema Catalana:</strong> A creamy dessert similar to crème brûlée, with a caramelized sugar top.</li>
+          <li><strong>Fideua:</strong> A noodle-based version of paella, typically made with seafood.</li>
+          <li><strong>Crema Catalana:</strong> A creamy dessert similar to creme brulee, with a caramelized sugar top.</li>
         </ul>
     
         <h2>What Are the Best Historical Places to Visit in Barcelona?</h2>
         <ul>
-          <li><strong>Sagrada Família:</strong> Gaudí’s iconic and still unfinished basilica, a symbol of the city.</li>
-          <li><strong>Park Güell:</strong> A whimsical public park filled with colorful mosaics and Gaudí’s architectural wonders.</li>
+          <li><strong>Sagrada Familia:</strong> Gaudi’s iconic and still unfinished basilica, a symbol of the city.</li>
+          <li><strong>Park Guell:</strong> A whimsical public park filled with colorful mosaics and Gaudi’s architectural wonders.</li>
           <li><strong>Barcelona Cathedral:</strong> A stunning Gothic cathedral in the heart of the old city.</li>
-          <li><strong>Palau de la Música Catalana:</strong> A UNESCO-listed concert hall known for its ornate modernist design.</li>
-          <li><strong>Montjuïc Castle:</strong> A historic fortress with panoramic views and a glimpse into Barcelona’s past.</li>
+          <li><strong>Palau de la Musica Catalana:</strong> A UNESCO-listed concert hall known for its ornate modernist design.</li>
+          <li><strong>Montjuic Castle:</strong> A historic fortress with panoramic views and a glimpse into Barcelona’s past.</li>
         </ul>
     
         <hr/>
-        <p>Barcelona enchants visitors with its mix of architectural marvels, Mediterranean lifestyle, artistic flair, and rich Catalan traditions. Whether you’re admiring Gaudí’s masterpieces or enjoying tapas by the beach, this city offers an unforgettable journey full of beauty and flavor.</p>
+        <p>Barcelona enchants visitors with its mix of architectural marvels, Mediterranean lifestyle, artistic flair, and rich Catalan traditions. Whether you’re admiring Gaudi’s masterpieces or enjoying tapas by the beach, this city offers an unforgettable journey full of beauty and flavor.</p>
       `,
     image: "/images/barcelona.jpg",
   },
@@ -1413,7 +1413,7 @@ export const posts = [
         <ul>
           <li><strong>Quito:</strong> The capital city known for its well-preserved colonial architecture and UNESCO-listed Old Town.</li>
           <li><strong>Galapagos Islands:</strong> A natural wonder filled with unique wildlife, pristine beaches, and volcanic landscapes.</li>
-          <li><strong>Baños:</strong> A small town famous for waterfalls, thermal baths, and adventure sports like zip-lining and rafting.</li>
+          <li><strong>Banos:</strong> A small town famous for waterfalls, thermal baths, and adventure sports like zip-lining and rafting.</li>
           <li><strong>Cuenca:</strong> A charming colonial city with cobblestone streets, cathedrals, and vibrant expat culture.</li>
           <li><strong>Otavalo:</strong> Known for its massive indigenous market and breathtaking Andean scenery.</li>
         </ul>
@@ -1440,7 +1440,7 @@ export const posts = [
         <ul>
           <li><strong>Quito Historic Center:</strong> A UNESCO World Heritage Site filled with colonial churches, plazas, and museums.</li>
           <li><strong>Ingapirca Ruins:</strong> The largest known Inca ruins in Ecuador, located near Cuenca.</li>
-          <li><strong>La Compañía de Jesús:</strong> A stunning baroque church in Quito, renowned for its gold-leaf interior.</li>
+          <li><strong>La Compania de Jesus:</strong> A stunning baroque church in Quito, renowned for its gold-leaf interior.</li>
           <li><strong>Mitad del Mundo:</strong> A monument marking the equator line — where you can stand in both hemispheres.</li>
           <li><strong>Historic Cuenca:</strong> A beautifully preserved colonial city known for its religious architecture and cobbled streets.</li>
         </ul>
@@ -1454,21 +1454,21 @@ export const posts = [
     slug: "discover-guayaquil",
     title: "Guayaquil",
     keywords:
-      "Guayaquil travel guide, Best places in Guayaquil, What to do in Guayaquil, Guayaquil food, Guayaquil souvenirs, Guayaquil historical sites, Malecon 2000, Las Peñas neighborhood, Ecuadorian coastal cuisine, Guayaquil attractions",
+      "Guayaquil travel guide, Best places in Guayaquil, What to do in Guayaquil, Guayaquil food, Guayaquil souvenirs, Guayaquil historical sites, Malecon 2000, Las Penas neighborhood, Ecuadorian coastal cuisine, Guayaquil attractions",
     summary:
       "Guayaquil, Ecuador’s largest city and main port, is a bustling coastal hub known for its vibrant culture, modern riverfront, and historic charm. Whether you’re drawn by its history, cuisine, or urban energy, Guayaquil offers a unique perspective on Ecuadorian life.",
     metaDescription:
-      "Guayaquil travel guide: the Malecón 2000, Las Peñas, local seafood and culture in Ecuador's largest city and main port.",
+      "Guayaquil travel guide: the Malecon 2000, Las Penas, local seafood and culture in Ecuador's largest city and main port.",
     content: `
         <p>Guayaquil, Ecuador’s largest city and main port, is a bustling coastal hub known for its vibrant culture, modern riverfront, and historic charm. Whether you’re drawn by its history, cuisine, or urban energy, Guayaquil offers a unique perspective on Ecuadorian life.</p>
     
         <h2>What Are the Most Popular Areas to Visit in Guayaquil?</h2>
         <ul>
-          <li><strong>Malecón 2000:</strong> A scenic boardwalk along the Guayas River featuring gardens, museums, shops, and restaurants.</li>
-          <li><strong>Las Peñas:</strong> A colorful, colonial-era neighborhood with art galleries, cafés, and panoramic views from Cerro Santa Ana.</li>
-          <li><strong>Parque Histórico:</strong> A cultural park showcasing Ecuadorian wildlife, architecture, and traditions.</li>
+          <li><strong>Malecon 2000:</strong> A scenic boardwalk along the Guayas River featuring gardens, museums, shops, and restaurants.</li>
+          <li><strong>Las Penas:</strong> A colorful, colonial-era neighborhood with art galleries, cafes, and panoramic views from Cerro Santa Ana.</li>
+          <li><strong>Parque Historico:</strong> A cultural park showcasing Ecuadorian wildlife, architecture, and traditions.</li>
           <li><strong>Urdesa:</strong> A trendy residential and commercial area with popular dining spots and boutiques.</li>
-          <li><strong>Samborondón:</strong> A modern suburb with shopping malls, upscale restaurants, and cultural centers.</li>
+          <li><strong>Samborondon:</strong> A modern suburb with shopping malls, upscale restaurants, and cultural centers.</li>
         </ul>
     
         <h2>What Are the Best Products to Buy in Guayaquil?</h2>
@@ -1476,7 +1476,7 @@ export const posts = [
           <li><strong>Cacao and Chocolate:</strong> Guayaquil is a major hub for Ecuador's renowned cacao production and fine chocolate products.</li>
           <li><strong>Handicrafts:</strong> Find artisanal jewelry, tagua nut items, and traditional crafts in local markets.</li>
           <li><strong>Panama Hats:</strong> Though originating from Cuenca, these hats are widely sold in Guayaquil markets and stores.</li>
-          <li><strong>Local Artwork:</strong> Las Peñas is home to painters and sculptors selling original art inspired by the city's culture and landscape.</li>
+          <li><strong>Local Artwork:</strong> Las Penas is home to painters and sculptors selling original art inspired by the city's culture and landscape.</li>
           <li><strong>Coastal Spices & Coffee:</strong> Regional spices and Ecuadorian-grown coffee make great culinary souvenirs.</li>
         </ul>
     
@@ -1491,15 +1491,15 @@ export const posts = [
     
         <h2>What Are the Best Historical Places to Visit in Guayaquil?</h2>
         <ul>
-          <li><strong>Las Peñas Historic District:</strong> The oldest part of the city, with cobblestone streets and colonial-style homes.</li>
+          <li><strong>Las Penas Historic District:</strong> The oldest part of the city, with cobblestone streets and colonial-style homes.</li>
           <li><strong>Cerro Santa Ana:</strong> Climb the stairs to this hilltop for sweeping views and visit its historic lighthouse and chapel.</li>
-          <li><strong>La Rotonda:</strong> A monument on the Malecón commemorating the 1822 meeting between Simón Bolívar and José de San Martín.</li>
+          <li><strong>La Rotonda:</strong> A monument on the Malecon commemorating the 1822 meeting between Simon Bolivar and Jose de San Martin.</li>
           <li><strong>Parque Seminario:</strong> Also known as Iguana Park, this small plaza is famous for its resident iguanas and beautiful cathedral nearby.</li>
           <li><strong>Museo Municipal:</strong> A museum showcasing Guayaquil’s pre-Columbian and colonial history, located downtown.</li>
         </ul>
     
         <hr/>
-        <p>Guayaquil is a dynamic gateway to the Pacific coast and Galapagos Islands, rich in culture, commerce, and community spirit. Whether strolling the Malecón, sampling coastal delicacies, or exploring historic sites, the city reveals a multifaceted and authentic Ecuadorian experience.</p>
+        <p>Guayaquil is a dynamic gateway to the Pacific coast and Galapagos Islands, rich in culture, commerce, and community spirit. Whether strolling the Malecon, sampling coastal delicacies, or exploring historic sites, the city reveals a multifaceted and authentic Ecuadorian experience.</p>
       `,
     image: "/images/guayaquil.jpg",
   },
@@ -1637,7 +1637,7 @@ export const posts = [
         <ul>
           <li><strong>Olive Oil:</strong> Croatia is known for its high-quality olive oils, particularly from the Istrian and Dalmatian regions.</li>
           <li><strong>Lavender Products:</strong> The island of Hvar is famous for its lavender, and you can find various lavender-based products such as oils, soaps, and perfumes.</li>
-          <li><strong>Wine:</strong> Croatia produces some excellent wines, particularly from regions like Istria, Dalmatia, and the Pelješac Peninsula.</li>
+          <li><strong>Wine:</strong> Croatia produces some excellent wines, particularly from regions like Istria, Dalmatia, and the Peljesac Peninsula.</li>
           <li><strong>Truffle Products:</strong> Istria is also known for its truffles, which are used in a variety of local dishes and sold as oils, sauces, and even fresh truffles.</li>
           <li><strong>Croatian Lace:</strong> A traditional craft, especially popular in the city of Pag, where lace-making dates back centuries.</li>
         </ul>
@@ -1701,7 +1701,7 @@ export const posts = [
           <li><strong>Pasticada:</strong> A slow-cooked beef dish in red wine and spices, often served with gnocchi or mashed potatoes, a hearty and flavorful meal.</li>
           <li><strong>Grilled Fish:</strong> The island’s coastal location makes it ideal for fresh seafood, and you can enjoy perfectly grilled fish such as sea bass and grouper at local tavernas.</li>
           <li><strong>Brudet:</strong> A seafood stew made with a variety of fish, shellfish, and tomatoes, served with polenta — a true coastal specialty.</li>
-          <li><strong>Rozata:</strong> A traditional Dalmatian custard dessert, similar to crème brûlée, flavored with caramel and a hint of lemon.</li>
+          <li><strong>Rozata:</strong> A traditional Dalmatian custard dessert, similar to creme brulee, flavored with caramel and a hint of lemon.</li>
         </ul>
     
         <h2>What Are the Best Historical Places to Visit in Hvar?</h2>
@@ -1751,7 +1751,7 @@ export const posts = [
         <h2>What Are the Must-Try Foods in Montenegro?</h2>
         <ul>
           <li><strong>Cevapi:</strong> Grilled minced meat sausages served with flatbread, chopped onions, and creamy kaymak — a Balkan favorite.</li>
-          <li><strong>Njeguški Pršut:</strong> A smoked and dried ham from the village of Njeguši, known for its distinct aroma and flavor.</li>
+          <li><strong>Njeguski Prsut:</strong> A smoked and dried ham from the village of Njegusi, known for its distinct aroma and flavor.</li>
           <li><strong>Kacamak:</strong> A traditional dish made from cornmeal, potatoes, and cheese — warm, hearty, and rustic.</li>
           <li><strong>Seafood:</strong> On the coast, enjoy fresh catches like grilled squid, octopus salad, and black risotto made with cuttlefish ink.</li>
           <li><strong>Baklava:</strong> A sweet, layered pastry with nuts and syrup, showing Montenegro’s Ottoman culinary influence.</li>
@@ -1789,7 +1789,7 @@ export const posts = [
           <li><strong>Kotor Bay (Boka Bay):</strong> Often compared to a fjord, this bay offers stunning views, tranquil waters, and access to surrounding villages.</li>
           <li><strong>Ladder of Kotor:</strong> A historical hiking trail offering panoramic views of the bay and town from the mountains above.</li>
           <li><strong>Dobrota:</strong> A quiet seaside area just outside the Old Town, known for its waterfront paths and luxury stays.</li>
-          <li><strong>Muo and Prčanj:</strong> Traditional coastal villages near Kotor with stone houses and scenic promenades.</li>
+          <li><strong>Muo and Prcanj:</strong> Traditional coastal villages near Kotor with stone houses and scenic promenades.</li>
         </ul>
     
         <h2>What Are the Best Products to Buy in Kotor?</h2>
@@ -1805,7 +1805,7 @@ export const posts = [
         <ul>
           <li><strong>Black Risotto:</strong> A seafood risotto made with cuttlefish ink — rich, flavorful, and traditional to the Adriatic coast.</li>
           <li><strong>Buzara:</strong> A seafood stew with shrimp or mussels cooked in white wine, garlic, and parsley.</li>
-          <li><strong>Njeguski Pršut:</strong> Smoked ham from the nearby village of Njeguši, often served with cheese and olives.</li>
+          <li><strong>Njeguski Prsut:</strong> Smoked ham from the nearby village of Njegusi, often served with cheese and olives.</li>
           <li><strong>Baklava:</strong> A sweet pastry of Turkish influence, filled with nuts and honey syrup.</li>
           <li><strong>Fresh Fish:</strong> Sea bream, sea bass, and squid grilled and served with seasonal vegetables and olive oil.</li>
         </ul>
@@ -2101,7 +2101,7 @@ export const posts = [
     summary:
       "Havana, the capital of Cuba, is a city frozen in time — where classic cars cruise along colorful streets and the rhythms of salsa echo from every corner. Rich in culture, history, and charm, Havana invites visitors to explore its vibrant neighborhoods, taste its authentic cuisine, and discover its iconic heritage.",
     metaDescription:
-      "Havana travel guide: Old Havana, classic cars, the Malecón, salsa, Cuban food and colonial history in Cuba's timeless capital.",
+      "Havana travel guide: Old Havana, classic cars, the Malecon, salsa, Cuban food and colonial history in Cuba's timeless capital.",
     content: `
         <p>Havana, the capital of Cuba, is a city frozen in time — where classic cars cruise along colorful streets and the rhythms of salsa echo from every corner. Rich in culture, history, and charm, Havana invites visitors to explore its vibrant neighborhoods, taste its authentic cuisine, and discover its iconic heritage.</p>
     
@@ -2111,7 +2111,7 @@ export const posts = [
           <li><strong>Vedado:</strong> A modern district known for 20th-century mansions, trendy restaurants, and the iconic Hotel Nacional.</li>
           <li><strong>Centro Habana:</strong> Bustling and authentic, this area offers local life, historic buildings, and hidden gems.</li>
           <li><strong>Miramar:</strong> An upscale area with embassies, luxury hotels, and seaside villas.</li>
-          <li><strong>Malecón:</strong> The famous seaside boulevard that stretches along the coast, perfect for walks, sunsets, and music.</li>
+          <li><strong>Malecon:</strong> The famous seaside boulevard that stretches along the coast, perfect for walks, sunsets, and music.</li>
         </ul>
     
         <h2>What Are the Best Products to Buy in Havana?</h2>
@@ -2138,7 +2138,7 @@ export const posts = [
           <li><strong>Castillo del Morro:</strong> A 16th-century fortress guarding Havana Bay, offering panoramic views and pirate history.</li>
           <li><strong>Plaza de la Catedral:</strong> A beautiful baroque square home to the Havana Cathedral and colonial charm.</li>
           <li><strong>Revolution Museum:</strong> Located in the former Presidential Palace, it showcases Cuba’s revolutionary past.</li>
-          <li><strong>Finca Vigía:</strong> The home of Ernest Hemingway, preserved as it was when he lived and wrote in Cuba.</li>
+          <li><strong>Finca Vigia:</strong> The home of Ernest Hemingway, preserved as it was when he lived and wrote in Cuba.</li>
         </ul>
     
         <hr/>
@@ -2164,14 +2164,14 @@ export const posts = [
           <li><strong>Leopoldstadt:</strong> Located between the Danube and the Donaukanal, it's known for the Prater park and the iconic Ferris wheel.</li>
           <li><strong>Neubau:</strong> A trendy district filled with museums, boutiques, and cafes, especially along the MuseumsQuartier.</li>
           <li><strong>Wieden:</strong> A charming area with Art Nouveau architecture, cozy restaurants, and the famous Naschmarkt.</li>
-          <li><strong>Hietzing:</strong> A quieter residential district, home to Schönbrunn Palace and beautiful gardens.</li>
+          <li><strong>Hietzing:</strong> A quieter residential district, home to Schonbrunn Palace and beautiful gardens.</li>
         </ul>
     
         <h2>What Are the Best Products to Buy in Vienna?</h2>
         <ul>
           <li><strong>Porcelain & Crystal:</strong> Viennese porcelain and Swarovski crystal make elegant souvenirs.</li>
           <li><strong>Mozartkugeln:</strong> Chocolate confections filled with marzipan and nougat, named after Mozart.</li>
-          <li><strong>Vienna Coffee:</strong> Traditional coffee beans and accessories from historic coffeehouses like Café Central.</li>
+          <li><strong>Vienna Coffee:</strong> Traditional coffee beans and accessories from historic coffeehouses like Cafe Central.</li>
           <li><strong>Austrian Wine:</strong> Particularly white wines from regions near Vienna, available in many specialty shops.</li>
           <li><strong>Traditional Clothing:</strong> Items like dirndls and lederhosen are sold in artisan boutiques and markets.</li>
         </ul>
@@ -2187,7 +2187,7 @@ export const posts = [
     
         <h2>What Are the Best Historical Places to Visit in Vienna?</h2>
         <ul>
-          <li><strong>Schönbrunn Palace:</strong> A former imperial summer residence with magnificent gardens and baroque interiors.</li>
+          <li><strong>Schonbrunn Palace:</strong> A former imperial summer residence with magnificent gardens and baroque interiors.</li>
           <li><strong>Hofburg Palace:</strong> The historic seat of the Habsburg dynasty, now housing museums and the Austrian president’s office.</li>
           <li><strong>St. Stephen's Cathedral:</strong> A gothic masterpiece located at the heart of the city.</li>
           <li><strong>Belvedere Palace:</strong> A baroque palace complex that includes art galleries with works by Klimt and other masters.</li>
@@ -2205,19 +2205,19 @@ export const posts = [
     keywords:
       "Istanbul travel guide, Best places to visit in Istanbul, Things to do in Istanbul, Turkish street food, Istanbul historical landmarks, Popular Istanbul neighborhoods, Shopping in Istanbul, What to eat in Istanbul, Istanbul cultural sites, Istanbul tourist attractions",
     summary:
-      "Istanbul, the vibrant heart of Turkey, bridges two continents and countless centuries of history. From bustling bazaars and grand mosques to modern art galleries and seaside cafes, the city offers an unforgettable blend of East and West.",
+      "Istanbul, the vibrant heart of Turkiye, bridges two continents and countless centuries of history. From bustling bazaars and grand mosques to modern art galleries and seaside cafes, the city offers an unforgettable blend of East and West.",
     metaDescription:
       "Istanbul travel guide: Hagia Sophia, the Grand Bazaar, Bosphorus views, Turkish food and history in the city bridging two continents.",
     content: `
-        <p>Istanbul, the vibrant heart of Turkey, bridges two continents and countless centuries of history. From bustling bazaars and grand mosques to modern art galleries and seaside cafes, the city offers an unforgettable blend of East and West.</p>
+        <p>Istanbul, the vibrant heart of Turkiye, bridges two continents and countless centuries of history. From bustling bazaars and grand mosques to modern art galleries and seaside cafes, the city offers an unforgettable blend of East and West.</p>
     
         <h2>What Are the Most Popular Areas to Visit in Istanbul?</h2>
         <ul>
           <li><strong>Sultanahmet:</strong> The historical center featuring Hagia Sophia, the Blue Mosque, and Topkapi Palace.</li>
           <li><strong>Taksim & Istiklal Street:</strong> A modern hub filled with shops, cafes, nightlife, and cultural venues.</li>
-          <li><strong>Karaköy:</strong> A trendy neighborhood with galleries, street art, boutique hotels, and seaside eateries.</li>
-          <li><strong>Ortaköy:</strong> Known for its charming mosque on the Bosphorus and vibrant weekend markets.</li>
-          <li><strong>Üsküdar & Kadıköy:</strong> Located on the Asian side, offering traditional Turkish life, scenic views, and local flavors.</li>
+          <li><strong>Karakoy:</strong> A trendy neighborhood with galleries, street art, boutique hotels, and seaside eateries.</li>
+          <li><strong>Ortakoy:</strong> Known for its charming mosque on the Bosphorus and vibrant weekend markets.</li>
+          <li><strong>Uskudar & Kadikoy:</strong> Located on the Asian side, offering traditional Turkish life, scenic views, and local flavors.</li>
         </ul>
     
         <h2>What Are the Best Products to Buy in Istanbul?</h2>
@@ -2231,11 +2231,11 @@ export const posts = [
     
         <h2>What Are the Must-Try Foods in Istanbul?</h2>
         <ul>
-          <li><strong>Kebabs:</strong> From döner to şiş kebab, Istanbul offers a rich variety of grilled meats.</li>
+          <li><strong>Kebabs:</strong> From doner to sis kebab, Istanbul offers a rich variety of grilled meats.</li>
           <li><strong>Simit:</strong> A sesame-coated bread ring, perfect with Turkish tea.</li>
-          <li><strong>Balık Ekmek:</strong> Grilled fish sandwich, often sold near Eminönü by the Bosphorus.</li>
-          <li><strong>Meze:</strong> Small appetizers served with rakı, including hummus, stuffed vine leaves, and ezme.</li>
-          <li><strong>Künefe & Baklava:</strong> Rich desserts made with cheese or nuts, soaked in syrup and loved by locals and tourists alike.</li>
+          <li><strong>Balik Ekmek:</strong> Grilled fish sandwich, often sold near Eminonu by the Bosphorus.</li>
+          <li><strong>Meze:</strong> Small appetizers served with raki, including hummus, stuffed vine leaves, and ezme.</li>
+          <li><strong>Kunefe & Baklava:</strong> Rich desserts made with cheese or nuts, soaked in syrup and loved by locals and tourists alike.</li>
         </ul>
     
         <h2>What Are the Best Historical Places to Visit in Istanbul?</h2>
@@ -2256,19 +2256,19 @@ export const posts = [
     slug: "discover-antalya",
     title: "Antalya",
     keywords:
-      "Antalya travel guide, Best places in Antalya, Things to do in Antalya, Antalya beaches, Antalya historical sites, Turkish cuisine in Antalya, Antalya shopping, Antalya cultural attractions, Antalya old town, Mediterranean Turkey",
+      "Antalya travel guide, Best places in Antalya, Things to do in Antalya, Antalya beaches, Antalya historical sites, Turkish cuisine in Antalya, Antalya shopping, Antalya cultural attractions, Antalya old town, Mediterranean Turkiye",
     summary:
-      "Antalya, the jewel of Turkey's Mediterranean coast, offers a stunning mix of sun-soaked beaches, ancient ruins, vibrant bazaars, and scenic mountains. With its rich history and modern resorts, Antalya is a perfect destination for both relaxation and exploration.",
+      "Antalya, the jewel of Turkiye's Mediterranean coast, offers a stunning mix of sun-soaked beaches, ancient ruins, vibrant bazaars, and scenic mountains. With its rich history and modern resorts, Antalya is a perfect destination for both relaxation and exploration.",
     metaDescription:
-      "Antalya travel guide: Mediterranean beaches, Kaleiçi old town, ancient ruins, waterfalls and Turkish food on Turkey's Riviera.",
+      "Antalya travel guide: Mediterranean beaches, Kaleici old town, ancient ruins, waterfalls and Turkish food on Turkiye's Riviera.",
     content: `
-        <p>Antalya, the jewel of Turkey's Mediterranean coast, offers a stunning mix of sun-soaked beaches, ancient ruins, vibrant bazaars, and scenic mountains. With its rich history and modern resorts, Antalya is a perfect destination for both relaxation and exploration.</p>
+        <p>Antalya, the jewel of Turkiye's Mediterranean coast, offers a stunning mix of sun-soaked beaches, ancient ruins, vibrant bazaars, and scenic mountains. With its rich history and modern resorts, Antalya is a perfect destination for both relaxation and exploration.</p>
     
         <h2>What Are the Most Popular Areas to Visit in Antalya?</h2>
         <ul>
-          <li><strong>Kaleiçi (Old Town):</strong> A charming historic district with narrow cobbled streets, Ottoman-era houses, boutique hotels, and the iconic Hadrian’s Gate.</li>
+          <li><strong>Kaleici (Old Town):</strong> A charming historic district with narrow cobbled streets, Ottoman-era houses, boutique hotels, and the iconic Hadrian’s Gate.</li>
           <li><strong>Lara Beach:</strong> A long, sandy beach lined with luxury resorts and lively beach clubs.</li>
-          <li><strong>Konyaaltı Beach:</strong> A pebbled coastline backed by the Taurus Mountains, perfect for swimming and relaxing.</li>
+          <li><strong>Konyaalti Beach:</strong> A pebbled coastline backed by the Taurus Mountains, perfect for swimming and relaxing.</li>
           <li><strong>Belek:</strong> Known for its upscale golf resorts and all-inclusive hotels, popular with international visitors.</li>
           <li><strong>Side:</strong> A seaside town with Roman ruins and beautiful beaches, perfect for day trips from the city center.</li>
         </ul>
@@ -2285,8 +2285,8 @@ export const posts = [
         <h2>What Are the Must-Try Foods in Antalya?</h2>
         <ul>
           <li><strong>Piyaz:</strong> A local bean salad made with tahini, garlic, and vinegar — unique to the Antalya region.</li>
-          <li><strong>Tandır Kebabı:</strong> Slow-cooked lamb served with flatbread and spices.</li>
-          <li><strongGözleme:</strong> Thin savory flatbreads filled with cheese, spinach, or potatoes, often made fresh at markets.</li>
+          <li><strong>Tandir Kebabi:</strong> Slow-cooked lamb served with flatbread and spices.</li>
+          <li><strongGozleme:</strong> Thin savory flatbreads filled with cheese, spinach, or potatoes, often made fresh at markets.</li>
           <li><strong>Seafood:</strong> Fresh grilled fish, calamari, and shrimp are staples along the coast.</li>
           <li><strong>Dondurma (Turkish Ice Cream):</strong> Known for its chewy texture and made with goat milk and mastic.</li>
         </ul>
@@ -2297,7 +2297,7 @@ export const posts = [
           <li><strong>Aspendos Theater:</strong> One of the best-preserved Roman theaters in the world, still used for performances today.</li>
           <li><strong>Perge Ancient City:</strong> A sprawling archaeological site with a stadium, baths, columns, and Roman gates.</li>
           <li><strong>Termessos:</strong> A mountain-top city with dramatic ruins and panoramic views, located in a national park.</li>
-          <li><strong>Antalya Museum:</strong> One of Turkey’s most important museums, featuring artifacts from the surrounding region’s ancient civilizations.</li>
+          <li><strong>Antalya Museum:</strong> One of Turkiye’s most important museums, featuring artifacts from the surrounding region’s ancient civilizations.</li>
         </ul>
     
         <hr/>
@@ -2306,18 +2306,18 @@ export const posts = [
     image: "/images/antalya.jpg",
   },
   {
-    slug: "discover-turkey",
-    title: "Turkey",
+    slug: "discover-turkiye",
+    title: "Turkiye",
     keywords:
-      "Turkey travel guide, Best places in Turkey, Turkish food, Historical sites in Turkey, Things to do in Turkey, Turkish souvenirs, Popular Turkish destinations, Culture of Turkey, UNESCO sites in Turkey, Travel Turkey tips",
+      "Turkiye travel guide, Best places in Turkiye, Turkish food, Historical sites in Turkiye, Things to do in Turkiye, Turkish souvenirs, Popular Turkish destinations, Culture of Turkiye, UNESCO sites in Turkiye, Travel Turkiye tips",
     summary:
-      "Turkey, where East meets West, is a country full of breathtaking landscapes, ancient civilizations, rich cuisine, and warm hospitality. From its coastal towns to bustling cities and remote mountains, Turkey offers an unforgettable journey through history and culture.",
+      "Turkiye, where East meets West, is a country full of breathtaking landscapes, ancient civilizations, rich cuisine, and warm hospitality. From its coastal towns to bustling cities and remote mountains, Turkiye offers an unforgettable journey through history and culture.",
     metaDescription:
-      "Turkey travel guide: Istanbul, Cappadocia and the coast, ancient sites, Turkish cuisine and products where East meets West.",
+      "Turkiye travel guide: Istanbul, Cappadocia and the coast, ancient sites, Turkish cuisine and products where East meets West.",
     content: `
-        <p>Turkey, where East meets West, is a country full of breathtaking landscapes, ancient civilizations, rich cuisine, and warm hospitality. From its coastal towns to bustling cities and remote mountains, Turkey offers an unforgettable journey through history and culture.</p>
+        <p>Turkiye, where East meets West, is a country full of breathtaking landscapes, ancient civilizations, rich cuisine, and warm hospitality. From its coastal towns to bustling cities and remote mountains, Turkiye offers an unforgettable journey through history and culture.</p>
     
-        <h2>What Are the Most Popular Areas to Visit in Turkey?</h2>
+        <h2>What Are the Most Popular Areas to Visit in Turkiye?</h2>
         <ul>
           <li><strong>Istanbul:</strong> A mesmerizing city straddling Europe and Asia, home to landmarks like Hagia Sophia and the Grand Bazaar.</li>
           <li><strong>Cappadocia:</strong> Famous for its fairy chimneys, underground cities, and hot air balloon rides over surreal landscapes.</li>
@@ -2326,39 +2326,39 @@ export const posts = [
           <li><strong>Bodrum:</strong> A lively seaside town known for its nightlife, beaches, and the remains of the Mausoleum of Halicarnassus.</li>
         </ul>
     
-        <h2>What Are the Best Products to Buy in Turkey?</h2>
+        <h2>What Are the Best Products to Buy in Turkiye?</h2>
         <ul>
           <li><strong>Turkish Carpets & Kilims:</strong> Handwoven textiles known for their unique patterns and symbolism.</li>
           <li><strong>Olive Oil & Soaps:</strong> Natural and aromatic, produced especially in the Aegean region.</li>
           <li><strong>Ceramics & Pottery:</strong> Colorful handmade items with intricate Ottoman and Seljuk designs.</li>
           <li><strong>Spices & Teas:</strong> Rich blends including sumac, pul biber, and fragrant apple or black tea.</li>
-          <li><strong>Jewelry & Evil Eye Charms:</strong> Traditional silver and gold jewelry, and “nazar boncuğu” for protection.</li>
+          <li><strong>Jewelry & Evil Eye Charms:</strong> Traditional silver and gold jewelry, and “nazar boncugu” for protection.</li>
         </ul>
     
-        <h2>What Are the Must-Try Foods in Turkey?</h2>
+        <h2>What Are the Must-Try Foods in Turkiye?</h2>
         <ul>
           <li><strong>Kebabs:</strong> From Adana to Urfa, every region has its own version of grilled meat dishes.</li>
           <li><strong>Meze:</strong> Small appetizer plates that include eggplant salad, haydari, and stuffed grape leaves.</li>
           <li><strong>Baklava:</strong> Rich layered pastry made with pistachios or walnuts, soaked in syrup.</li>
           <li><strong>Menemen:</strong> A Turkish-style scrambled egg dish with tomatoes, peppers, and spices.</li>
           <li><strong>Manti:</strong> Tiny dumplings filled with meat and served with yogurt and garlic butter.</li>
-          <li><strong>Simit & Çay:</strong> A sesame-covered bread ring often paired with a glass of black tea.</li>
+          <li><strong>Simit & Cay:</strong> A sesame-covered bread ring often paired with a glass of black tea.</li>
         </ul>
     
-        <h2>What Are the Best Historical Places to Visit in Turkey?</h2>
+        <h2>What Are the Best Historical Places to Visit in Turkiye?</h2>
         <ul>
           <li><strong>Ephesus:</strong> One of the best-preserved Roman cities, home to the Temple of Artemis and the Library of Celsus.</li>
-          <li><strong>Göbekli Tepe:</strong> The world’s oldest known temple complex, dating back over 11,000 years.</li>
-          <li><strong>Troy:</strong> The legendary ancient city associated with Homer’s Iliad, located near Çanakkale.</li>
+          <li><strong>Gobekli Tepe:</strong> The world’s oldest known temple complex, dating back over 11,000 years.</li>
+          <li><strong>Troy:</strong> The legendary ancient city associated with Homer’s Iliad, located near Canakkale.</li>
           <li><strong>Mount Nemrut:</strong> A mysterious site with giant statues and royal tombs on a mountain summit.</li>
           <li><strong>Pamukkale & Hierapolis:</strong> Thermal terraces of white travertine alongside Roman ruins.</li>
           <li><strong>Sumela Monastery:</strong> A stunning cliffside Greek Orthodox monastery in the Black Sea region.</li>
         </ul>
     
         <hr/>
-        <p>From the ruins of empires to vibrant bazaars and unforgettable cuisine, Turkey’s depth of culture and history is unmatched. Whether you're drifting above Cappadocia at sunrise or sipping tea beside the Bosphorus, Turkey invites you to explore its timeless beauty.</p>
+        <p>From the ruins of empires to vibrant bazaars and unforgettable cuisine, Turkiye’s depth of culture and history is unmatched. Whether you're drifting above Cappadocia at sunrise or sipping tea beside the Bosphorus, Turkiye invites you to explore its timeless beauty.</p>
       `,
-    image: "/images/turkey.jpg",
+    image: "/images/turkiye.jpg",
   },
   {
     slug: "discover-dublin",
@@ -2484,7 +2484,7 @@ export const posts = [
           <li><strong>Luxembourg City:</strong> The capital is known for its dramatic cliffs, the Bock Casemates, and a charming mix of old and new architecture.</li>
           <li><strong>Vianden:</strong> A picturesque town famous for its stunning hilltop castle and Victor Hugo Museum.</li>
           <li><strong>Clervaux:</strong> Nestled in the Ardennes, this area features a beautiful Benedictine Abbey and WWII history.</li>
-          <li><strong>Müllerthal:</strong> Also called “Little Switzerland,” known for its hiking trails, rock formations, and lush forests.</li>
+          <li><strong>Mullerthal:</strong> Also called “Little Switzerland,” known for its hiking trails, rock formations, and lush forests.</li>
           <li><strong>Echternach:</strong> The oldest town in Luxembourg, offering a rich cultural heritage and a beautiful basilica.</li>
         </ul>
     
@@ -2503,7 +2503,7 @@ export const posts = [
           <li><strong>Gromperekichelcher:</strong> Crispy spiced potato cakes, often found at street markets and fairs.</li>
           <li><strong>Bouneschlupp:</strong> A hearty green bean soup with potatoes, onions, and bacon.</li>
           <li><strong>Quetschentaart:</strong> A seasonal plum tart, popular in late summer and early autumn.</li>
-          <li><strong>Paschtéit:</strong> Puff pastry filled with a creamy meat or mushroom ragout.</li>
+          <li><strong>Paschteit:</strong> Puff pastry filled with a creamy meat or mushroom ragout.</li>
         </ul>
     
         <h2>What Are the Best Historical Places to Visit in Luxembourg?</h2>
@@ -2606,10 +2606,10 @@ export const posts = [
     
         <h2>What Are the Must-Try Foods in Ho Chi Minh City?</h2>
         <ul>
-          <li><strong>Phở:</strong> Vietnam’s most famous noodle soup, usually with beef or chicken, served with fresh herbs.</li>
-          <li><strong>Banh Mì:</strong> A French-inspired sandwich with pickled veggies, meats, and pate on a crispy baguette.</li>
-          <li><strong>Cơm Tấm:</strong> Broken rice served with grilled pork, egg, pickles, and fish sauce.</li>
-          <li><strong>Gỏi Cuốn:</strong> Fresh spring rolls filled with shrimp, herbs, and vermicelli, served with peanut sauce.</li>
+          <li><strong>Pho:</strong> Vietnam’s most famous noodle soup, usually with beef or chicken, served with fresh herbs.</li>
+          <li><strong>Banh Mi:</strong> A French-inspired sandwich with pickled veggies, meats, and pate on a crispy baguette.</li>
+          <li><strong>Com Tam:</strong> Broken rice served with grilled pork, egg, pickles, and fish sauce.</li>
+          <li><strong>Goi Cuon:</strong> Fresh spring rolls filled with shrimp, herbs, and vermicelli, served with peanut sauce.</li>
           <li><strong>Hu Tieu:</strong> A Southern Vietnamese noodle soup with clear broth and pork or seafood toppings.</li>
         </ul>
     
@@ -2623,7 +2623,7 @@ export const posts = [
         </ul>
     
         <hr/>
-        <p>Ho Chi Minh City is a vibrant mix of history and modernity. From savoring a bowl of phở at a street stall to exploring colonial buildings and wartime relics, the city invites visitors to immerse themselves in Vietnam’s past, present, and ever-changing future.</p>
+        <p>Ho Chi Minh City is a vibrant mix of history and modernity. From savoring a bowl of pho at a street stall to exploring colonial buildings and wartime relics, the city invites visitors to immerse themselves in Vietnam’s past, present, and ever-changing future.</p>
       `,
     image: "/images/ho-chi-minh-city.jpg",
   },
@@ -2660,7 +2660,7 @@ export const posts = [
         <h2>What Are the Must-Try Foods in Athens?</h2>
         <ul>
           <li><strong>Souvlaki:</strong> Grilled meat skewers often served in pita with tzatziki, tomato, and onion.</li>
-          <li><strong>Moussaka:</strong> A layered eggplant dish baked with minced meat and béchamel sauce.</li>
+          <li><strong>Moussaka:</strong> A layered eggplant dish baked with minced meat and bechamel sauce.</li>
           <li><strong>Dolmades:</strong> Vine leaves stuffed with rice, herbs, and sometimes meat.</li>
           <li><strong>Spanakopita:</strong> A spinach and feta cheese pie wrapped in crispy phyllo dough.</li>
           <li><strong>Loukoumades:</strong> Greek-style doughnuts soaked in honey and sprinkled with cinnamon or sesame.</li>
@@ -2696,8 +2696,8 @@ export const posts = [
         <ul>
           <li><strong>Old Town (Stari Grad):</strong> A maze of narrow cobblestone streets surrounding Diocletian’s Palace, filled with cafes, bars, and history.</li>
           <li><strong>Riva Promenade:</strong> The seaside boardwalk lined with palm trees, restaurants, and perfect spots to watch the sunset.</li>
-          <li><strong>Bačvice:</strong> Famous for its sandy beach and lively nightlife, popular with locals and tourists alike.</li>
-          <li><strong>Veli Varoš:</strong> A traditional neighborhood with stone houses and authentic Croatian charm.</li>
+          <li><strong>Bacvice:</strong> Famous for its sandy beach and lively nightlife, popular with locals and tourists alike.</li>
+          <li><strong>Veli Varos:</strong> A traditional neighborhood with stone houses and authentic Croatian charm.</li>
           <li><strong>Marjan Hill:</strong> A forested park ideal for hiking and panoramic views of the city and sea.</li>
         </ul>
     
@@ -2713,7 +2713,7 @@ export const posts = [
         <h2>What Are the Must-Try Foods in Split?</h2>
         <ul>
           <li><strong>Pasticada:</strong> A slow-cooked beef stew marinated in vinegar and spices, served with gnocchi.</li>
-          <li><strong>Black Risotto (Crni Rižot):</strong> A squid ink seafood risotto rich in Mediterranean flavor.</li>
+          <li><strong>Black Risotto (Crni Rizot):</strong> A squid ink seafood risotto rich in Mediterranean flavor.</li>
           <li><strong>Grilled Fish:</strong> Fresh catch of the day, often served with Swiss chard and potatoes.</li>
           <li><strong>Peka:</strong> Meat or seafood and vegetables slow-cooked under a bell-like dome.</li>
           <li><strong>Fritule:</strong> Mini Croatian doughnuts dusted with sugar, especially popular during holidays.</li>
@@ -3012,16 +3012,16 @@ export const posts = [
 
         <h2>What Are the Most Popular Areas to Visit in Stockholm?</h2>
         <ul>
-          <li><strong>Gamla Stan:</strong> The Old Town with medieval streets, colorful houses, and charming cafés.</li>
-          <li><strong>Södermalm:</strong> A trendy district known for hip cafés, boutiques, and a creative vibe.</li>
-          <li><strong>Djurgården:</strong> A green island home to museums like the Vasa Museum and Skansen.</li>
-          <li><strong>Östermalm:</strong> An upscale area with elegant shops, fine dining, and nightlife.</li>
+          <li><strong>Gamla Stan:</strong> The Old Town with medieval streets, colorful houses, and charming cafes.</li>
+          <li><strong>Sodermalm:</strong> A trendy district known for hip cafes, boutiques, and a creative vibe.</li>
+          <li><strong>Djurgarden:</strong> A green island home to museums like the Vasa Museum and Skansen.</li>
+          <li><strong>Ostermalm:</strong> An upscale area with elegant shops, fine dining, and nightlife.</li>
           <li><strong>Norrmalm:</strong> Stockholm’s commercial heart with shopping centers and cultural venues.</li>
         </ul>
 
         <h2>What Are the Best Products to Buy in Stockholm?</h2>
         <ul>
-          <li><strong>Scandinavian Design:</strong> Furniture, décor, and fashion from iconic Swedish brands.</li>
+          <li><strong>Scandinavian Design:</strong> Furniture, decor, and fashion from iconic Swedish brands.</li>
           <li><strong>Handicrafts:</strong> Traditional wooden crafts and Dala horses.</li>
           <li><strong>Swedish Crystal:</strong> Elegant glassware from brands like Orrefors and Kosta Boda.</li>
           <li><strong>Sauna Accessories:</strong> Towels, oils, and items linked to Nordic wellness culture.</li>
@@ -3030,11 +3030,11 @@ export const posts = [
 
         <h2>What Are the Must-Try Foods in Stockholm?</h2>
         <ul>
-          <li><strong>Köttbullar (Swedish Meatballs):</strong> Served with lingonberry sauce and mashed potatoes.</li>
+          <li><strong>Kottbullar (Swedish Meatballs):</strong> Served with lingonberry sauce and mashed potatoes.</li>
           <li><strong>Gravlax:</strong> Cured salmon with dill, often eaten with mustard sauce.</li>
-          <li><strong>Smörgåsbord:</strong> A buffet of traditional Swedish dishes including herring, cheese, and breads.</li>
+          <li><strong>Smorgasbord:</strong> A buffet of traditional Swedish dishes including herring, cheese, and breads.</li>
           <li><strong>Cinnamon Buns (Kanelbullar):</strong> A classic Swedish pastry enjoyed with coffee during fika.</li>
-          <li><strong>Prinsesstårta:</strong> A green marzipan-covered layer cake with cream and jam.</li>
+          <li><strong>Prinsesstarta:</strong> A green marzipan-covered layer cake with cream and jam.</li>
         </ul>
 
         <h2>What Are the Best Historical Places to Visit in Stockholm?</h2>
@@ -3108,11 +3108,11 @@ export const posts = [
     slug: "discover-bergen",
     title: "Bergen",
     keywords:
-      "Bergen travel guide, Best areas in Bergen Norway, Bergen fjords, Norwegian food Bergen, Souvenirs from Bergen, Bryggen Wharf, Mount Fløyen, Bergen historical sites, Fjord cities, What to eat in Bergen",
+      "Bergen travel guide, Best areas in Bergen Norway, Bergen fjords, Norwegian food Bergen, Souvenirs from Bergen, Bryggen Wharf, Mount Floyen, Bergen historical sites, Fjord cities, What to eat in Bergen",
     summary:
       "Bergen, Norway’s picturesque coastal city, is the gateway to the fjords. Known for its colorful wooden houses, maritime history, and vibrant culture, Bergen blends natural beauty with rich traditions.",
     metaDescription:
-      "Bergen travel guide: colorful Bryggen wharf, Mount Fløyen, fjord trips and Norwegian seafood in Norway's gateway to the fjords.",
+      "Bergen travel guide: colorful Bryggen wharf, Mount Floyen, fjord trips and Norwegian seafood in Norway's gateway to the fjords.",
     content: `
         <p>Nestled between seven mountains and fjords, Bergen is Norway’s second-largest city and a UNESCO World Heritage site. Famous for its charming wharf, fresh seafood, and scenic surroundings, it’s a perfect destination for nature lovers and culture seekers alike.</p>
 
@@ -3120,7 +3120,7 @@ export const posts = [
         <ul>
           <li><strong>Bryggen Wharf:</strong> A UNESCO-listed historic harbor with colorful wooden Hanseatic buildings, shops, and museums.</li>
           <li><strong>Fish Market (Fisketorget):</strong> A bustling waterfront market selling fresh seafood and local delicacies.</li>
-          <li><strong>Mount Fløyen:</strong> Reachable by funicular for panoramic views of the city and fjords.</li>
+          <li><strong>Mount Floyen:</strong> Reachable by funicular for panoramic views of the city and fjords.</li>
           <li><strong>Mount Ulriken:</strong> The highest of Bergen’s seven mountains, ideal for hiking and cable car rides.</li>
           <li><strong>Nordnes Peninsula:</strong> A charming residential area with parks, waterfront paths, and historic houses.</li>
         </ul>
@@ -3140,7 +3140,7 @@ export const posts = [
           <li><strong>Fish Soup (Fiskesuppe):</strong> A creamy soup made with a variety of seafood, vegetables, and herbs.</li>
           <li><strong>Bergensk Fiskekaker:</strong> Traditional Bergen-style fish cakes often served with bread and mustard.</li>
           <li><strong>Reindeer Stew:</strong> A hearty dish showcasing Norway’s Arctic flavors.</li>
-          <li><strong>Kvæfjordkake:</strong> Also called “World’s Best Cake,” a layered sponge cake with meringue and cream.</li>
+          <li><strong>Kvaefjordkake:</strong> Also called “World’s Best Cake,” a layered sponge cake with meringue and cream.</li>
         </ul>
 
         <h2>What Are the Best Historical Places to Visit in Bergen?</h2>
@@ -3224,7 +3224,7 @@ export const posts = [
 
         <h2>What Are the Most Popular Areas to Visit in Malaga?</h2>
         <ul>
-          <li><strong>Old Town (Centro Histórico):</strong> A maze of pedestrian streets lined with cafes, shops, and historic landmarks.</li>
+          <li><strong>Old Town (Centro Historico):</strong> A maze of pedestrian streets lined with cafes, shops, and historic landmarks.</li>
           <li><strong>La Malagueta Beach:</strong> One of Malaga’s most popular city beaches, perfect for sunbathing and seafood dining.</li>
           <li><strong>Soho District:</strong> An urban art neighborhood with colorful street murals and creative spaces.</li>
           <li><strong>El Palo:</strong> A traditional fishing neighborhood known for its authentic seaside restaurants.</li>
@@ -3233,7 +3233,7 @@ export const posts = [
 
         <h2>What Are the Best Products to Buy in Malaga?</h2>
         <ul>
-          <li><strong>Sweet Malaga Wine:</strong> A renowned fortified wine made from local Pedro Ximénez or Moscatel grapes.</li>
+          <li><strong>Sweet Malaga Wine:</strong> A renowned fortified wine made from local Pedro Ximenez or Moscatel grapes.</li>
           <li><strong>Ceramics:</strong> Hand-painted Andalusian tiles, plates, and pottery featuring bright patterns.</li>
           <li><strong>Olive Oil:</strong> High-quality extra virgin olive oil from Andalusia’s fertile groves.</li>
           <li><strong>Esparto Grass Crafts:</strong> Traditional woven baskets, bags, and decor items.</li>
@@ -3245,7 +3245,7 @@ export const posts = [
           <li><strong>Espetos de Sardinas:</strong> Skewered sardines grilled over open fires on the beach.</li>
           <li><strong>Gazpachuelo:</strong> A warm, creamy soup with fish and mayonnaise, a local twist on gazpacho.</li>
           <li><strong>Boquerones en Vinagre:</strong> Fresh anchovies marinated in vinegar, garlic, and parsley.</li>
-          <li><strong>Fritura Malagueña:</strong> A mix of lightly fried seafood served as a sharing platter.</li>
+          <li><strong>Fritura Malaguena:</strong> A mix of lightly fried seafood served as a sharing platter.</li>
           <li><strong>Churros con Chocolate:</strong> Fried dough sticks served with thick hot chocolate for dipping.</li>
         </ul>
 
@@ -3277,7 +3277,7 @@ export const posts = [
 
         <h2>What Are the Most Popular Areas to Visit in Prague?</h2>
         <ul>
-          <li><strong>Old Town (Staré Město):</strong> The heart of Prague with the Astronomical Clock, colorful buildings, and bustling squares.</li>
+          <li><strong>Old Town (Stare Mesto):</strong> The heart of Prague with the Astronomical Clock, colorful buildings, and bustling squares.</li>
           <li><strong>Charles Bridge:</strong> The city’s iconic pedestrian bridge lined with statues and artists, connecting Old Town with Lesser Town.</li>
           <li><strong>Lesser Town (Mala Strana):</strong> A charming district with baroque architecture, gardens, and stunning views of the castle.</li>
           <li><strong>Wenceslas Square:</strong> A major shopping and entertainment boulevard filled with history and vibrant nightlife.</li>
@@ -3295,10 +3295,10 @@ export const posts = [
 
         <h2>What Are the Must-Try Foods in Prague?</h2>
         <ul>
-          <li><strong>Svíčkova:</strong> A creamy beef sirloin dish served with bread dumplings and cranberry sauce.</li>
+          <li><strong>Svickova:</strong> A creamy beef sirloin dish served with bread dumplings and cranberry sauce.</li>
           <li><strong>Goulash:</strong> Hearty beef stew with paprika, often paired with bread dumplings.</li>
-          <li><strong>Trdelník:</strong> A sweet, cinnamon-coated chimney pastry often filled with chocolate or ice cream.</li>
-          <li><strong>Vepřo-knedlo-zelo:</strong> Roast pork with dumplings and sauerkraut, a Czech classic.</li>
+          <li><strong>Trdelnik:</strong> A sweet, cinnamon-coated chimney pastry often filled with chocolate or ice cream.</li>
+          <li><strong>Vepro-knedlo-zelo:</strong> Roast pork with dumplings and sauerkraut, a Czech classic.</li>
           <li><strong>Pilsner Beer:</strong> The Czech Republic’s famous golden lager, best enjoyed in a local pub.</li>
         </ul>
 
@@ -3307,7 +3307,7 @@ export const posts = [
           <li><strong>Prague Castle:</strong> A sprawling complex including St. Vitus Cathedral and the Old Royal Palace, overlooking the city.</li>
           <li><strong>Charles Bridge:</strong> A medieval stone bridge adorned with statues and steeped in history.</li>
           <li><strong>Old Town Square:</strong> Home to the Astronomical Clock and a lively gathering spot for centuries.</li>
-          <li><strong>Vyšehrad:</strong> A historic fortress offering panoramic views of the Vltava River and city skyline.</li>
+          <li><strong>Vysehrad:</strong> A historic fortress offering panoramic views of the Vltava River and city skyline.</li>
           <li><strong>Strahov Monastery:</strong> An ancient monastery with a stunning library and rare manuscripts.</li>
         </ul>
 
@@ -3507,10 +3507,10 @@ export const posts = [
 
         <h2>What Are the Must-Try Foods in Hamburg?</h2>
         <ul>
-          <li><strong>Franzbrötchen:</strong> A sweet cinnamon pastry, a Hamburg specialty often enjoyed with coffee.</li>
-          <li><strong>Fischbrötchen:</strong> A traditional fish sandwich made with herring or salmon, a must-try at the harbor.</li>
+          <li><strong>Franzbrotchen:</strong> A sweet cinnamon pastry, a Hamburg specialty often enjoyed with coffee.</li>
+          <li><strong>Fischbrotchen:</strong> A traditional fish sandwich made with herring or salmon, a must-try at the harbor.</li>
           <li><strong>Labskaus:</strong> A hearty sailor’s dish made with corned beef, potatoes, beetroot, and topped with a fried egg.</li>
-          <li><strong>Rote Grütze:</strong> A red fruit pudding served with cream or vanilla sauce, popular across northern Germany.</li>
+          <li><strong>Rote Grutze:</strong> A red fruit pudding served with cream or vanilla sauce, popular across northern Germany.</li>
           <li><strong>Currywurst:</strong> Grilled sausage served with curry ketchup, a classic German street food favorite.</li>
         </ul>
 
@@ -3555,7 +3555,7 @@ export const posts = [
           <li><strong>Eco-Friendly Accessories:</strong> Bamboo straws, organic skincare, and sustainable beachwear from local artisans.</li>
           <li><strong>Silver Jewelry:</strong> Handmade Balinese silver crafted in nearby Celuk village.</li>
           <li><strong>Surf Gear:</strong> Custom surfboards, swimwear, and accessories made by Bali’s surf community.</li>
-          <li><strong>Home Décor:</strong> Rattan furniture and handcrafted decorations reflecting Bali’s tropical aesthetic.</li>
+          <li><strong>Home Decor:</strong> Rattan furniture and handcrafted decorations reflecting Bali’s tropical aesthetic.</li>
         </ul>
 
         <h2>What Are the Must-Try Foods in Canggu?</h2>
@@ -3585,11 +3585,11 @@ export const posts = [
     slug: "discover-sevilla",
     title: "Sevilla",
     keywords:
-      "Seville travel guide, Best areas in Seville, Sevilla attractions, Andalusian food, Spanish souvenirs, Seville tapas, Flamenco culture, Seville Cathedral, Plaza de España, Alcazar of Seville, What to eat in Seville",
+      "Seville travel guide, Best areas in Seville, Sevilla attractions, Andalusian food, Spanish souvenirs, Seville tapas, Flamenco culture, Seville Cathedral, Plaza de Espana, Alcazar of Seville, What to eat in Seville",
     summary:
       "Sevilla, the heart of Andalusia, radiates passion, color, and history. From its lively flamenco rhythms to its magnificent Moorish palaces and sun-soaked plazas, this Spanish gem offers a perfect mix of cultural depth and southern charm.",
     metaDescription:
-      "Sevilla travel guide: the Real Alcázar, Seville Cathedral, flamenco, tapas and sunny plazas in the passionate heart of Andalusia.",
+      "Sevilla travel guide: the Real Alcazar, Seville Cathedral, flamenco, tapas and sunny plazas in the passionate heart of Andalusia.",
     content: `
         <p>Located in southern Spain, <strong>Sevilla</strong> is one of the most captivating cities in Europe, blending Moorish heritage, Renaissance architecture, and the joyful energy of Andalusian life. Known for flamenco, orange trees, and timeless traditions, Sevilla enchants visitors with its warm atmosphere and architectural beauty.</p>
 
@@ -3598,8 +3598,8 @@ export const posts = [
           <li><strong>Santa Cruz:</strong> The city’s old Jewish quarter, filled with narrow streets, hidden courtyards, and flowered balconies.</li>
           <li><strong>Triana:</strong> The birthplace of flamenco and ceramic art, located across the Guadalquivir River.</li>
           <li><strong>El Arenal:</strong> A historic district home to the bullring and vibrant tapas bars.</li>
-          <li><strong>La Alameda de Hércules:</strong> A lively area known for its bohemian cafes, nightlife, and creative scene.</li>
-          <li><strong>Nervión:</strong> A modern shopping and business district with upscale boutiques and restaurants.</li>
+          <li><strong>La Alameda de Hercules:</strong> A lively area known for its bohemian cafes, nightlife, and creative scene.</li>
+          <li><strong>Nervion:</strong> A modern shopping and business district with upscale boutiques and restaurants.</li>
         </ul>
 
         <h2>What Are the Best Products to Buy in Sevilla?</h2>
@@ -3613,7 +3613,7 @@ export const posts = [
 
         <h2>What Are the Must-Try Foods in Sevilla?</h2>
         <ul>
-          <li><strong>Tapas:</strong> Small plates of Andalusian dishes like croquetas, jamón ibérico, and marinated olives.</li>
+          <li><strong>Tapas:</strong> Small plates of Andalusian dishes like croquetas, jamon iberico, and marinated olives.</li>
           <li><strong>Gazpacho:</strong> A cold tomato soup perfect for hot Andalusian summers.</li>
           <li><strong>Salmorejo:</strong> A thicker, creamier version of gazpacho served with ham and egg on top.</li>
           <li><strong>Espinacas con Garbanzos:</strong> A traditional spinach and chickpea stew inspired by Moorish cuisine.</li>
@@ -3624,13 +3624,13 @@ export const posts = [
         <ul>
           <li><strong>Alcazar of Seville:</strong> A UNESCO World Heritage palace blending Moorish and Christian architecture, originally built by Muslim kings.</li>
           <li><strong>Seville Cathedral:</strong> One of the largest Gothic cathedrals in the world and the resting place of Christopher Columbus.</li>
-          <li><strong>Plaza de España:</strong> A magnificent semi-circular plaza built for the 1929 Ibero-American Exposition, surrounded by canals and bridges.</li>
+          <li><strong>Plaza de Espana:</strong> A magnificent semi-circular plaza built for the 1929 Ibero-American Exposition, surrounded by canals and bridges.</li>
           <li><strong>Metropol Parasol:</strong> A modern architectural marvel offering panoramic views of the city.</li>
           <li><strong>Torre del Oro:</strong> A 13th-century watchtower that once protected the port and stored treasures from the New World.</li>
         </ul>
 
         <hr/>
-        <p>From flamenco rhythms echoing through Triana to the golden glow of Plaza de España at sunset, Sevilla captures the soul of Andalusia. It’s a city where every street, dish, and melody tells a story of passion and history.</p>
+        <p>From flamenco rhythms echoing through Triana to the golden glow of Plaza de Espana at sunset, Sevilla captures the soul of Andalusia. It’s a city where every street, dish, and melody tells a story of passion and history.</p>
       `,
     image: "/images/sevilla.jpg",
   },
@@ -3667,9 +3667,9 @@ export const posts = [
         <h2>What Are the Must-Try Foods in Valencia?</h2>
         <ul>
           <li><strong>Paella Valenciana:</strong> The original paella made with rabbit, chicken, beans, and saffron.</li>
-          <li><strong>Fideuà:</strong> A seafood dish similar to paella but made with thin noodles instead of rice.</li>
+          <li><strong>Fideua:</strong> A seafood dish similar to paella but made with thin noodles instead of rice.</li>
           <li><strong>Arroz al Horno:</strong> Baked rice with sausages, chickpeas, and tomatoes.</li>
-          <li><strong>Buñuelos de Calabaza:</strong> Pumpkin fritters often enjoyed during festivals.</li>
+          <li><strong>Bunuelos de Calabaza:</strong> Pumpkin fritters often enjoyed during festivals.</li>
           <li><strong>Agua de Valencia:</strong> A refreshing cocktail made with orange juice, cava, and vodka.</li>
         </ul>
 
@@ -3703,7 +3703,7 @@ export const posts = [
         <ul>
           <li><strong>Old Town (Stare Miasto):</strong> A UNESCO World Heritage Site filled with historic buildings, cobbled streets, and the famous Main Market Square.</li>
           <li><strong>Kazimierz:</strong> The former Jewish Quarter, known for its cultural heritage, trendy cafes, and artistic atmosphere.</li>
-          <li><strong>Podgórze:</strong> A district deeply connected to World War II history, home to Schindler’s Factory Museum.</li>
+          <li><strong>Podgorze:</strong> A district deeply connected to World War II history, home to Schindler’s Factory Museum.</li>
           <li><strong>Wawel Hill:</strong> The symbolic heart of Poland featuring the iconic castle and cathedral.</li>
           <li><strong>Nowa Huta:</strong> A planned socialist-era district offering a different perspective on Krakow’s urban history.</li>
         </ul>
@@ -3729,7 +3729,7 @@ export const posts = [
         <h2>What Are the Best Historical Places to Visit in Krakow?</h2>
         <ul>
           <li><strong>Wawel Castle:</strong> A symbol of Polish royalty and one of the country’s most important cultural landmarks.</li>
-          <li><strong>Main Market Square (Rynek Główny):</strong> Europe’s largest medieval square, home to St. Mary’s Basilica and the Cloth Hall.</li>
+          <li><strong>Main Market Square (Rynek Glowny):</strong> Europe’s largest medieval square, home to St. Mary’s Basilica and the Cloth Hall.</li>
           <li><strong>Schindler’s Factory:</strong> A museum documenting Krakow during World War II.</li>
           <li><strong>St. Mary’s Basilica:</strong> Famous for its Gothic architecture and the hourly trumpet call from its tower.</li>
           <li><strong>Planty Park:</strong> A green belt surrounding the Old Town where medieval walls once stood.</li>
@@ -3871,7 +3871,7 @@ export const posts = [
         <ul>
           <li><strong>Georgian Wine:</strong> Traditional qvevri wines from one of the world’s oldest winemaking cultures.</li>
           <li><strong>Churchkhela:</strong> A sweet snack made from grape juice and nuts, often called Georgian candy.</li>
-          <li><strong>Enamel Jewelry:</strong> Handmade Georgian cloisonné jewelry with colorful designs.</li>
+          <li><strong>Enamel Jewelry:</strong> Handmade Georgian cloisonne jewelry with colorful designs.</li>
           <li><strong>Spices & Sauces:</strong> Svan salt, adjika, and tkemali plum sauce are popular local flavors.</li>
           <li><strong>Handwoven Textiles:</strong> Traditional scarves, rugs, and wool crafts from Georgian artisans.</li>
         </ul>
@@ -3909,15 +3909,15 @@ export const posts = [
     metaDescription:
       "Montevideo travel guide: Ciudad Vieja, the Rambla seaside promenade, tango, Uruguayan food and culture in Uruguay's relaxed capital.",
     content: `
-          <p><strong>Montevideo</strong>, located along the Río de la Plata, is Uruguay’s vibrant capital known for its relaxed atmosphere, historic neighborhoods, and coastal lifestyle. With its mix of colonial heritage, modern culture, and beautiful waterfront views, Montevideo is a hidden gem in South America.</p>
+          <p><strong>Montevideo</strong>, located along the Rio de la Plata, is Uruguay’s vibrant capital known for its relaxed atmosphere, historic neighborhoods, and coastal lifestyle. With its mix of colonial heritage, modern culture, and beautiful waterfront views, Montevideo is a hidden gem in South America.</p>
 
           <h2>What Are the Most Popular Areas to Visit in Montevideo?</h2>
           <ul>
             <li><strong>Ciudad Vieja:</strong> The historic old town filled with colonial buildings, art galleries, and lively markets.</li>
             <li><strong>Pocitos:</strong> A modern beachfront neighborhood known for its sandy beach, cafes, and nightlife.</li>
             <li><strong>Rambla of Montevideo:</strong> A long coastal promenade stretching for kilometers, perfect for walking, cycling, and sunsets.</li>
-            <li><strong>Cordón:</strong> A youthful district with universities, bookstores, and cultural spaces.</li>
-            <li><strong>Parque Rodó:</strong> A green and artistic area featuring a park, lake, and weekend markets.</li>
+            <li><strong>Cordon:</strong> A youthful district with universities, bookstores, and cultural spaces.</li>
+            <li><strong>Parque Rodo:</strong> A green and artistic area featuring a park, lake, and weekend markets.</li>
           </ul>
 
           <h2>What Are the Best Products to Buy in Montevideo?</h2>
@@ -3942,7 +3942,7 @@ export const posts = [
           <ul>
             <li><strong>Plaza Independencia:</strong> The city’s main square connecting the old and modern parts of Montevideo.</li>
             <li><strong>Palacio Salvo:</strong> An iconic historic building once the tallest in South America.</li>
-            <li><strong>Teatro Solís:</strong> Uruguay’s most important theater, dating back to the 19th century.</li>
+            <li><strong>Teatro Solis:</strong> Uruguay’s most important theater, dating back to the 19th century.</li>
             <li><strong>Mercado del Puerto:</strong> A historic market known for its parrillas (grill restaurants) and lively atmosphere.</li>
             <li><strong>Fortaleza del Cerro:</strong> A hilltop fortress offering panoramic views of the city and harbor.</li>
           </ul>
@@ -4100,7 +4100,7 @@ export const posts = [
           <ul>
             <li><strong>Miraflores:</strong> A modern coastal district known for parks, shopping, oceanfront cliffs, and nightlife.</li>
             <li><strong>Barranco:</strong> Lima’s bohemian neighborhood filled with colorful streets, art galleries, cafes, and live music.</li>
-            <li><strong>Centro Histórico:</strong> The historic center featuring colonial buildings, plazas, and UNESCO-listed landmarks.</li>
+            <li><strong>Centro Historico:</strong> The historic center featuring colonial buildings, plazas, and UNESCO-listed landmarks.</li>
             <li><strong>San Isidro:</strong> An upscale district known for fine dining, business centers, and beautiful green parks.</li>
             <li><strong>Callao:</strong> A historic port area with street art, seafood restaurants, and cultural attractions.</li>
           </ul>
@@ -4118,9 +4118,9 @@ export const posts = [
           <ul>
             <li><strong>Ceviche:</strong> Peru’s national dish made with fresh fish marinated in lime juice, onions, and chili.</li>
             <li><strong>Lomo Saltado:</strong> Stir-fried beef with onions, tomatoes, soy sauce, and fries.</li>
-            <li><strong>Ají de Gallina:</strong> Shredded chicken in a creamy yellow chili sauce served with rice.</li>
+            <li><strong>Aji de Gallina:</strong> Shredded chicken in a creamy yellow chili sauce served with rice.</li>
             <li><strong>Anticuchos:</strong> Grilled skewers of marinated beef heart, a beloved street food.</li>
-            <li><strong>Suspiro Limeño:</strong> A traditional caramel-like dessert topped with meringue.</li>
+            <li><strong>Suspiro Limeno:</strong> A traditional caramel-like dessert topped with meringue.</li>
           </ul>
 
           <h2>What Are the Best Historical Places to Visit in Lima?</h2>
@@ -4141,37 +4141,37 @@ export const posts = [
     slug: "discover-fethiye",
     title: "Fethiye",
     keywords:
-      "Fethiye travel guide, Best areas in Fethiye Turkey, Ölüdeniz beach, Fethiye food guide, Souvenirs from Fethiye, Lycian ruins, Fethiye historical sites, What to eat in Fethiye, Turkish Riviera, Fethiye attractions",
+      "Fethiye travel guide, Best areas in Fethiye Turkiye, Oludeniz beach, Fethiye food guide, Souvenirs from Fethiye, Lycian ruins, Fethiye historical sites, What to eat in Fethiye, Turkish Riviera, Fethiye attractions",
     summary:
-      "Fethiye, one of Turkey’s most beautiful coastal destinations, combines turquoise waters, ancient Lycian history, and Mediterranean charm. From the famous Blue Lagoon of Ölüdeniz to historic rock tombs and vibrant bazaars, Fethiye offers an unforgettable blend of nature and culture.",
+      "Fethiye, one of Turkiye’s most beautiful coastal destinations, combines turquoise waters, ancient Lycian history, and Mediterranean charm. From the famous Blue Lagoon of Oludeniz to historic rock tombs and vibrant bazaars, Fethiye offers an unforgettable blend of nature and culture.",
     metaDescription:
-      "Fethiye travel guide: Ölüdeniz Blue Lagoon, Lycian rock tombs, boat trips, paragliding and Turkish food on Turkey's turquoise coast.",
+      "Fethiye travel guide: Oludeniz Blue Lagoon, Lycian rock tombs, boat trips, paragliding and Turkish food on Turkiye's turquoise coast.",
     content: `
-          <p><strong>Fethiye</strong>, located on Turkey’s stunning Turquoise Coast, is a paradise known for its crystal-clear waters, scenic mountains, and rich ancient heritage. Once the ancient city of Telmessos, Fethiye today attracts travelers with its beautiful beaches, outdoor adventures, and welcoming Mediterranean atmosphere.</p>
+          <p><strong>Fethiye</strong>, located on Turkiye’s stunning Turquoise Coast, is a paradise known for its crystal-clear waters, scenic mountains, and rich ancient heritage. Once the ancient city of Telmessos, Fethiye today attracts travelers with its beautiful beaches, outdoor adventures, and welcoming Mediterranean atmosphere.</p>
 
           <h2>What Are the Most Popular Areas to Visit in Fethiye?</h2>
           <ul>
-            <li><strong>Ölüdeniz:</strong> Famous for its Blue Lagoon, white-sand beaches, and world-class paragliding opportunities.</li>
-            <li><strong>Çalış Beach:</strong> A long beach known for spectacular sunsets, waterfront restaurants, and relaxed coastal living.</li>
+            <li><strong>Oludeniz:</strong> Famous for its Blue Lagoon, white-sand beaches, and world-class paragliding opportunities.</li>
+            <li><strong>Calis Beach:</strong> A long beach known for spectacular sunsets, waterfront restaurants, and relaxed coastal living.</li>
             <li><strong>Fethiye Marina:</strong> A lively harbor area with yachts, cafes, shops, and seaside promenades.</li>
-            <li><strong>Hisarönü:</strong> A vibrant tourist district offering nightlife, shopping, and easy access to nearby beaches.</li>
-            <li><strong>Kayaköy:</strong> A fascinating abandoned Greek village surrounded by hills and historical ruins.</li>
+            <li><strong>Hisaronu:</strong> A vibrant tourist district offering nightlife, shopping, and easy access to nearby beaches.</li>
+            <li><strong>Kayakoy:</strong> A fascinating abandoned Greek village surrounded by hills and historical ruins.</li>
           </ul>
 
           <h2>What Are the Best Products to Buy in Fethiye?</h2>
           <ul>
             <li><strong>Turkish Carpets:</strong> Handmade rugs featuring traditional Anatolian patterns and craftsmanship.</li>
             <li><strong>Olive Oil:</strong> Premium Mediterranean olive oil produced in the surrounding region.</li>
-            <li><strong>Local Honey:</strong> Pine honey and flower honey sourced from the Muğla province.</li>
+            <li><strong>Local Honey:</strong> Pine honey and flower honey sourced from the Mugla province.</li>
             <li><strong>Handmade Ceramics:</strong> Decorative plates, bowls, and pottery inspired by Turkish designs.</li>
             <li><strong>Turkish Delight (Lokum):</strong> Traditional sweets available in a variety of flavors and styles.</li>
           </ul>
 
           <h2>What Are the Must-Try Foods in Fethiye?</h2>
           <ul>
-            <li><strong>Fethiye Köftesi:</strong> Local meatballs seasoned with regional herbs and spices.</li>
+            <li><strong>Fethiye Koftesi:</strong> Local meatballs seasoned with regional herbs and spices.</li>
             <li><strong>Fresh Seafood:</strong> Daily catches including sea bass, sea bream, calamari, and octopus.</li>
-            <li><strong>Gözleme:</strong> Traditional Turkish flatbread filled with cheese, spinach, potatoes, or meat.</li>
+            <li><strong>Gozleme:</strong> Traditional Turkish flatbread filled with cheese, spinach, potatoes, or meat.</li>
             <li><strong>Piyaz:</strong> A refreshing bean salad often served alongside grilled dishes.</li>
             <li><strong>Baklava:</strong> Layers of flaky pastry filled with nuts and sweet syrup.</li>
           </ul>
@@ -4179,14 +4179,14 @@ export const posts = [
           <h2>What Are the Best Historical Places to Visit in Fethiye?</h2>
           <ul>
             <li><strong>Amyntas Rock Tombs:</strong> Magnificent Lycian tombs carved into the cliffs overlooking the city.</li>
-            <li><strong>Kayaköy Ghost Village:</strong> A historic abandoned settlement reflecting the population exchange between Greece and Turkey.</li>
+            <li><strong>Kayakoy Ghost Village:</strong> A historic abandoned settlement reflecting the population exchange between Greece and Turkiye.</li>
             <li><strong>Tlos Ancient City:</strong> One of the oldest and most important cities of the Lycian civilization.</li>
             <li><strong>Telmessos Ancient Theatre:</strong> A Roman-era theater located in the heart of modern Fethiye.</li>
             <li><strong>Letoon & Xanthos:</strong> UNESCO-listed archaeological sites showcasing the rich heritage of ancient Lycia.</li>
           </ul>
 
           <hr/>
-          <p>Whether you're soaring above Ölüdeniz, exploring Lycian tombs, cruising hidden coves, or enjoying fresh Mediterranean cuisine, Fethiye offers one of Turkey’s most memorable coastal experiences.</p>
+          <p>Whether you're soaring above Oludeniz, exploring Lycian tombs, cruising hidden coves, or enjoying fresh Mediterranean cuisine, Fethiye offers one of Turkiye’s most memorable coastal experiences.</p>
         `,
     image: "/images/fethiye.jpg",
   },
@@ -4298,17 +4298,17 @@ export const posts = [
   },
   {
     slug: "discover-curacao",
-    title: "Curaçao",
+    title: "Curacao",
     keywords:
-      "Curaçao travel guide, Best areas in Curaçao, Willemstad attractions, Curaçao food guide, Souvenirs from Curaçao, Caribbean islands travel, Curaçao historical sites, What to eat in Curaçao, Dutch Caribbean, Curaçao beaches",
+      "Curacao travel guide, Best areas in Curacao, Willemstad attractions, Curacao food guide, Souvenirs from Curacao, Caribbean islands travel, Curacao historical sites, What to eat in Curacao, Dutch Caribbean, Curacao beaches",
     summary:
-      "Curaçao, a colorful Dutch Caribbean island, is famous for its vibrant architecture, crystal-clear waters, diverse culture, and rich colonial history. From the UNESCO-listed streets of Willemstad to stunning beaches and local cuisine, Curaçao offers a unique Caribbean experience.",
+      "Curacao, a colorful Dutch Caribbean island, is famous for its vibrant architecture, crystal-clear waters, diverse culture, and rich colonial history. From the UNESCO-listed streets of Willemstad to stunning beaches and local cuisine, Curacao offers a unique Caribbean experience.",
     metaDescription:
-      "Curaçao travel guide: colorful Willemstad, UNESCO streets, snorkeling beaches and local food on this vibrant Dutch Caribbean island.",
+      "Curacao travel guide: colorful Willemstad, UNESCO streets, snorkeling beaches and local food on this vibrant Dutch Caribbean island.",
     content: `
-          <p><strong>Curaçao</strong>, located in the southern Caribbean Sea just off the coast of Venezuela, is one of the most distinctive islands in the region. Blending Dutch, African, Latin American, and Caribbean influences, Curaçao captivates visitors with its colorful waterfronts, beautiful beaches, and welcoming atmosphere.</p>
+          <p><strong>Curacao</strong>, located in the southern Caribbean Sea just off the coast of Venezuela, is one of the most distinctive islands in the region. Blending Dutch, African, Latin American, and Caribbean influences, Curacao captivates visitors with its colorful waterfronts, beautiful beaches, and welcoming atmosphere.</p>
 
-          <h2>What Are the Most Popular Areas to Visit in Curaçao?</h2>
+          <h2>What Are the Most Popular Areas to Visit in Curacao?</h2>
           <ul>
             <li><strong>Willemstad:</strong> The island's capital, famous for its colorful Dutch colonial buildings and UNESCO World Heritage status.</li>
             <li><strong>Punda:</strong> A lively historic district filled with shops, restaurants, and waterfront views.</li>
@@ -4317,16 +4317,16 @@ export const posts = [
             <li><strong>Westpunt:</strong> A quieter region known for pristine beaches, diving spots, and natural beauty.</li>
           </ul>
 
-          <h2>What Are the Best Products to Buy in Curaçao?</h2>
+          <h2>What Are the Best Products to Buy in Curacao?</h2>
           <ul>
-            <li><strong>Blue Curaçao Liqueur:</strong> The island’s most famous export, made from the peel of the Laraha citrus fruit.</li>
-            <li><strong>Laraha Products:</strong> Candies, jams, and cosmetics made from Curaçao’s unique citrus fruit.</li>
+            <li><strong>Blue Curacao Liqueur:</strong> The island’s most famous export, made from the peel of the Laraha citrus fruit.</li>
+            <li><strong>Laraha Products:</strong> Candies, jams, and cosmetics made from Curacao’s unique citrus fruit.</li>
             <li><strong>Local Artwork:</strong> Colorful paintings and handcrafted items inspired by Caribbean culture.</li>
             <li><strong>Handmade Jewelry:</strong> Artisan jewelry crafted from local materials and sea-inspired designs.</li>
             <li><strong>Aloe Vera Products:</strong> Natural skincare products produced from locally grown aloe plants.</li>
           </ul>
 
-          <h2>What Are the Must-Try Foods in Curaçao?</h2>
+          <h2>What Are the Must-Try Foods in Curacao?</h2>
           <ul>
             <li><strong>Keshi Yena:</strong> A traditional dish of cheese stuffed with spiced meat, vegetables, and raisins.</li>
             <li><strong>Stoba:</strong> A hearty Caribbean stew made with beef, goat, or seafood.</li>
@@ -4335,17 +4335,17 @@ export const posts = [
             <li><strong>Funchi:</strong> A cornmeal-based side dish commonly served with meat and seafood.</li>
           </ul>
 
-          <h2>What Are the Best Historical Places to Visit in Curaçao?</h2>
+          <h2>What Are the Best Historical Places to Visit in Curacao?</h2>
           <ul>
             <li><strong>Historic Willemstad:</strong> A UNESCO World Heritage Site renowned for its colorful colonial architecture and harbor views.</li>
             <li><strong>Queen Emma Bridge:</strong> A floating pedestrian bridge connecting Punda and Otrobanda.</li>
             <li><strong>Fort Amsterdam:</strong> A 17th-century Dutch fort that played a key role in the island's colonial history.</li>
-            <li><strong>Mikvé Israel-Emanuel Synagogue:</strong> The oldest continuously operating synagogue in the Americas.</li>
-            <li><strong>Landhuis Chobolobo:</strong> A historic plantation house where the famous Blue Curaçao liqueur is produced.</li>
+            <li><strong>Mikve Israel-Emanuel Synagogue:</strong> The oldest continuously operating synagogue in the Americas.</li>
+            <li><strong>Landhuis Chobolobo:</strong> A historic plantation house where the famous Blue Curacao liqueur is produced.</li>
           </ul>
 
           <hr/>
-          <p>Whether you're wandering through colorful colonial streets, snorkeling in crystal-clear waters, sampling Caribbean cuisine, or discovering centuries of history, Curaçao offers an unforgettable blend of culture, beauty, and island charm.</p>
+          <p>Whether you're wandering through colorful colonial streets, snorkeling in crystal-clear waters, sampling Caribbean cuisine, or discovering centuries of history, Curacao offers an unforgettable blend of culture, beauty, and island charm.</p>
         `,
     image: "/images/curacao.jpg",
   },
@@ -4417,8 +4417,8 @@ export const posts = [
           <h2>What Are the Most Popular Areas to Visit in Madrid?</h2>
           <ul>
             <li><strong>Sol & Plaza Mayor:</strong> The historic heart of Madrid, filled with iconic squares, shops, street performers, and traditional restaurants.</li>
-            <li><strong>Gran Vía:</strong> Madrid’s most famous avenue, lined with theaters, boutiques, rooftop bars, and impressive architecture.</li>
-            <li><strong>Malasaña:</strong> A trendy neighborhood known for vintage shops, nightlife, indie cafes, and creative culture.</li>
+            <li><strong>Gran Via:</strong> Madrid’s most famous avenue, lined with theaters, boutiques, rooftop bars, and impressive architecture.</li>
+            <li><strong>Malasana:</strong> A trendy neighborhood known for vintage shops, nightlife, indie cafes, and creative culture.</li>
             <li><strong>La Latina:</strong> A charming district of narrow streets, tapas bars, and Sunday markets.</li>
             <li><strong>Salamanca:</strong> An upscale area famous for luxury shopping, elegant boulevards, and fine dining.</li>
           </ul>
@@ -4429,15 +4429,15 @@ export const posts = [
             <li><strong>Ceramics & Tiles:</strong> Decorative Spanish pottery and hand-painted ceramics.</li>
             <li><strong>Leather Goods:</strong> Handmade belts, bags, shoes, and wallets crafted in Spanish style.</li>
             <li><strong>Fans (Abanicos):</strong> Traditional Spanish hand fans, both practical and decorative.</li>
-            <li><strong>Jamón Ibérico:</strong> Spain’s prized cured ham, often bought vacuum-packed as a gourmet souvenir.</li>
+            <li><strong>Jamon Iberico:</strong> Spain’s prized cured ham, often bought vacuum-packed as a gourmet souvenir.</li>
           </ul>
 
           <h2>What Are the Must-Try Foods in Madrid?</h2>
           <ul>
-            <li><strong>Cocido Madrileño:</strong> A hearty chickpea and meat stew that is one of Madrid’s signature dishes.</li>
+            <li><strong>Cocido Madrileno:</strong> A hearty chickpea and meat stew that is one of Madrid’s signature dishes.</li>
             <li><strong>Bocadillo de Calamares:</strong> A famous Madrid sandwich made with fried squid rings in crusty bread.</li>
             <li><strong>Churros con Chocolate:</strong> Fried dough sticks served with thick hot chocolate, especially popular for breakfast or late-night snacks.</li>
-            <li><strong>Tortilla Española:</strong> A classic Spanish omelet made with potatoes and eggs.</li>
+            <li><strong>Tortilla Espanola:</strong> A classic Spanish omelet made with potatoes and eggs.</li>
             <li><strong>Patatas Bravas:</strong> Crispy potatoes topped with spicy tomato sauce and often aioli.</li>
           </ul>
 
@@ -4523,15 +4523,15 @@ export const posts = [
           <h2>What Are the Most Popular Areas to Visit in Helsinki?</h2>
           <ul>
             <li><strong>Senate Square:</strong> The historic heart of Helsinki, surrounded by neoclassical buildings and the iconic Helsinki Cathedral.</li>
-            <li><strong>Design District:</strong> A trendy neighborhood filled with boutiques, galleries, cafés, and Finnish design studios.</li>
+            <li><strong>Design District:</strong> A trendy neighborhood filled with boutiques, galleries, cafes, and Finnish design studios.</li>
             <li><strong>Market Square (Kauppatori):</strong> A bustling waterfront market offering local food, souvenirs, and ferry connections.</li>
-            <li><strong>Kallio:</strong> A lively district known for its independent cafés, nightlife, street art, and local culture.</li>
+            <li><strong>Kallio:</strong> A lively district known for its independent cafes, nightlife, street art, and local culture.</li>
             <li><strong>Punavuori:</strong> A fashionable neighborhood featuring stylish restaurants, antique shops, and contemporary art galleries.</li>
           </ul>
 
           <h2>What Are the Best Products to Buy in Helsinki?</h2>
           <ul>
-            <li><strong>Marimekko Products:</strong> World-famous Finnish textiles, clothing, and home décor with bold Nordic patterns.</li>
+            <li><strong>Marimekko Products:</strong> World-famous Finnish textiles, clothing, and home decor with bold Nordic patterns.</li>
             <li><strong>Iittala Glassware:</strong> Elegant Finnish glass and tableware recognized for timeless Scandinavian design.</li>
             <li><strong>Moomin Merchandise:</strong> Books, mugs, toys, and collectibles featuring Finland's beloved Moomin characters.</li>
             <li><strong>Reindeer Leather Goods:</strong> High-quality wallets, gloves, and accessories made from sustainably sourced reindeer leather.</li>
@@ -4543,7 +4543,7 @@ export const posts = [
             <li><strong>Lohikeitto:</strong> A creamy Finnish salmon soup served with potatoes, carrots, and fresh dill.</li>
             <li><strong>Karjalanpiirakka:</strong> Traditional Karelian pies filled with rice porridge and topped with egg butter.</li>
             <li><strong>Grilled Salmon:</strong> Fresh Baltic salmon prepared simply to highlight its natural flavor.</li>
-            <li><strong>Poronkäristys:</strong> Sautéed reindeer served with mashed potatoes and lingonberry jam.</li>
+            <li><strong>Poronkaristys:</strong> Sauteed reindeer served with mashed potatoes and lingonberry jam.</li>
             <li><strong>Korvapuusti:</strong> Finnish cinnamon buns enjoyed with coffee during the traditional coffee break.</li>
           </ul>
 
@@ -4571,11 +4571,11 @@ export const posts = [
     metaDescription:
       "Hallstatt travel guide: lakeside village views, ancient salt mines, Skywalk, Alpine scenery and Austrian food in this UNESCO gem.",
     content: `
-          <p><strong>Hallstatt</strong>, nestled on the shores of Hallstätter See in Austria's Salzkammergut region, is one of Europe's most picturesque destinations. Surrounded by majestic Alps and known as one of the world's oldest salt-mining settlements, Hallstatt combines stunning landscapes, rich history, and traditional Austrian charm.</p>
+          <p><strong>Hallstatt</strong>, nestled on the shores of Hallstatter See in Austria's Salzkammergut region, is one of Europe's most picturesque destinations. Surrounded by majestic Alps and known as one of the world's oldest salt-mining settlements, Hallstatt combines stunning landscapes, rich history, and traditional Austrian charm.</p>
 
           <h2>What Are the Most Popular Areas to Visit in Hallstatt?</h2>
           <ul>
-            <li><strong>Market Square (Marktplatz):</strong> The heart of Hallstatt, surrounded by colorful historic houses, cafés, and local shops.</li>
+            <li><strong>Market Square (Marktplatz):</strong> The heart of Hallstatt, surrounded by colorful historic houses, cafes, and local shops.</li>
             <li><strong>Hallstatt Lake Promenade:</strong> A scenic lakeside walkway offering breathtaking views of the village and surrounding mountains.</li>
             <li><strong>Hallstatt Skywalk:</strong> A spectacular viewing platform overlooking the village, lake, and Alpine landscape.</li>
             <li><strong>Lahn District:</strong> A peaceful lakeside area with walking paths, accommodations, and panoramic scenery.</li>
@@ -4594,7 +4594,7 @@ export const posts = [
           <h2>What Are the Must-Try Foods in Hallstatt?</h2>
           <ul>
             <li><strong>Wiener Schnitzel:</strong> Austria's famous breaded veal or pork cutlet served with potatoes or salad.</li>
-            <li><strong>Fresh Lake Trout:</strong> Locally caught fish prepared grilled or smoked from Hallstätter See.</li>
+            <li><strong>Fresh Lake Trout:</strong> Locally caught fish prepared grilled or smoked from Hallstatter See.</li>
             <li><strong>Kaiserschmarrn:</strong> Fluffy shredded pancakes dusted with powdered sugar and served with fruit compote.</li>
             <li><strong>Apfelstrudel:</strong> Classic Austrian apple pastry filled with cinnamon and raisins.</li>
             <li><strong>Kasnocken:</strong> Austrian cheese dumplings topped with crispy fried onions.</li>
@@ -4618,52 +4618,52 @@ export const posts = [
     slug: "discover-saint-tropez",
     title: "St. Tropez",
     keywords:
-      "Saint-Tropez travel guide, Best areas in Saint-Tropez France, French Riviera, Saint-Tropez beaches, Provençal food Saint-Tropez, Souvenirs from Saint-Tropez, Saint-Tropez historical sites, What to eat in Saint-Tropez, Côte d'Azur travel, Port of Saint-Tropez",
+      "Saint-Tropez travel guide, Best areas in Saint-Tropez France, French Riviera, Saint-Tropez beaches, Provencal food Saint-Tropez, Souvenirs from Saint-Tropez, Saint-Tropez historical sites, What to eat in Saint-Tropez, Cote d'Azur travel, Port of Saint-Tropez",
     summary:
-      "Saint-Tropez, the glamorous jewel of the French Riviera, is famous for its luxurious yachts, beautiful beaches, charming old town, and Mediterranean lifestyle. From picturesque harbors to historic landmarks and Provençal cuisine, Saint-Tropez offers an unforgettable blend of elegance and coastal charm.",
+      "Saint-Tropez, the glamorous jewel of the French Riviera, is famous for its luxurious yachts, beautiful beaches, charming old town, and Mediterranean lifestyle. From picturesque harbors to historic landmarks and Provencal cuisine, Saint-Tropez offers an unforgettable blend of elegance and coastal charm.",
     metaDescription:
-      "Saint-Tropez travel guide: the harbor, Pampelonne beaches, old town, Provençal food and glamour on the French Riviera.",
+      "Saint-Tropez travel guide: the harbor, Pampelonne beaches, old town, Provencal food and glamour on the French Riviera.",
     content: `
-          <p><strong>Saint-Tropez</strong>, located on France's stunning Côte d'Azur, is one of the world's most iconic seaside destinations. Once a quiet fishing village, it became an international hotspot thanks to its golden beaches, luxury lifestyle, artistic heritage, and vibrant nightlife while still preserving its authentic Provençal character.</p>
+          <p><strong>Saint-Tropez</strong>, located on France's stunning Cote d'Azur, is one of the world's most iconic seaside destinations. Once a quiet fishing village, it became an international hotspot thanks to its golden beaches, luxury lifestyle, artistic heritage, and vibrant nightlife while still preserving its authentic Provencal character.</p>
 
           <h2>What Are the Most Popular Areas to Visit in Saint-Tropez?</h2>
           <ul>
-            <li><strong>Old Port (Vieux Port):</strong> The heart of Saint-Tropez, lined with luxury yachts, waterfront cafés, and colorful historic buildings.</li>
+            <li><strong>Old Port (Vieux Port):</strong> The heart of Saint-Tropez, lined with luxury yachts, waterfront cafes, and colorful historic buildings.</li>
             <li><strong>La Ponche:</strong> The charming old fishermen's quarter featuring narrow streets, boutique hotels, and authentic Mediterranean atmosphere.</li>
             <li><strong>Pampelonne Beach:</strong> The region's most famous beach, known for crystal-clear waters, luxury beach clubs, and soft golden sand.</li>
-            <li><strong>Place des Lices:</strong> A lively square surrounded by cafés where locals gather for markets and traditional pétanque games.</li>
+            <li><strong>Place des Lices:</strong> A lively square surrounded by cafes where locals gather for markets and traditional petanque games.</li>
             <li><strong>Citadel District:</strong> A historic hilltop area offering panoramic views of the town and the Mediterranean Sea.</li>
           </ul>
 
           <h2>What Are the Best Products to Buy in Saint-Tropez?</h2>
           <ul>
-            <li><strong>Provençal Lavender Products:</strong> Fragrant soaps, essential oils, and scented sachets made from local lavender.</li>
-            <li><strong>Rosé Wine:</strong> Premium rosé wines from the Provence region, famous around the world.</li>
+            <li><strong>Provencal Lavender Products:</strong> Fragrant soaps, essential oils, and scented sachets made from local lavender.</li>
+            <li><strong>Rose Wine:</strong> Premium rose wines from the Provence region, famous around the world.</li>
             <li><strong>Handmade Espadrilles:</strong> Stylish Mediterranean canvas shoes crafted by local artisans.</li>
-            <li><strong>Olive Oil:</strong> High-quality extra virgin olive oil produced from Provençal olive groves.</li>
+            <li><strong>Olive Oil:</strong> High-quality extra virgin olive oil produced from Provencal olive groves.</li>
             <li><strong>French Perfumes:</strong> Elegant fragrances inspired by the nearby perfume capital of Grasse.</li>
           </ul>
 
           <h2>What Are the Must-Try Foods in Saint-Tropez?</h2>
           <ul>
-            <li><strong>Tarte Tropézienne:</strong> The town's famous brioche pastry filled with rich vanilla and cream filling.</li>
-            <li><strong>Bouillabaisse:</strong> A traditional Provençal seafood stew prepared with fresh Mediterranean fish.</li>
-            <li><strong>Salade Niçoise:</strong> A refreshing salad with tuna, olives, eggs, tomatoes, and fresh vegetables.</li>
-            <li><strong>Moules Marinières:</strong> Fresh mussels cooked with white wine, garlic, and herbs.</li>
+            <li><strong>Tarte Tropezienne:</strong> The town's famous brioche pastry filled with rich vanilla and cream filling.</li>
+            <li><strong>Bouillabaisse:</strong> A traditional Provencal seafood stew prepared with fresh Mediterranean fish.</li>
+            <li><strong>Salade Nicoise:</strong> A refreshing salad with tuna, olives, eggs, tomatoes, and fresh vegetables.</li>
+            <li><strong>Moules Marinieres:</strong> Fresh mussels cooked with white wine, garlic, and herbs.</li>
             <li><strong>Socca:</strong> A crispy chickpea pancake popular throughout the French Riviera.</li>
           </ul>
 
           <h2>What Are the Best Historical Places to Visit in Saint-Tropez?</h2>
           <ul>
             <li><strong>Citadel of Saint-Tropez:</strong> A 17th-century fortress overlooking the town and home to the Maritime History Museum.</li>
-            <li><strong>Église Notre-Dame-de-l'Assomption:</strong> The iconic baroque church recognized by its distinctive ochre-and-yellow bell tower.</li>
-            <li><strong>Musée de l'Annonciade:</strong> A renowned art museum featuring works by Signac, Matisse, and other post-Impressionist masters.</li>
+            <li><strong>Eglise Notre-Dame-de-l'Assomption:</strong> The iconic baroque church recognized by its distinctive ochre-and-yellow bell tower.</li>
+            <li><strong>Musee de l'Annonciade:</strong> A renowned art museum featuring works by Signac, Matisse, and other post-Impressionist masters.</li>
             <li><strong>La Ponche:</strong> The oldest neighborhood in Saint-Tropez, preserving the atmosphere of its fishing village origins.</li>
             <li><strong>Place des Lices:</strong> A historic square that has served as the social center of Saint-Tropez for generations.</li>
           </ul>
 
           <hr/>
-          <p>Whether you're relaxing on Pampelonne Beach, strolling through the picturesque harbor, savoring Provençal cuisine, or exploring centuries of French Riviera history, Saint-Tropez offers an unforgettable escape where Mediterranean beauty meets timeless elegance.</p>
+          <p>Whether you're relaxing on Pampelonne Beach, strolling through the picturesque harbor, savoring Provencal cuisine, or exploring centuries of French Riviera history, Saint-Tropez offers an unforgettable escape where Mediterranean beauty meets timeless elegance.</p>
         `,
     image: "/images/saint-tropez.jpg",
   },
@@ -4677,7 +4677,7 @@ export const posts = [
     metaDescription:
       "Como travel guide: Lake Como villas, the Brunate funicular, silk heritage, lakeside promenades and Lombardy food in northern Italy.",
     content: `
-    <p><strong>Como</strong>, located at the southern end of Lake Como in northern Italy, is one of the region's most enchanting destinations. Surrounded by mountains and sparkling waters, the city is famous for its historic center, centuries-old silk industry, elegant villas, and easy access to some of the most beautiful landscapes in the Italian Lakes.</p> <h2>What Are the Most Popular Areas to Visit in Como?</h2> <ul> <li><strong>Como Old Town (Centro Storico):</strong> A charming historic district filled with cobblestone streets, boutiques, cafés, restaurants, and beautiful medieval buildings.</li> <li><strong>Piazza Cavour & Lakefront:</strong> The lively waterfront heart of Como, perfect for enjoying lake views, restaurants, and sunset walks.</li> <li><strong>Brunate:</strong> A hilltop village reached by the historic funicular, offering spectacular panoramic views over Lake Como and the Alps.</li> <li><strong>Villa Olmo Area:</strong> A peaceful lakeside area known for elegant gardens, walking paths, and the magnificent Villa Olmo.</li> <li><strong>San Giovanni:</strong> A picturesque lakeside neighborhood with traditional houses, quiet streets, and beautiful views across the lake.</li> </ul> <h2>What Are the Best Products to Buy in Como?</h2> <ul> <li><strong>Como Silk:</strong> The city is internationally famous for high-quality silk scarves, ties, fabrics, and other luxury textiles.</li> <li><strong>Italian Leather Goods:</strong> Stylish handmade bags, wallets, belts, and accessories produced by Italian artisans.</li> <li><strong>Local Olive Oil:</strong> High-quality olive oil produced around the Lake Como region.</li> <li><strong>Italian Ceramics:</strong> Elegant handcrafted plates, cups, and decorative pieces inspired by traditional Italian designs.</li> <li><strong>Lake Como Food Products:</strong> Local specialties such as cheeses, preserves, chocolates, and regional delicacies make popular souvenirs.</li> </ul> <h2>What Are the Must-Try Foods in Como?</h2> <ul> <li><strong>Risotto al Pesce Persico:</strong> A classic Lake Como dish featuring creamy risotto served with locally caught perch fillets.</li> <li><strong>Polenta:</strong> A traditional northern Italian staple often served with cheese, mushrooms, meat, or lake fish.</li> <li><strong>Missoltino:</strong> Traditionally preserved Lake Como fish, usually served with polenta.</li> <li><strong>Pizzoccheri:</strong> Buckwheat pasta traditionally prepared with potatoes, cabbage, butter, and local cheese.</li> <li><strong>Cutizza:</strong> A traditional Como-style sweet fritter, often served warm with sugar.</li> </ul> <h2>What Are the Best Historical Places to Visit in Como?</h2> <ul> <li><strong>Como Cathedral (Duomo di Como):</strong> A magnificent Gothic and Renaissance cathedral considered one of the city's most important architectural landmarks.</li> <li><strong>Broletto:</strong> A historic medieval building next to the cathedral that once served as Como's town hall.</li> <li><strong>Tempio Voltiano:</strong> A museum dedicated to Alessandro Volta, the Como-born scientist who invented the electric battery.</li> <li><strong>Villa Olmo:</strong> A grand neoclassical lakeside villa surrounded by beautiful gardens and a significant part of Como's cultural heritage.</li> <li><strong>Basilica of San Fedele:</strong> One of Como's oldest churches, featuring Romanesque architecture and a history dating back centuries.</li> </ul> <hr/> <p>Whether you're wandering through Como's historic streets, riding the funicular to Brunate, discovering the city's legendary silk tradition, or enjoying regional cuisine beside the lake, Como offers an unforgettable Italian escape surrounded by Alpine beauty and timeless elegance.</p>`,
+    <p><strong>Como</strong>, located at the southern end of Lake Como in northern Italy, is one of the region's most enchanting destinations. Surrounded by mountains and sparkling waters, the city is famous for its historic center, centuries-old silk industry, elegant villas, and easy access to some of the most beautiful landscapes in the Italian Lakes.</p> <h2>What Are the Most Popular Areas to Visit in Como?</h2> <ul> <li><strong>Como Old Town (Centro Storico):</strong> A charming historic district filled with cobblestone streets, boutiques, cafes, restaurants, and beautiful medieval buildings.</li> <li><strong>Piazza Cavour & Lakefront:</strong> The lively waterfront heart of Como, perfect for enjoying lake views, restaurants, and sunset walks.</li> <li><strong>Brunate:</strong> A hilltop village reached by the historic funicular, offering spectacular panoramic views over Lake Como and the Alps.</li> <li><strong>Villa Olmo Area:</strong> A peaceful lakeside area known for elegant gardens, walking paths, and the magnificent Villa Olmo.</li> <li><strong>San Giovanni:</strong> A picturesque lakeside neighborhood with traditional houses, quiet streets, and beautiful views across the lake.</li> </ul> <h2>What Are the Best Products to Buy in Como?</h2> <ul> <li><strong>Como Silk:</strong> The city is internationally famous for high-quality silk scarves, ties, fabrics, and other luxury textiles.</li> <li><strong>Italian Leather Goods:</strong> Stylish handmade bags, wallets, belts, and accessories produced by Italian artisans.</li> <li><strong>Local Olive Oil:</strong> High-quality olive oil produced around the Lake Como region.</li> <li><strong>Italian Ceramics:</strong> Elegant handcrafted plates, cups, and decorative pieces inspired by traditional Italian designs.</li> <li><strong>Lake Como Food Products:</strong> Local specialties such as cheeses, preserves, chocolates, and regional delicacies make popular souvenirs.</li> </ul> <h2>What Are the Must-Try Foods in Como?</h2> <ul> <li><strong>Risotto al Pesce Persico:</strong> A classic Lake Como dish featuring creamy risotto served with locally caught perch fillets.</li> <li><strong>Polenta:</strong> A traditional northern Italian staple often served with cheese, mushrooms, meat, or lake fish.</li> <li><strong>Missoltino:</strong> Traditionally preserved Lake Como fish, usually served with polenta.</li> <li><strong>Pizzoccheri:</strong> Buckwheat pasta traditionally prepared with potatoes, cabbage, butter, and local cheese.</li> <li><strong>Cutizza:</strong> A traditional Como-style sweet fritter, often served warm with sugar.</li> </ul> <h2>What Are the Best Historical Places to Visit in Como?</h2> <ul> <li><strong>Como Cathedral (Duomo di Como):</strong> A magnificent Gothic and Renaissance cathedral considered one of the city's most important architectural landmarks.</li> <li><strong>Broletto:</strong> A historic medieval building next to the cathedral that once served as Como's town hall.</li> <li><strong>Tempio Voltiano:</strong> A museum dedicated to Alessandro Volta, the Como-born scientist who invented the electric battery.</li> <li><strong>Villa Olmo:</strong> A grand neoclassical lakeside villa surrounded by beautiful gardens and a significant part of Como's cultural heritage.</li> <li><strong>Basilica of San Fedele:</strong> One of Como's oldest churches, featuring Romanesque architecture and a history dating back centuries.</li> </ul> <hr/> <p>Whether you're wandering through Como's historic streets, riding the funicular to Brunate, discovering the city's legendary silk tradition, or enjoying regional cuisine beside the lake, Como offers an unforgettable Italian escape surrounded by Alpine beauty and timeless elegance.</p>`,
     image: "/images/como.jpg",
   },
   {
@@ -4692,16 +4692,16 @@ export const posts = [
       <h2>What Are the Most Popular Areas to Visit in Porto?</h2>
       <ul>
         <li><strong>Ribeira:</strong> Porto's iconic riverside district, filled with colorful buildings, traditional restaurants, lively squares, and beautiful views of the Douro River.</li>
-        <li><strong>Baixa:</strong> The central downtown area featuring Avenida dos Aliados, historic buildings, shops, cafés, and major landmarks.</li>
+        <li><strong>Baixa:</strong> The central downtown area featuring Avenida dos Aliados, historic buildings, shops, cafes, and major landmarks.</li>
         <li><strong>Foz do Douro:</strong> A stylish coastal neighborhood where the Douro River meets the Atlantic Ocean, known for beaches, promenades, and seafood restaurants.</li>
         <li><strong>Vila Nova de Gaia:</strong> Located across the river from Porto and famous for its historic port wine cellars and spectacular city views.</li>
-        <li><strong>Boavista:</strong> A modern district known for Casa da Música, shopping, cultural attractions, and spacious avenues.</li>
+        <li><strong>Boavista:</strong> A modern district known for Casa da Musica, shopping, cultural attractions, and spacious avenues.</li>
       </ul>
 
       <h2>What Are the Best Products to Buy in Porto?</h2>
       <ul>
         <li><strong>Port Wine:</strong> Porto's most famous product, with historic wine cellars offering bottles ranging from ruby and tawny to vintage varieties.</li>
-        <li><strong>Portuguese Cork Products:</strong> Stylish bags, wallets, accessories, and home décor made from Portugal's abundant cork.</li>
+        <li><strong>Portuguese Cork Products:</strong> Stylish bags, wallets, accessories, and home decor made from Portugal's abundant cork.</li>
         <li><strong>Azulejo Tiles:</strong> Decorative ceramic tiles featuring traditional Portuguese patterns and designs.</li>
         <li><strong>Portuguese Ceramics:</strong> Handcrafted plates, bowls, and decorative pieces inspired by regional traditions.</li>
         <li><strong>Filigree Jewelry:</strong> Intricate gold and silver jewelry reflecting Portugal's long-standing artisan craftsmanship.</li>
@@ -4711,17 +4711,17 @@ export const posts = [
       <ul>
         <li><strong>Francesinha:</strong> Porto's legendary sandwich layered with meat, melted cheese, and a rich beer-and-tomato sauce.</li>
         <li><strong>Bacalhau:</strong> Salted cod prepared in numerous Portuguese styles and one of the country's most iconic foods.</li>
-        <li><strong>Tripas à Moda do Porto:</strong> A traditional Porto stew made with tripe, beans, and meat, reflecting the city's culinary heritage.</li>
+        <li><strong>Tripas a Moda do Porto:</strong> A traditional Porto stew made with tripe, beans, and meat, reflecting the city's culinary heritage.</li>
         <li><strong>Pastel de Nata:</strong> A flaky Portuguese custard tart with a creamy center and lightly caramelized top.</li>
-        <li><strong>Caldo Verde:</strong> A comforting Portuguese soup made with potatoes, kale, olive oil, and traditionally chouriço.</li>
+        <li><strong>Caldo Verde:</strong> A comforting Portuguese soup made with potatoes, kale, olive oil, and traditionally chourico.</li>
       </ul>
 
       <h2>What Are the Best Historical Places to Visit in Porto?</h2>
       <ul>
         <li><strong>Ribeira Historic District:</strong> A UNESCO World Heritage Site featuring centuries-old buildings, narrow streets, and traditional riverside architecture.</li>
-        <li><strong>São Bento Railway Station:</strong> A spectacular historic railway station famous for its magnificent azulejo panels depicting scenes from Portuguese history.</li>
-        <li><strong>Porto Cathedral (Sé do Porto):</strong> One of the city's oldest monuments, combining Romanesque, Gothic, and Baroque architectural elements.</li>
-        <li><strong>Clérigos Tower:</strong> An iconic 18th-century Baroque landmark offering panoramic views over Porto after climbing its historic staircase.</li>
+        <li><strong>Sao Bento Railway Station:</strong> A spectacular historic railway station famous for its magnificent azulejo panels depicting scenes from Portuguese history.</li>
+        <li><strong>Porto Cathedral (Se do Porto):</strong> One of the city's oldest monuments, combining Romanesque, Gothic, and Baroque architectural elements.</li>
+        <li><strong>Clerigos Tower:</strong> An iconic 18th-century Baroque landmark offering panoramic views over Porto after climbing its historic staircase.</li>
         <li><strong>Palacio da Bolsa:</strong> A magnificent 19th-century building known for its richly decorated Arab Room and important role in Porto's commercial history.</li>
       </ul>
 
@@ -4743,7 +4743,7 @@ export const posts = [
     <ul>
       <li><strong>Puerto Ayora:</strong> The largest town in the Galapagos, located on Santa Cruz Island and known for restaurants, shops, harbor activities, and access to major attractions.</li>
       <li><strong>Puerto Villamil:</strong> A peaceful coastal town on Isabela Island, famous for its long sandy beaches, lagoons, volcanic landscapes, and relaxed atmosphere.</li>
-      <li><strong>Puerto Baquerizo Moreno:</strong> The capital of Galapagos Province on San Cristóbal Island, offering beautiful coastal scenery, sea lions, and access to important natural sites.</li>
+      <li><strong>Puerto Baquerizo Moreno:</strong> The capital of Galapagos Province on San Cristobal Island, offering beautiful coastal scenery, sea lions, and access to important natural sites.</li>
       <li><strong>Santa Cruz Highlands:</strong> A lush region of Santa Cruz Island where visitors can explore giant tortoise habitats, volcanic formations, farms, and rural landscapes.</li>
       <li><strong>Puerto Ayora Bay:</strong> A vibrant waterfront area with fishing boats, sea lions, local restaurants, and access to boat trips around Santa Cruz and neighboring islands.</li>
     </ul>
@@ -4759,7 +4759,7 @@ export const posts = [
 
     <h2>What Are the Must-Try Foods in Galapagos?</h2>
     <ul>
-      <li><strong>Encocado de Camarón:</strong> Shrimp cooked in a flavorful coconut-based sauce, reflecting Ecuador's coastal culinary traditions.</li>
+      <li><strong>Encocado de Camaron:</strong> Shrimp cooked in a flavorful coconut-based sauce, reflecting Ecuador's coastal culinary traditions.</li>
       <li><strong>Ceviche:</strong> A refreshing seafood dish prepared with fresh fish or other seafood, citrus, onions, and herbs.</li>
       <li><strong>Encebollado:</strong> A traditional Ecuadorian fish and tuna soup served with yuca, tomatoes, onions, and citrus.</li>
       <li><strong>Patacones:</strong> Green plantains that are sliced, fried, flattened, and fried again, commonly served alongside seafood and other local dishes.</li>
@@ -4770,7 +4770,7 @@ export const posts = [
     <ul>
       <li><strong>Charles Darwin Research Station:</strong> Located in Puerto Ayora, this important scientific institution is dedicated to research and conservation in the Galapagos.</li>
       <li><strong>Wall of Tears:</strong> A historic stone wall near Puerto Villamil, built by prisoners during the former penal colony period and now an important historical site.</li>
-      <li><strong>Interpretation Center of San Cristóbal:</strong> A museum and educational center explaining the natural, cultural, and human history of the Galapagos Islands.</li>
+      <li><strong>Interpretation Center of San Cristobal:</strong> A museum and educational center explaining the natural, cultural, and human history of the Galapagos Islands.</li>
       <li><strong>Darwin Bay:</strong> A historically significant location associated with Charles Darwin's 1835 visit to the Galapagos during the voyage of HMS Beagle.</li>
       <li><strong>Las Grietas:</strong> A distinctive geological formation near Puerto Ayora where visitors can see the interaction between volcanic landscapes and the island's marine environment.</li>
     </ul>
@@ -4793,7 +4793,7 @@ export const posts = [
         <h2>What Are the Most Popular Areas to Visit in Seoul?</h2>
         <ul>
           <li><strong>Myeongdong:</strong> One of Seoul's most popular shopping districts, known for Korean cosmetics, fashion stores, street food, and bright evening streets.</li>
-          <li><strong>Hongdae:</strong> A youthful and creative neighborhood famous for independent shops, cafés, restaurants, street performances, and nightlife.</li>
+          <li><strong>Hongdae:</strong> A youthful and creative neighborhood famous for independent shops, cafes, restaurants, street performances, and nightlife.</li>
           <li><strong>Gangnam:</strong> A modern and sophisticated district known for shopping, entertainment, restaurants, offices, and contemporary Korean culture.</li>
           <li><strong>Insadong:</strong> A traditional cultural district filled with tea houses, galleries, handicraft stores, and shops selling Korean souvenirs.</li>
           <li><strong>Bukchon Hanok Village:</strong> A historic neighborhood featuring traditional Korean hanok houses, narrow streets, cultural workshops, and beautiful city views.</li>
@@ -4842,7 +4842,7 @@ export const posts = [
 
       <h2>What Are the Most Popular Areas to Visit in Penang?</h2>
       <ul>
-        <li><strong>George Town:</strong> The cultural heart of Penang, famous for UNESCO-listed heritage buildings, colorful street art, traditional shophouses, cafés, markets, and historic temples.</li>
+        <li><strong>George Town:</strong> The cultural heart of Penang, famous for UNESCO-listed heritage buildings, colorful street art, traditional shophouses, cafes, markets, and historic temples.</li>
         <li><strong>Batu Ferringhi:</strong> A popular coastal area known for sandy beaches, resorts, water activities, restaurants, and evening markets.</li>
         <li><strong>Little India:</strong> A lively heritage neighborhood filled with Indian restaurants, spice shops, textile stores, colorful temples, and traditional music.</li>
         <li><strong>Gurney Drive:</strong> A popular waterfront district known for shopping centers, restaurants, street-food options, and views across the coast.</li>
@@ -4894,7 +4894,7 @@ export const posts = [
       <h2>What Are the Most Popular Areas to Visit in Baku?</h2>
       <ul>
         <li><strong>Icherisheher (Old City):</strong> The historic walled heart of Baku, filled with narrow lanes, ancient mosques, caravanserais, carpet shops, and atmospheric restaurants.</li>
-        <li><strong>Baku Boulevard:</strong> A long seaside promenade along the Caspian Sea, lined with parks, cafés, fountains, and attractions such as the Baku Eye and the Carpet Museum.</li>
+        <li><strong>Baku Boulevard:</strong> A long seaside promenade along the Caspian Sea, lined with parks, cafes, fountains, and attractions such as the Baku Eye and the Carpet Museum.</li>
         <li><strong>Fountains Square:</strong> A lively central square surrounded by shops, restaurants, and pedestrian streets like Nizami Street, perfect for strolling and people-watching.</li>
         <li><strong>Highland Park (Dagustu Park):</strong> A hilltop area offering panoramic views of the city, the bay, and the illuminated Flame Towers at night.</li>
         <li><strong>White City:</strong> A modern waterfront development featuring contemporary architecture, green spaces, and a fresh look at Baku’s future.</li>
@@ -4937,16 +4937,16 @@ export const posts = [
       slug: "discover-zagreb",
       title: "Zagreb",
       keywords: "Zagreb travel guide, Best areas in Zagreb Croatia, Zagreb Upper Town, Gornji Grad, Croatian food Zagreb, Souvenirs from Zagreb, Zagreb historical sites, What to eat in Zagreb, Dolac Market, Zagreb Cathedral, St. Mark's Church Zagreb, Advent in Zagreb",
-      summary: "Zagreb, Croatia’s charming capital, where a medieval Upper Town of gas-lit lanes and red-roofed churches meets an elegant Austro-Hungarian Lower Town filled with parks, museums, open-air markets, and a lively café culture.",
-      metaDescription: "Zagreb travel guide: medieval Upper Town, St. Mark's Church, Dolac Market, café culture and hearty Croatian food in Croatia's capital.",
+      summary: "Zagreb, Croatia’s charming capital, where a medieval Upper Town of gas-lit lanes and red-roofed churches meets an elegant Austro-Hungarian Lower Town filled with parks, museums, open-air markets, and a lively cafe culture.",
+      metaDescription: "Zagreb travel guide: medieval Upper Town, St. Mark's Church, Dolac Market, cafe culture and hearty Croatian food in Croatia's capital.",
       content: `
       <p><strong>Zagreb</strong>, the capital of Croatia, is a relaxed and walkable city in the north of the country, set between the slopes of Medvednica mountain and the banks of the Sava River. Often overlooked in favor of the Adriatic coast, Zagreb rewards travelers with a beautifully preserved medieval Upper Town, grand 19th-century boulevards, leafy parks, quirky museums, and one of Europe’s most beloved Advent markets. With its strong coffee culture, hearty continental cuisine, and friendly atmosphere, Zagreb is the perfect introduction to Croatia beyond the beaches.</p>
 
       <h2>What Are the Most Popular Areas to Visit in Zagreb?</h2>
       <ul>
         <li><strong>Upper Town (Gornji Grad):</strong> The historic hilltop heart of Zagreb, with cobblestone streets, gas lamps lit by hand every evening, baroque palaces, and sweeping views over the city.</li>
-        <li><strong>Ban Jelačić Square:</strong> Zagreb’s main square and favorite meeting point, surrounded by shops, cafés, and trams, linking the Upper and Lower Towns.</li>
-        <li><strong>Tkalčićeva Street:</strong> A colorful pedestrian street lined with bars, restaurants, and terraces, buzzing with locals from morning coffee until late at night.</li>
+        <li><strong>Ban Jelacic Square:</strong> Zagreb’s main square and favorite meeting point, surrounded by shops, cafes, and trams, linking the Upper and Lower Towns.</li>
+        <li><strong>Tkalciceva Street:</strong> A colorful pedestrian street lined with bars, restaurants, and terraces, buzzing with locals from morning coffee until late at night.</li>
         <li><strong>Lower Town (Donji Grad):</strong> An elegant Austro-Hungarian district known for its “Green Horseshoe” of parks, squares, theaters, and museums.</li>
         <li><strong>Jarun Lake:</strong> A recreational lake on the edge of the city, popular for cycling, swimming, rowing, and summer festivals.</li>
       </ul>
@@ -4955,17 +4955,17 @@ export const posts = [
       <ul>
         <li><strong>Licitar Hearts:</strong> Brightly decorated red gingerbread hearts, a traditional symbol of love and recognized by UNESCO as intangible cultural heritage.</li>
         <li><strong>Cravats:</strong> The necktie originated with Croatian soldiers in the 17th century, and Zagreb’s boutiques sell beautiful silk ties as a nod to this history.</li>
-        <li><strong>Šestine Umbrellas:</strong> Traditional red umbrellas with colorful stripes, originally from the village of Šestine near Zagreb.</li>
-        <li><strong>Croatian Wines and Rakija:</strong> Wines from the nearby Zagorje and Plešivica regions, along with fruit brandies flavored with honey, walnut, or herbs.</li>
-        <li><strong>Kraš Chocolates:</strong> Sweets from Zagreb’s famous confectionery company, including the classic Bajadera nougat pralines.</li>
+        <li><strong>Sestine Umbrellas:</strong> Traditional red umbrellas with colorful stripes, originally from the village of Sestine near Zagreb.</li>
+        <li><strong>Croatian Wines and Rakija:</strong> Wines from the nearby Zagorje and Plesivica regions, along with fruit brandies flavored with honey, walnut, or herbs.</li>
+        <li><strong>Kras Chocolates:</strong> Sweets from Zagreb’s famous confectionery company, including the classic Bajadera nougat pralines.</li>
       </ul>
 
       <h2>What Are the Must-Try Foods in Zagreb?</h2>
       <ul>
-        <li><strong>Štrukli:</strong> Zagreb’s signature dish of thin dough filled with fresh cheese, served boiled or baked with cream until golden.</li>
-        <li><strong>Zagrebački Odrezak:</strong> A breaded veal or pork cutlet stuffed with ham and cheese, the city’s answer to a schnitzel.</li>
+        <li><strong>Strukli:</strong> Zagreb’s signature dish of thin dough filled with fresh cheese, served boiled or baked with cream until golden.</li>
+        <li><strong>Zagrebacki Odrezak:</strong> A breaded veal or pork cutlet stuffed with ham and cheese, the city’s answer to a schnitzel.</li>
         <li><strong>Purica s Mlincima:</strong> Roast turkey served with mlinci, a thin baked flatbread soaked in the roasting juices.</li>
-        <li><strong>Kremšnita:</strong> A creamy custard slice with layers of puff pastry, a favorite in Zagreb’s many pastry shops.</li>
+        <li><strong>Kremsnita:</strong> A creamy custard slice with layers of puff pastry, a favorite in Zagreb’s many pastry shops.</li>
         <li><strong>Burek:</strong> Flaky pastry filled with cheese or meat, a popular quick breakfast from local bakeries.</li>
       </ul>
 
@@ -4974,13 +4974,13 @@ export const posts = [
         <li><strong>St. Mark's Church:</strong> Zagreb’s most iconic landmark, famous for its colorful tiled roof displaying the coats of arms of Croatia and the city.</li>
         <li><strong>Zagreb Cathedral:</strong> The tallest building in Croatia, a neo-Gothic cathedral with twin spires dedicated to the Assumption of Mary.</li>
         <li><strong>Stone Gate (Kamenita Vrata):</strong> The last surviving medieval city gate, home to a small shrine where locals light candles and pray.</li>
-        <li><strong>Lotrščak Tower:</strong> A 13th-century defensive tower from which a cannon is fired every day at noon, offering great views of the city.</li>
+        <li><strong>Lotrscak Tower:</strong> A 13th-century defensive tower from which a cannon is fired every day at noon, offering great views of the city.</li>
         <li><strong>Mirogoj Cemetery:</strong> One of Europe’s most beautiful cemeteries, with elegant arcades, domes, and sculptures set among green parkland.</li>
         <li><strong>Dolac Market:</strong> Zagreb’s central open-air market since 1930, known for its red umbrellas, fresh produce, and local cheeses.</li>
       </ul>
 
       <hr/>
-      <p>Whether you're strolling through the gas-lit lanes of the Upper Town, sipping coffee on a sunny terrace, tasting warm štrukli, or exploring the festive Advent markets, Zagreb offers a delightful mix of history, culture, and everyday charm in the heart of continental Croatia.</p>
+      <p>Whether you're strolling through the gas-lit lanes of the Upper Town, sipping coffee on a sunny terrace, tasting warm strukli, or exploring the festive Advent markets, Zagreb offers a delightful mix of history, culture, and everyday charm in the heart of continental Croatia.</p>
 
       `,
       image: "/images/zagreb.jpg"
@@ -4998,7 +4998,7 @@ export const posts = [
       <ul>
         <li><strong>Old City (Eski Shahar):</strong> The historic heart of Tashkent, with narrow mahalla lanes, traditional courtyard homes, mosques, and madrasas around the Hazrati Imam Complex and Chorsu Bazaar.</li>
         <li><strong>Amir Timur Square:</strong> The city’s central square, featuring an equestrian statue of the 14th-century conqueror Tamerlane, surrounded by green gardens and the Amir Timur Museum with its striking turquoise dome.</li>
-        <li><strong>Broadway (Sayilgoh Street):</strong> A lively pedestrian street filled with street artists, souvenir stalls, cafés, and evening strollers.</li>
+        <li><strong>Broadway (Sayilgoh Street):</strong> A lively pedestrian street filled with street artists, souvenir stalls, cafes, and evening strollers.</li>
         <li><strong>Independence Square (Mustaqillik Maydoni):</strong> A vast ceremonial square with fountains, monuments, and shady alleys, popular with locals for walks and celebrations.</li>
         <li><strong>Tashkent City:</strong> The modern business and leisure district, with a large park, musical fountains, shopping malls, and contemporary restaurants.</li>
       </ul>
@@ -5042,18 +5042,18 @@ export const posts = [
       slug: "discover-blue-lagoon",
       title: "Blue Lagoon",
       keywords: "Blue Lagoon Iceland travel guide, Blue Lagoon tickets, Blue Lagoon from Reykjavik, Blue Lagoon from Keflavik Airport, Silica mud mask, Reykjanes Peninsula, Grindavik, Bridge Between Continents, Icelandic food, Lava Restaurant Blue Lagoon, Geothermal spa Iceland, Things to do near Blue Lagoon",
-      summary: "The Blue Lagoon, Iceland’s most famous geothermal spa, where milky-blue, mineral-rich waters steam among black lava fields on the Reykjanes Peninsula, just minutes from Keflavík Airport and a short drive from Reykjavík.",
+      summary: "The Blue Lagoon, Iceland’s most famous geothermal spa, where milky-blue, mineral-rich waters steam among black lava fields on the Reykjanes Peninsula, just minutes from Keflavik Airport and a short drive from Reykjavik.",
       metaDescription: "Blue Lagoon Iceland travel guide: silica mud masks, geothermal waters, the Reykjanes Peninsula, Icelandic food and nearby sights.",
       content: `
-      <p><strong>The Blue Lagoon</strong> is Iceland’s most iconic geothermal spa, set in a moss-covered lava field on the Reykjanes Peninsula in southwest Iceland. Its famous milky-blue water comes from deep below the surface and is rich in silica, algae, and minerals, staying at a comfortable 37–39°C all year round. Located only about 20 minutes from Keflavík International Airport and around 45 minutes from Reykjavík, the lagoon is the perfect first or last stop of an Icelandic adventure. Whether you visit under the midnight sun or in the darkness of winter, hoping for the Northern Lights, soaking here is an unforgettable experience. Since the Reykjanes Peninsula is volcanically active, always check the lagoon’s official website for its current opening status before your visit.</p>
+      <p><strong>The Blue Lagoon</strong> is Iceland’s most iconic geothermal spa, set in a moss-covered lava field on the Reykjanes Peninsula in southwest Iceland. Its famous milky-blue water comes from deep below the surface and is rich in silica, algae, and minerals, staying at a comfortable 37–39°C all year round. Located only about 20 minutes from Keflavik International Airport and around 45 minutes from Reykjavik, the lagoon is the perfect first or last stop of an Icelandic adventure. Whether you visit under the midnight sun or in the darkness of winter, hoping for the Northern Lights, soaking here is an unforgettable experience. Since the Reykjanes Peninsula is volcanically active, always check the lagoon’s official website for its current opening status before your visit.</p>
 
       <h2>What Are the Most Popular Areas to Visit in Blue Lagoon?</h2>
       <ul>
         <li><strong>The Main Lagoon:</strong> The heart of the experience, with steaming turquoise water, wooden bridges, a swim-up bar, and a silica mud mask station included in most tickets.</li>
         <li><strong>The Retreat Spa:</strong> A luxurious, private subterranean spa carved into the lava, with its own lagoon, treatment rooms, and a signature ritual of silica, algae, and mineral scrubs.</li>
         <li><strong>Silica Hotel:</strong> A quiet hotel next to the lagoon with its own private bathing area, ideal for a peaceful overnight stay away from the crowds.</li>
-        <li><strong>Grindavík:</strong> A small fishing town a few kilometers away, known for its harbor, seafood, and its resilience in the face of recent volcanic activity.</li>
-        <li><strong>Reykjavík:</strong> Iceland’s colorful capital, where most visitors stay and combine a lagoon visit with city walks, museums, and lively restaurants.</li>
+        <li><strong>Grindavik:</strong> A small fishing town a few kilometers away, known for its harbor, seafood, and its resilience in the face of recent volcanic activity.</li>
+        <li><strong>Reykjavik:</strong> Iceland’s colorful capital, where most visitors stay and combine a lagoon visit with city walks, museums, and lively restaurants.</li>
       </ul>
 
       <h2>What Are the Best Products to Buy in Blue Lagoon?</h2>
@@ -5067,11 +5067,11 @@ export const posts = [
 
       <h2>What Are the Must-Try Foods in Blue Lagoon?</h2>
       <ul>
-        <li><strong>Icelandic Lamb Soup (Kjötsúpa):</strong> A hearty, warming soup of free-range lamb, root vegetables, and herbs, perfect after a soak.</li>
+        <li><strong>Icelandic Lamb Soup (Kjotsupa):</strong> A hearty, warming soup of free-range lamb, root vegetables, and herbs, perfect after a soak.</li>
         <li><strong>Arctic Char:</strong> A delicate fish from Iceland’s cold, clean waters, often served pan-fried or smoked at the lagoon’s Lava Restaurant.</li>
         <li><strong>Skyr:</strong> Thick, creamy Icelandic dairy, high in protein and enjoyed plain, with berries, or as a dessert.</li>
         <li><strong>Plokkfiskur:</strong> A comforting fish stew of white fish, potatoes, and onions in a creamy sauce, usually served with rye bread.</li>
-        <li><strong>Rúgbrauð:</strong> Dark, sweet rye bread traditionally baked slowly in the hot ground of geothermal areas, delicious with butter and smoked trout.</li>
+        <li><strong>Rugbraud:</strong> Dark, sweet rye bread traditionally baked slowly in the hot ground of geothermal areas, delicious with butter and smoked trout.</li>
         <li><strong>Icelandic Hot Dog (Pylsa):</strong> A lamb-based hot dog topped with crispy and raw onions, ketchup, sweet mustard, and remoulade, a beloved Icelandic snack.</li>
       </ul>
 
@@ -5080,7 +5080,7 @@ export const posts = [
         <li><strong>Bridge Between Continents:</strong> A footbridge spanning a fissure between the North American and Eurasian tectonic plates, where you can walk from one continent to another.</li>
         <li><strong>Reykjanesviti Lighthouse:</strong> Iceland’s oldest lighthouse site, standing above dramatic cliffs and crashing waves at the tip of the peninsula.</li>
         <li><strong>Gunnuhver Hot Springs:</strong> A powerful geothermal area of boiling mud pools and steam vents, named after a legendary ghost from Icelandic folklore.</li>
-        <li><strong>Seltún Geothermal Area (Krýsuvík):</strong> A colorful landscape of bubbling hot springs, fumaroles, and mineral-stained hills, explored on wooden boardwalks.</li>
+        <li><strong>Seltun Geothermal Area (Krysuvik):</strong> A colorful landscape of bubbling hot springs, fumaroles, and mineral-stained hills, explored on wooden boardwalks.</li>
         <li><strong>Kleifarvatn Lake:</strong> The largest lake on the Reykjanes Peninsula, surrounded by black sand shores and rugged volcanic mountains.</li>
         <li><strong>Fagradalsfjall Volcano:</strong> The site of the famous 2021 eruption that drew visitors from around the world, with fresh lava fields still steaming in places.</li>
       </ul>
@@ -5150,27 +5150,27 @@ export const posts = [
     {
       slug: "discover-dalyan",
       title: "Dalyan",
-      keywords: "Dalyan travel guide, Dalyan Turkey, Kaunos rock tombs, Iztuzu Beach, Caretta caretta turtles, Dalyan river boat tour, Sultaniye hot springs, Köyceğiz Lake, Dalyan mud baths, Dalyan blue crab, Things to do in Dalyan, Best time to visit Dalyan",
-      summary: "Dalyan, a peaceful riverside town on Turkey’s Aegean–Mediterranean coast, where ancient Lycian rock tombs glow above reed-lined waters, loggerhead turtles nest on a golden beach, and wooden boats drift lazily between lake and sea.",
+      keywords: "Dalyan travel guide, Dalyan Turkiye, Kaunos rock tombs, Iztuzu Beach, Caretta caretta turtles, Dalyan river boat tour, Sultaniye hot springs, Koycegiz Lake, Dalyan mud baths, Dalyan blue crab, Things to do in Dalyan, Best time to visit Dalyan",
+      summary: "Dalyan, a peaceful riverside town on Turkiye’s Aegean–Mediterranean coast, where ancient Lycian rock tombs glow above reed-lined waters, loggerhead turtles nest on a golden beach, and wooden boats drift lazily between lake and sea.",
       metaDescription: "Dalyan travel guide: Kaunos rock tombs, Iztuzu Turtle Beach, river boat tours, mud baths, local food, souvenirs and travel tips.",
       content: `
-      <p><strong>Dalyan</strong> is a charming small town in the Muğla province of southwestern Turkey, set on the banks of the Dalyan River, which winds through a maze of reed beds from Köyceğiz Lake to the sea. Its most famous sight is the row of majestic Lycian-style rock tombs carved into the cliffs across the river, beautifully lit at sunset. Life here moves at a slower pace than in the big resorts: there are no high-rise hotels, and the river boats act as the town’s taxis, carrying visitors to the beach, the ruins, and the hot springs. Dalyan is about a 30-minute drive from Dalaman Airport, making it easy to reach, and it pairs perfectly with a trip to nearby Fethiye or Marmaris. The best time to visit is from May to October, while June and July are when the turtles come ashore to nest.</p>
+      <p><strong>Dalyan</strong> is a charming small town in the Mugla province of southwestern Turkiye, set on the banks of the Dalyan River, which winds through a maze of reed beds from Koycegiz Lake to the sea. Its most famous sight is the row of majestic Lycian-style rock tombs carved into the cliffs across the river, beautifully lit at sunset. Life here moves at a slower pace than in the big resorts: there are no high-rise hotels, and the river boats act as the town’s taxis, carrying visitors to the beach, the ruins, and the hot springs. Dalyan is about a 30-minute drive from Dalaman Airport, making it easy to reach, and it pairs perfectly with a trip to nearby Fethiye or Marmaris. The best time to visit is from May to October, while June and July are when the turtles come ashore to nest.</p>
 
       <h2>What Are the Most Popular Areas to Visit in Dalyan?</h2>
       <ul>
-        <li><strong>Dalyan Riverfront:</strong> The heart of the town, lined with restaurants, cafés, and boat cooperatives, offering the classic view of the rock tombs across the water.</li>
+        <li><strong>Dalyan Riverfront:</strong> The heart of the town, lined with restaurants, cafes, and boat cooperatives, offering the classic view of the rock tombs across the water.</li>
         <li><strong>Iztuzu Beach:</strong> A 4.5-kilometer stretch of golden sand between the river delta and the sea, one of the most important nesting sites for loggerhead sea turtles in the Mediterranean.</li>
-        <li><strong>Köyceğiz Lake:</strong> A large, tranquil lake north of Dalyan, surrounded by mountains, citrus groves, and the rare sweetgum (Liquidambar) forests.</li>
-        <li><strong>Sultaniye Hot Springs:</strong> Thermal springs on the shore of Köyceğiz Lake, known since antiquity, where you can soak in warm mineral-rich water.</li>
+        <li><strong>Koycegiz Lake:</strong> A large, tranquil lake north of Dalyan, surrounded by mountains, citrus groves, and the rare sweetgum (Liquidambar) forests.</li>
+        <li><strong>Sultaniye Hot Springs:</strong> Thermal springs on the shore of Koycegiz Lake, known since antiquity, where you can soak in warm mineral-rich water.</li>
         <li><strong>Dalyan Mud Baths:</strong> Natural mud pools by the river where visitors cover themselves in sulfurous mud, let it dry in the sun, and rinse off in warm springs, said to make you look ten years younger.</li>
         <li><strong>Ekincik Bay:</strong> A secluded, pine-fringed bay to the west, a lovely spot for swimming and a starting point for boat trips into the delta.</li>
       </ul>
 
       <h2>What Are the Best Products to Buy in Dalyan?</h2>
       <ul>
-        <li><strong>Pine Honey:</strong> Rich, dark honey from the pine forests of the Muğla region, which produces most of the world’s pine honey.</li>
-        <li><strong>Sweetgum Oil (Sığla Yağı):</strong> A rare, fragrant balm made from the resin of the Liquidambar orientalis trees around Köyceğiz, used traditionally for skin and healing.</li>
-        <li><strong>Citrus Products:</strong> Fresh oranges, mandarins, and homemade marmalades from the orchards around Köyceğiz Lake.</li>
+        <li><strong>Pine Honey:</strong> Rich, dark honey from the pine forests of the Mugla region, which produces most of the world’s pine honey.</li>
+        <li><strong>Sweetgum Oil (Sigla Yagi):</strong> A rare, fragrant balm made from the resin of the Liquidambar orientalis trees around Koycegiz, used traditionally for skin and healing.</li>
+        <li><strong>Citrus Products:</strong> Fresh oranges, mandarins, and homemade marmalades from the orchards around Koycegiz Lake.</li>
         <li><strong>Olive Oil and Olive Oil Soap:</strong> Locally produced, natural olive oil and handmade soaps, perfect as gifts.</li>
         <li><strong>Handwoven Textiles:</strong> Colorful Turkish towels (peshtemal), scarves, and kilims sold in the small shops along the riverfront.</li>
         <li><strong>Turtle-Themed Souvenirs:</strong> Ceramics, jewelry, and crafts inspired by the famous Caretta caretta turtles of Iztuzu Beach.</li>
@@ -5180,9 +5180,9 @@ export const posts = [
       <ul>
         <li><strong>Blue Crab:</strong> Dalyan’s signature dish, caught in the river and lake and served grilled, steamed, or in a buttery casserole.</li>
         <li><strong>Grilled Fish:</strong> Fresh sea bass, sea bream, and grey mullet from the river and the delta, simply grilled and served with salad and lemon.</li>
-        <li><strong>Gözleme:</strong> Thin, hand-rolled flatbread filled with cheese, spinach, or potato, cooked on a griddle by local women, especially on boat stops and at the market.</li>
+        <li><strong>Gozleme:</strong> Thin, hand-rolled flatbread filled with cheese, spinach, or potato, cooked on a griddle by local women, especially on boat stops and at the market.</li>
         <li><strong>Meze:</strong> A colorful spread of Aegean appetizers like stuffed vine leaves, haydari yogurt dip, sea beans, and wild herbs dressed in olive oil.</li>
-        <li><strong>Çökertme Kebab:</strong> A beloved dish of the Muğla region, made with thin strips of beef on crispy fried potato sticks, topped with garlic yogurt.</li>
+        <li><strong>Cokertme Kebab:</strong> A beloved dish of the Mugla region, made with thin strips of beef on crispy fried potato sticks, topped with garlic yogurt.</li>
         <li><strong>Fresh Orange Juice and Turkish Tea:</strong> Freshly squeezed juice from local oranges and endless glasses of tea, enjoyed on the riverfront.</li>
       </ul>
 
@@ -5196,7 +5196,7 @@ export const posts = [
       </ul>
 
       <hr/>
-      <p>Whether you're drifting down the river past ancient rock tombs, watching turtles hatch on Iztuzu Beach, soaking in the Sultaniye hot springs, or sitting down to a plate of blue crab by the water, Dalyan offers a peaceful, nature-filled escape on one of Turkey’s most beautiful coastlines.</p>
+      <p>Whether you're drifting down the river past ancient rock tombs, watching turtles hatch on Iztuzu Beach, soaking in the Sultaniye hot springs, or sitting down to a plate of blue crab by the water, Dalyan offers a peaceful, nature-filled escape on one of Turkiye’s most beautiful coastlines.</p>
 
       `,
       image: "/images/dalyan.jpg"
@@ -5208,7 +5208,7 @@ export const posts = [
       summary: "Marrakech, Morocco’s legendary Red City, where snake charmers and storytellers fill Jemaa el-Fnaa, labyrinthine souks glow with lanterns and spices, and tranquil riads and gardens hide behind ancient pink walls at the foot of the snow-capped Atlas Mountains.",
       metaDescription: "Marrakech travel guide: Jemaa el-Fnaa, medina souks, Majorelle Garden, Bahia Palace, Moroccan food, souvenirs and travel tips.",
       content: `
-      <p><strong>Marrakech</strong>, known as the "Red City" for the ochre-pink color of its walls and buildings, is one of Morocco’s four Imperial Cities and its most famous travel destination. Founded in 1070 by the Almoravid dynasty, it lies at the foot of the High Atlas Mountains and has been a crossroads of Berber, Arab, and African cultures for nearly a thousand years. At its heart is the UNESCO-listed medina, a maze of narrow alleys, bustling souks, and hidden courtyard houses called riads, while the modern districts of Gueliz and Hivernage offer boutiques, cafés, and stylish restaurants. Marrakech Menara Airport is just 15 minutes from the old town, with direct flights from across Europe. The best time to visit is spring (March to May) and autumn (September to November), when days are warm and sunny; summers can be extremely hot, while winter nights are cool and the Atlas peaks are often dusted with snow.</p>
+      <p><strong>Marrakech</strong>, known as the "Red City" for the ochre-pink color of its walls and buildings, is one of Morocco’s four Imperial Cities and its most famous travel destination. Founded in 1070 by the Almoravid dynasty, it lies at the foot of the High Atlas Mountains and has been a crossroads of Berber, Arab, and African cultures for nearly a thousand years. At its heart is the UNESCO-listed medina, a maze of narrow alleys, bustling souks, and hidden courtyard houses called riads, while the modern districts of Gueliz and Hivernage offer boutiques, cafes, and stylish restaurants. Marrakech Menara Airport is just 15 minutes from the old town, with direct flights from across Europe. The best time to visit is spring (March to May) and autumn (September to November), when days are warm and sunny; summers can be extremely hot, while winter nights are cool and the Atlas peaks are often dusted with snow.</p>
 
       <h2>What Are the Most Popular Areas to Visit in Marrakech?</h2>
       <ul>
@@ -5263,7 +5263,7 @@ export const posts = [
       summary: "Los Angeles, the sun-soaked City of Angels on California’s Pacific coast, where Hollywood glamour meets palm-lined beaches, world-class museums sit beside taco trucks, and every neighborhood feels like a different city under the same endless blue sky.",
       metaDescription: "Los Angeles travel guide: Hollywood, Santa Monica, Venice Beach, Griffith Observatory, the Getty, LA food, souvenirs and travel tips.",
       content: `
-      <p><strong>Los Angeles</strong>, often simply called "LA," is the largest city in California and the entertainment capital of the world. Founded in 1781 as a small Spanish settlement, El Pueblo de Nuestra Señora la Reina de los Ángeles, it has grown into a sprawling metropolis stretching from the beaches of the Pacific Ocean to the foothills of the San Gabriel Mountains. LA is a patchwork of distinct neighborhoods, from the glitz of Hollywood and Beverly Hills to the bohemian vibe of Venice and Silver Lake and the cultural richness of Koreatown, Little Tokyo, and East LA. Los Angeles International Airport (LAX) is one of the busiest in the world, with direct flights from across the globe. Since the city is very spread out, renting a car is the easiest way to explore, though the Metro now connects many key areas. Thanks to its mild Mediterranean climate, LA is pleasant year-round, but spring (March to May) and autumn (September to November) offer warm days and fewer crowds; early summer often brings the coastal fog locals call "June Gloom."</p>
+      <p><strong>Los Angeles</strong>, often simply called "LA," is the largest city in California and the entertainment capital of the world. Founded in 1781 as a small Spanish settlement, El Pueblo de Nuestra Senora la Reina de los Angeles, it has grown into a sprawling metropolis stretching from the beaches of the Pacific Ocean to the foothills of the San Gabriel Mountains. LA is a patchwork of distinct neighborhoods, from the glitz of Hollywood and Beverly Hills to the bohemian vibe of Venice and Silver Lake and the cultural richness of Koreatown, Little Tokyo, and East LA. Los Angeles International Airport (LAX) is one of the busiest in the world, with direct flights from across the globe. Since the city is very spread out, renting a car is the easiest way to explore, though the Metro now connects many key areas. Thanks to its mild Mediterranean climate, LA is pleasant year-round, but spring (March to May) and autumn (September to November) offer warm days and fewer crowds; early summer often brings the coastal fog locals call "June Gloom."</p>
 
       <h2>What Are the Most Popular Areas to Visit in Los Angeles?</h2>
       <ul>
@@ -5291,18 +5291,18 @@ export const posts = [
         <li><strong>Korean BBQ:</strong> Sizzling marinated meats grilled at your table in Koreatown, home to one of the largest Korean communities outside Korea.</li>
         <li><strong>In-N-Out Burger:</strong> The cult-favorite California burger chain, best ordered "Animal Style" with a side of fries and a shake.</li>
         <li><strong>French Dip Sandwich:</strong> Thinly sliced roast beef on a French roll dipped in savory jus, said to have been invented in Los Angeles over a century ago.</li>
-        <li><strong>Avocado Toast and Açaí Bowls:</strong> Fresh, healthy breakfast staples that embody LA’s sunny, health-focused café culture.</li>
+        <li><strong>Avocado Toast and Acai Bowls:</strong> Fresh, healthy breakfast staples that embody LA’s sunny, health-focused cafe culture.</li>
         <li><strong>Grand Central Market and Food Halls:</strong> A historic Downtown market offering everything from Thai food and ramen to Mexican pupusas and egg sandwiches under one roof.</li>
       </ul>
 
       <h2>What Are the Best Historical Places to Visit in Los Angeles?</h2>
       <ul>
-        <li><strong>Olvera Street and El Pueblo de Los Ángeles:</strong> The birthplace of the city, with the Avila Adobe, the oldest standing house in LA, and a colorful Mexican marketplace.</li>
+        <li><strong>Olvera Street and El Pueblo de Los Angeles:</strong> The birthplace of the city, with the Avila Adobe, the oldest standing house in LA, and a colorful Mexican marketplace.</li>
         <li><strong>Griffith Observatory:</strong> An Art Deco landmark opened in 1935 on the slopes of Mount Hollywood, offering free telescopes, planetarium shows, and sweeping views of the city and the Hollywood Sign.</li>
         <li><strong>Hollywood Sign:</strong> Originally built in 1923 as an advertisement reading "Hollywoodland," it has become one of the most famous landmarks in the world.</li>
         <li><strong>The Getty Center:</strong> A hilltop museum complex designed by Richard Meier, housing European paintings, sculptures, and beautiful gardens, with free admission.</li>
         <li><strong>Union Station:</strong> Opened in 1939, this stunning blend of Spanish Colonial Revival and Art Deco styles is one of the last great railway stations built in the United States.</li>
-        <li><strong>Mission San Gabriel Arcángel:</strong> Founded in 1771, one of California’s historic Spanish missions, which played a key role in the founding of Los Angeles.</li>
+        <li><strong>Mission San Gabriel Arcangel:</strong> Founded in 1771, one of California’s historic Spanish missions, which played a key role in the founding of Los Angeles.</li>
       </ul>
 
       <hr/>
@@ -5314,20 +5314,20 @@ export const posts = [
     {
       slug: "discover-ibiza",
       title: "Ibiza",
-      keywords: "Ibiza travel guide, Ibiza Spain, Dalt Vila, Ibiza beaches, Cala Comte, Es Vedrà, Ibiza nightlife, Sant Antoni sunset, Las Dalias hippy market, Ibiza food, Things to do in Ibiza, Best time to visit Ibiza",
+      keywords: "Ibiza travel guide, Ibiza Spain, Dalt Vila, Ibiza beaches, Cala Comte, Es Vedra, Ibiza nightlife, Sant Antoni sunset, Las Dalias hippy market, Ibiza food, Things to do in Ibiza, Best time to visit Ibiza",
       summary: "Ibiza, Spain’s legendary White Isle in the Balearic Sea, where a UNESCO-listed fortress town rises above the harbor, turquoise coves hide beneath pine-covered cliffs, and world-famous sunsets and superclubs share an island with quiet farmhouses and hippy markets.",
-      metaDescription: "Ibiza travel guide: Dalt Vila, Cala Comte, Es Vedrà, Sant Antoni sunsets, hippy markets, Ibicencan food, souvenirs and travel tips.",
+      metaDescription: "Ibiza travel guide: Dalt Vila, Cala Comte, Es Vedra, Sant Antoni sunsets, hippy markets, Ibicencan food, souvenirs and travel tips.",
       content: `
-      <p><strong>Ibiza</strong>, known in Catalan as Eivissa and nicknamed the "White Isle" for its whitewashed houses, is one of Spain’s Balearic Islands in the western Mediterranean. Founded by the Phoenicians in the 7th century BC, it was later ruled by Carthaginians, Romans, and Moors before becoming part of the Crown of Aragon in 1235. Although it is famous around the world for its nightlife, the island is just as rich in history and nature, with a UNESCO World Heritage Site recognized for both its culture and its biodiversity, more than 200 kilometers of coastline, and a peaceful countryside of olive groves and traditional farmhouses. Ibiza Airport is only about 7 kilometers from Ibiza Town, with direct flights from across Europe in summer, and ferries connect the island with Barcelona, Valencia, and Dénia. Renting a car or scooter is the easiest way to reach the remote coves. The best time to visit is May, June, September, and early October, when the sea is warm and the crowds are smaller; July and August are the hottest and busiest months, and most clubs open only from around May to October.</p>
+      <p><strong>Ibiza</strong>, known in Catalan as Eivissa and nicknamed the "White Isle" for its whitewashed houses, is one of Spain’s Balearic Islands in the western Mediterranean. Founded by the Phoenicians in the 7th century BC, it was later ruled by Carthaginians, Romans, and Moors before becoming part of the Crown of Aragon in 1235. Although it is famous around the world for its nightlife, the island is just as rich in history and nature, with a UNESCO World Heritage Site recognized for both its culture and its biodiversity, more than 200 kilometers of coastline, and a peaceful countryside of olive groves and traditional farmhouses. Ibiza Airport is only about 7 kilometers from Ibiza Town, with direct flights from across Europe in summer, and ferries connect the island with Barcelona, Valencia, and Denia. Renting a car or scooter is the easiest way to reach the remote coves. The best time to visit is May, June, September, and early October, when the sea is warm and the crowds are smaller; July and August are the hottest and busiest months, and most clubs open only from around May to October.</p>
 
       <h2>What Are the Most Popular Areas to Visit in Ibiza?</h2>
       <ul>
         <li><strong>Ibiza Town (Eivissa):</strong> The island’s lively capital, where the old fortress of Dalt Vila overlooks a busy harbor, the boutiques and bars of La Marina, and the yachts of Marina Botafoch.</li>
-        <li><strong>Sant Antoni de Portmany:</strong> A buzzing resort town on the west coast, best known for the Sunset Strip, where crowds gather at bars like Café Mambo and Café del Mar to watch the sun sink into the sea.</li>
-        <li><strong>Playa d’en Bossa:</strong> The island’s longest beach and the center of its club scene, lined with hotels and beach bars and home to superclubs like Ushuaïa and Hï Ibiza.</li>
-        <li><strong>Santa Eulària des Riu:</strong> A relaxed, family-friendly town on the east coast, with a palm-lined promenade, a good choice of restaurants, and a calmer pace of life.</li>
-        <li><strong>Santa Gertrudis de Fruitera:</strong> A charming inland village at the heart of the island, with a white church, art galleries, and popular café terraces on its small square.</li>
-        <li><strong>Cala Comte and Cala d’Hort:</strong> Two of the island’s most beautiful beaches, Cala Comte with its shallow turquoise water and Cala d’Hort with its dramatic views of the rocky islet of Es Vedrà.</li>
+        <li><strong>Sant Antoni de Portmany:</strong> A buzzing resort town on the west coast, best known for the Sunset Strip, where crowds gather at bars like Cafe Mambo and Cafe del Mar to watch the sun sink into the sea.</li>
+        <li><strong>Playa d’en Bossa:</strong> The island’s longest beach and the center of its club scene, lined with hotels and beach bars and home to superclubs like Ushuaia and Hi Ibiza.</li>
+        <li><strong>Santa Eularia des Riu:</strong> A relaxed, family-friendly town on the east coast, with a palm-lined promenade, a good choice of restaurants, and a calmer pace of life.</li>
+        <li><strong>Santa Gertrudis de Fruitera:</strong> A charming inland village at the heart of the island, with a white church, art galleries, and popular cafe terraces on its small square.</li>
+        <li><strong>Cala Comte and Cala d’Hort:</strong> Two of the island’s most beautiful beaches, Cala Comte with its shallow turquoise water and Cala d’Hort with its dramatic views of the rocky islet of Es Vedra.</li>
       </ul>
 
       <h2>What Are the Best Products to Buy in Ibiza?</h2>
@@ -5335,7 +5335,7 @@ export const posts = [
         <li><strong>Sal de Ibiza:</strong> Natural sea salt harvested in the historic Ses Salines salt pans, sold plain or blended with local herbs and flowers.</li>
         <li><strong>Hierbas Ibicencas:</strong> The island’s traditional anise-based liqueur, flavored with local herbs such as thyme, rosemary, and fennel.</li>
         <li><strong>Adlib Fashion:</strong> Flowing white clothing and lace in the island’s signature Moda Adlib style, a bohemian look that dates back to the 1970s.</li>
-        <li><strong>Hippy Market Crafts:</strong> Handmade jewelry, leather sandals, dreamcatchers, and colorful clothing from the famous markets at Las Dalias and Punta Arabí.</li>
+        <li><strong>Hippy Market Crafts:</strong> Handmade jewelry, leather sandals, dreamcatchers, and colorful clothing from the famous markets at Las Dalias and Punta Arabi.</li>
         <li><strong>Local Wine:</strong> Reds and whites made from island-grown grapes and labeled Vi de la Terra Eivissa, a small but growing part of Ibiza’s food scene.</li>
         <li><strong>Handmade Ceramics:</strong> Pottery and decorative pieces made by local artisans, some inspired by the island’s Punic and Phoenician past.</li>
       </ul>
@@ -5343,9 +5343,9 @@ export const posts = [
       <h2>What Are the Must-Try Foods in Ibiza?</h2>
       <ul>
         <li><strong>Bullit de Peix:</strong> The island’s signature dish, fresh local fish stewed with potatoes and alioli, followed by arroz a banda, rice cooked in the rich fish broth.</li>
-        <li><strong>Sofrit Pagès:</strong> A hearty farmer’s stew of lamb, chicken, potatoes, and local sausages, flavored with garlic and spices.</li>
+        <li><strong>Sofrit Pages:</strong> A hearty farmer’s stew of lamb, chicken, potatoes, and local sausages, flavored with garlic and spices.</li>
         <li><strong>Ensalada Payesa:</strong> A rustic salad of roasted peppers, tomatoes, potatoes, and dried fish, a simple taste of the island’s farming and fishing traditions.</li>
-        <li><strong>Flaó:</strong> Ibiza’s classic dessert, a cheesecake-like tart made with fresh cheese and eggs and flavored with mint and anise.</li>
+        <li><strong>Flao:</strong> Ibiza’s classic dessert, a cheesecake-like tart made with fresh cheese and eggs and flavored with mint and anise.</li>
         <li><strong>Greixonera:</strong> A sweet, cinnamon-scented pudding made from leftover ensaimada pastries, eggs, and milk.</li>
         <li><strong>Fresh Seafood and Paella:</strong> Grilled fish, squid, and seafood rice served at simple beach restaurants, or chiringuitos, with a view of the sea.</li>
       </ul>
@@ -5356,12 +5356,12 @@ export const posts = [
         <li><strong>Ibiza Cathedral:</strong> The Cathedral of Santa Maria, built at the highest point of Dalt Vila after the Catalan conquest, with far-reaching views over the town, the harbor, and the sea.</li>
         <li><strong>Puig des Molins:</strong> A remarkably large Phoenician and Punic necropolis with thousands of underground tombs, also part of the UNESCO site, with a museum displaying the treasures found there.</li>
         <li><strong>Sa Caleta Phoenician Settlement:</strong> The ruins of the earliest Phoenician settlement on the island, dating to the 8th century BC, on the southern coast near Es Codolar.</li>
-        <li><strong>Puig de Missa:</strong> A fortified 16th-century white church on a hilltop in Santa Eulària des Riu, built to protect local people from pirate raids.</li>
-        <li><strong>Torre des Savinar:</strong> A historic coastal watchtower, also known as Torre del Pirata, standing on the cliffs opposite Es Vedrà with one of the most spectacular views on the island.</li>
+        <li><strong>Puig de Missa:</strong> A fortified 16th-century white church on a hilltop in Santa Eularia des Riu, built to protect local people from pirate raids.</li>
+        <li><strong>Torre des Savinar:</strong> A historic coastal watchtower, also known as Torre del Pirata, standing on the cliffs opposite Es Vedra with one of the most spectacular views on the island.</li>
       </ul>
 
       <hr/>
-      <p>Whether you're exploring the ancient walls of Dalt Vila, swimming in a hidden cove, dancing until sunrise at a legendary club, browsing a hippy market, or watching the sun set behind Es Vedrà, Ibiza offers a rare mix of history, natural beauty, and free-spirited energy that goes far beyond its party reputation.</p>
+      <p>Whether you're exploring the ancient walls of Dalt Vila, swimming in a hidden cove, dancing until sunrise at a legendary club, browsing a hippy market, or watching the sun set behind Es Vedra, Ibiza offers a rare mix of history, natural beauty, and free-spirited energy that goes far beyond its party reputation.</p>
 
       `,
       image: "/images/ibiza.jpg"
@@ -5373,34 +5373,34 @@ export const posts = [
       summary: "Belgrade, Serbia’s energetic capital at the meeting point of the Sava and Danube rivers, where an ancient fortress watches over the water, bohemian cobbled streets fill with music, and legendary river-barge clubs keep the city awake until sunrise.",
       metaDescription: "Belgrade travel guide: Kalemegdan Fortress, Skadarlija, Zemun, Temple of Saint Sava, river nightlife, Serbian food, souvenirs and travel tips.",
       content: `
-      <p><strong>Belgrade</strong>, known in Serbian as Beograd, meaning "White City," is the capital and largest city of Serbia, standing where the Sava River flows into the Danube. It is one of the oldest continuously inhabited cities in Europe, first settled by Celtic tribes and later fortified by the Romans as Singidunum. Over the centuries it was fought over by Byzantines, Hungarians, Ottomans, and Austrians, and it is said to have been destroyed and rebuilt dozens of times, leaving behind a fascinating mix of Ottoman, Austro-Hungarian, Yugoslav, and modern architecture. Today Belgrade is known for its warm hospitality, hearty food, café culture, and some of the liveliest nightlife in Europe. Belgrade Nikola Tesla Airport is about 18 kilometers from the city center, and buses, trams, and affordable taxis make getting around easy, while most central sights can be explored on foot. The best time to visit is from April to June and September to October, when the weather is pleasant for walking and sitting by the rivers; summers can be hot, and winters are cold but atmospheric, with festive markets in December.</p>
+      <p><strong>Belgrade</strong>, known in Serbian as Beograd, meaning "White City," is the capital and largest city of Serbia, standing where the Sava River flows into the Danube. It is one of the oldest continuously inhabited cities in Europe, first settled by Celtic tribes and later fortified by the Romans as Singidunum. Over the centuries it was fought over by Byzantines, Hungarians, Ottomans, and Austrians, and it is said to have been destroyed and rebuilt dozens of times, leaving behind a fascinating mix of Ottoman, Austro-Hungarian, Yugoslav, and modern architecture. Today Belgrade is known for its warm hospitality, hearty food, cafe culture, and some of the liveliest nightlife in Europe. Belgrade Nikola Tesla Airport is about 18 kilometers from the city center, and buses, trams, and affordable taxis make getting around easy, while most central sights can be explored on foot. The best time to visit is from April to June and September to October, when the weather is pleasant for walking and sitting by the rivers; summers can be hot, and winters are cold but atmospheric, with festive markets in December.</p>
 
       <h2>What Are the Most Popular Areas to Visit in Belgrade?</h2>
       <ul>
         <li><strong>Stari Grad (Old Town):</strong> The historic heart of the city, home to Kalemegdan Park, Republic Square, the National Museum, and many of Belgrade’s most important landmarks.</li>
-        <li><strong>Knez Mihailova Street:</strong> Belgrade’s main pedestrian street, lined with elegant 19th-century buildings, shops, cafés, and street performers, leading straight to Kalemegdan.</li>
+        <li><strong>Knez Mihailova Street:</strong> Belgrade’s main pedestrian street, lined with elegant 19th-century buildings, shops, cafes, and street performers, leading straight to Kalemegdan.</li>
         <li><strong>Skadarlija:</strong> The city’s bohemian quarter, a cobbled street of old taverns, or kafanas, where traditional musicians play at the tables and artists and poets once gathered.</li>
-        <li><strong>Zemun:</strong> Once a separate town on the border of the Austro-Hungarian Empire, with a charming riverside promenade, fish restaurants, and narrow streets climbing to the Gardoš Tower.</li>
+        <li><strong>Zemun:</strong> Once a separate town on the border of the Austro-Hungarian Empire, with a charming riverside promenade, fish restaurants, and narrow streets climbing to the Gardos Tower.</li>
         <li><strong>Savamala and Belgrade Waterfront:</strong> A riverside district along the Sava that has transformed from an old industrial area into a hub of bars, cultural spaces, and modern promenades.</li>
-        <li><strong>Dorćol:</strong> A historic neighborhood stretching down toward the Danube, popular for its trendy cafés, craft beer bars, galleries, and relaxed local atmosphere.</li>
+        <li><strong>Dorcol:</strong> A historic neighborhood stretching down toward the Danube, popular for its trendy cafes, craft beer bars, galleries, and relaxed local atmosphere.</li>
         <li><strong>Ada Ciganlija:</strong> A river island turned lake beach, nicknamed the "Sea of Belgrade," where locals swim, cycle, and play sports throughout the summer.</li>
       </ul>
 
       <h2>What Are the Best Products to Buy in Belgrade?</h2>
       <ul>
-        <li><strong>Rakija:</strong> Serbia’s beloved fruit brandy, most famously šljivovica made from plums, often sold in decorative bottles and offered to guests as a sign of welcome.</li>
+        <li><strong>Rakija:</strong> Serbia’s beloved fruit brandy, most famously sljivovica made from plums, often sold in decorative bottles and offered to guests as a sign of welcome.</li>
         <li><strong>Ajvar:</strong> A rich spread of roasted red peppers and sometimes eggplant, a staple of Serbian kitchens and a delicious edible souvenir.</li>
         <li><strong>Opanci:</strong> Traditional Serbian leather shoes with distinctive curled toes, sold in full size or as small decorative keepsakes.</li>
         <li><strong>Pirot Kilim:</strong> Handwoven wool rugs with colorful geometric patterns, a traditional Serbian craft with a history of several centuries.</li>
         <li><strong>Orthodox Icons:</strong> Hand-painted religious icons and church art, reflecting the deep roots of the Serbian Orthodox tradition.</li>
-        <li><strong>Serbian Wine:</strong> Reds and whites from regions such as Fruška Gora, Šumadija, and Negotin, including wines from local grapes like Prokupac.</li>
+        <li><strong>Serbian Wine:</strong> Reds and whites from regions such as Fruska Gora, Sumadija, and Negotin, including wines from local grapes like Prokupac.</li>
       </ul>
 
       <h2>What Are the Must-Try Foods in Belgrade?</h2>
       <ul>
-        <li><strong>Ćevapi:</strong> Small grilled minced-meat sausages served in soft lepinja bread with chopped onions and kajmak, a true Balkan classic.</li>
+        <li><strong>Cevapi:</strong> Small grilled minced-meat sausages served in soft lepinja bread with chopped onions and kajmak, a true Balkan classic.</li>
         <li><strong>Pljeskavica:</strong> A large, juicy grilled meat patty, often called the Balkan burger, served with salads and spreads on fresh flatbread.</li>
-        <li><strong>Karađorđeva Šnicla:</strong> A rolled, breaded veal or pork steak stuffed with kajmak, created in Belgrade and named after the leader of the First Serbian Uprising.</li>
+        <li><strong>Karadordeva Snicla:</strong> A rolled, breaded veal or pork steak stuffed with kajmak, created in Belgrade and named after the leader of the First Serbian Uprising.</li>
         <li><strong>Sarma:</strong> Cabbage leaves stuffed with minced meat and rice, slowly cooked with smoked meat, especially popular in winter.</li>
         <li><strong>Burek:</strong> Flaky pastry filled with meat, cheese, or spinach, the city’s favorite breakfast, traditionally eaten with a glass of yogurt.</li>
         <li><strong>Gibanica and Kajmak:</strong> A layered cheese pie made with phyllo pastry, and the creamy dairy spread kajmak that accompanies many Serbian dishes.</li>
@@ -5413,11 +5413,11 @@ export const posts = [
         <li><strong>Pobednik (The Victor):</strong> A famous monument standing on a tall column inside the fortress, built to commemorate Serbia’s victories in the Balkan Wars and World War I and a symbol of Belgrade.</li>
         <li><strong>House of Flowers:</strong> The mausoleum of Josip Broz Tito, part of the Museum of Yugoslavia, offering a fascinating look into the history of the former Yugoslav state.</li>
         <li><strong>Nikola Tesla Museum:</strong> A museum dedicated to the brilliant inventor, displaying his personal belongings, working models of his inventions, and the urn containing his ashes.</li>
-        <li><strong>Gardoš Tower:</strong> Also known as the Millennium Tower, built in 1896 on a hill in Zemun to celebrate a thousand years of Hungarian settlement, with panoramic views of the Danube and the city.</li>
+        <li><strong>Gardos Tower:</strong> Also known as the Millennium Tower, built in 1896 on a hill in Zemun to celebrate a thousand years of Hungarian settlement, with panoramic views of the Danube and the city.</li>
       </ul>
 
       <hr/>
-      <p>Whether you're watching the sunset over two rivers from the walls of Kalemegdan, listening to traditional music in a Skadarlija kafana, enjoying grilled ćevapi by the Danube, or dancing until dawn on a floating river club, Belgrade offers a bold and unforgettable mix of history, flavor, and nonstop energy.</p>
+      <p>Whether you're watching the sunset over two rivers from the walls of Kalemegdan, listening to traditional music in a Skadarlija kafana, enjoying grilled cevapi by the Danube, or dancing until dawn on a floating river club, Belgrade offers a bold and unforgettable mix of history, flavor, and nonstop energy.</p>
 
       `,
       image: "/images/belgrade.jpg"
@@ -5480,7 +5480,7 @@ export const posts = [
     {
       slug: "discover-carthage",
       title: "Carthage",
-      keywords: "Carthage travel guide, Carthage Tunisia, Ancient Carthage, Antonine Baths, Byrsa Hill, Punic Ports, Tophet of Salammbô, Sidi Bou Said, La Marsa, Tunisian food, Things to do in Carthage, Best time to visit Carthage",
+      keywords: "Carthage travel guide, Carthage Tunisia, Ancient Carthage, Antonine Baths, Byrsa Hill, Punic Ports, Tophet of Salammbo, Sidi Bou Said, La Marsa, Tunisian food, Things to do in Carthage, Best time to visit Carthage",
       summary: "Carthage, the legendary city of Queen Dido and Hannibal on the Gulf of Tunis, where the ruins of a great Punic and Roman capital lie among seaside villas, blue-and-white villages, and Mediterranean beaches just outside Tunisia’s capital.",
       metaDescription: "Carthage travel guide: Byrsa Hill, Antonine Baths, Punic Ports, Roman villas, Sidi Bou Said, Tunisian food, souvenirs and travel tips.",
       content: `
@@ -5490,9 +5490,9 @@ export const posts = [
       <ul>
         <li><strong>Byrsa Hill:</strong> The historic heart of ancient Carthage, where the Punic citadel once stood, now home to the Carthage National Museum, Punic house ruins, and sweeping views over the gulf.</li>
         <li><strong>Carthage Hannibal:</strong> The area around Byrsa Hill and its TGM station, a good starting point for exploring the museum, the cathedral, and the nearby Roman villas.</li>
-        <li><strong>Salammbô:</strong> A coastal neighborhood home to the ancient Punic Ports and the Tophet, as well as the Oceanographic Museum.</li>
-        <li><strong>Sidi Bou Said:</strong> A picturesque clifftop village just north of Carthage, famous for its whitewashed houses, bright blue doors and shutters, artists’ cafés, and views over the sea.</li>
-        <li><strong>La Marsa:</strong> A relaxed seaside town at the end of the TGM line, with a long sandy beach, a lively corniche, cafés, and some of the best restaurants in the Tunis area.</li>
+        <li><strong>Salammbo:</strong> A coastal neighborhood home to the ancient Punic Ports and the Tophet, as well as the Oceanographic Museum.</li>
+        <li><strong>Sidi Bou Said:</strong> A picturesque clifftop village just north of Carthage, famous for its whitewashed houses, bright blue doors and shutters, artists’ cafes, and views over the sea.</li>
+        <li><strong>La Marsa:</strong> A relaxed seaside town at the end of the TGM line, with a long sandy beach, a lively corniche, cafes, and some of the best restaurants in the Tunis area.</li>
         <li><strong>Gammarth:</strong> An upscale resort area north of La Marsa, known for its beach hotels, seafood restaurants, and summer nightlife.</li>
       </ul>
 
@@ -5512,7 +5512,7 @@ export const posts = [
         <li><strong>Brik:</strong> A crispy, paper-thin pastry filled with egg, tuna, parsley, and capers, fried until golden and eaten carefully by hand.</li>
         <li><strong>Grilled Fish and Seafood:</strong> Fresh catches from the Gulf of Tunis, such as sea bream and sea bass, grilled simply with olive oil and lemon in the seaside restaurants of La Marsa and Gammarth.</li>
         <li><strong>Lablabi:</strong> A hearty chickpea soup with garlic, cumin, harissa, and pieces of bread, often topped with an egg, a favorite Tunisian breakfast.</li>
-        <li><strong>Salade Méchouia:</strong> A smoky salad of grilled peppers, tomatoes, and onions, mashed with olive oil and garlic and topped with tuna and egg.</li>
+        <li><strong>Salade Mechouia:</strong> A smoky salad of grilled peppers, tomatoes, and onions, mashed with olive oil and garlic and topped with tuna and egg.</li>
         <li><strong>Bambalouni and Mint Tea:</strong> Sweet fried doughnuts dusted with sugar, a Sidi Bou Said specialty, best enjoyed with a glass of mint tea with pine nuts.</li>
       </ul>
 
@@ -5521,7 +5521,7 @@ export const posts = [
         <li><strong>Antonine Baths:</strong> The largest Roman bath complex in Africa, built in the 2nd century AD on the seafront, with massive columns and vaulted ruins overlooking the Mediterranean.</li>
         <li><strong>Carthage National Museum:</strong> A museum on top of Byrsa Hill displaying Punic and Roman artifacts, sculptures, mosaics, and everyday objects from the ancient city.</li>
         <li><strong>Punic Ports:</strong> The remains of Carthage’s famous harbors, including a circular military port that once sheltered the city’s war fleet, now a pair of quiet lagoons.</li>
-        <li><strong>Tophet of Salammbô:</strong> An ancient Punic sanctuary and burial ground with rows of carved stone stelae dedicated to the gods Baal Hammon and Tanit.</li>
+        <li><strong>Tophet of Salammbo:</strong> An ancient Punic sanctuary and burial ground with rows of carved stone stelae dedicated to the gods Baal Hammon and Tanit.</li>
         <li><strong>Roman Villas:</strong> A hillside park of excavated Roman houses with mosaic floors and columns, including the restored Villa of the Aviary, with views down to the sea.</li>
         <li><strong>Roman Amphitheatre and Theatre:</strong> The remains of the amphitheatre where early Christian martyrs died, and a restored Roman theatre that hosts the International Festival of Carthage every summer.</li>
         <li><strong>Saint Louis Cathedral:</strong> A grand 19th-century cathedral on Byrsa Hill, built in a mix of Byzantine and Moorish styles and now used as a cultural venue known as the Acropolium.</li>
@@ -5536,17 +5536,17 @@ export const posts = [
     {
       slug: "discover-monte-carlo",
       title: "Monte Carlo",
-      keywords: "Monte Carlo travel guide, Monte Carlo Monaco, Casino de Monte-Carlo, Hôtel de Paris, Port Hercule, Monaco-Ville, Prince's Palace of Monaco, Oceanographic Museum, Larvotto Beach, Monaco Grand Prix, Monegasque food, Things to do in Monte Carlo, Best time to visit Monte Carlo",
-      summary: "Monte Carlo, the glamorous heart of the Principality of Monaco on the French Riviera, where Belle Époque palaces, a legendary casino, superyachts, and the Formula 1 street circuit meet clifftop views over the Mediterranean.",
+      keywords: "Monte Carlo travel guide, Monte Carlo Monaco, Casino de Monte-Carlo, Hotel de Paris, Port Hercule, Monaco-Ville, Prince's Palace of Monaco, Oceanographic Museum, Larvotto Beach, Monaco Grand Prix, Monegasque food, Things to do in Monte Carlo, Best time to visit Monte Carlo",
+      summary: "Monte Carlo, the glamorous heart of the Principality of Monaco on the French Riviera, where Belle Epoque palaces, a legendary casino, superyachts, and the Formula 1 street circuit meet clifftop views over the Mediterranean.",
       metaDescription: "Monte Carlo travel guide: Casino de Monte-Carlo, Port Hercule, Prince's Palace, Oceanographic Museum, Monegasque food, souvenirs and travel tips.",
       content: `
-      <p><strong>Monte Carlo</strong> is the most famous district of the Principality of Monaco, the tiny independent city-state on the French Riviera between Nice and the Italian border. Monaco has been ruled by the Grimaldi family since 1297, and in the 1850s, facing financial trouble, Prince Charles III opened a casino on a rocky plateau facing the old town. The area was renamed Monte Carlo, “Mount Charles,” in his honor in 1866, and with the arrival of the railway it quickly became a playground for European aristocrats, artists, and the wealthy. Today it remains a byword for luxury, with grand hotels, designer boutiques, yachts filling the harbor, and the streets that turn into the Formula 1 Monaco Grand Prix circuit every spring. Monaco covers only about two square kilometers, so it is easy to explore on foot, helped by a network of public lifts, escalators, and buses that link the steep streets. The nearest airport is Nice Côte d’Azur, about 30 kilometers away, connected by regular trains, buses, and a short helicopter flight, and Monaco-Monte-Carlo station is just a few minutes from the harbor. French is the official language and the euro is the currency. The best time to visit is from April to June and September to October, when the weather is warm and sunny but less crowded than in high summer; hotel prices rise sharply during the Grand Prix in late May and the Monaco Yacht Show in September.</p>
+      <p><strong>Monte Carlo</strong> is the most famous district of the Principality of Monaco, the tiny independent city-state on the French Riviera between Nice and the Italian border. Monaco has been ruled by the Grimaldi family since 1297, and in the 1850s, facing financial trouble, Prince Charles III opened a casino on a rocky plateau facing the old town. The area was renamed Monte Carlo, “Mount Charles,” in his honor in 1866, and with the arrival of the railway it quickly became a playground for European aristocrats, artists, and the wealthy. Today it remains a byword for luxury, with grand hotels, designer boutiques, yachts filling the harbor, and the streets that turn into the Formula 1 Monaco Grand Prix circuit every spring. Monaco covers only about two square kilometers, so it is easy to explore on foot, helped by a network of public lifts, escalators, and buses that link the steep streets. The nearest airport is Nice Cote d’Azur, about 30 kilometers away, connected by regular trains, buses, and a short helicopter flight, and Monaco-Monte-Carlo station is just a few minutes from the harbor. French is the official language and the euro is the currency. The best time to visit is from April to June and September to October, when the weather is warm and sunny but less crowded than in high summer; hotel prices rise sharply during the Grand Prix in late May and the Monaco Yacht Show in September.</p>
 
       <h2>What Are the Most Popular Areas to Visit in Monte Carlo?</h2>
       <ul>
-        <li><strong>Place du Casino:</strong> The glittering center of Monte Carlo, surrounded by the Casino, the Hôtel de Paris, and the Café de Paris, where supercars line up outside and the gardens slope down toward the sea.</li>
-        <li><strong>Carré d’Or:</strong> The “Golden Square” of luxury shopping around the casino gardens and Avenue des Beaux-Arts, home to boutiques of the world’s top fashion and jewelry houses.</li>
-        <li><strong>Port Hercule:</strong> Monaco’s main harbor in the La Condamine district, packed with superyachts, waterfront cafés, and a lively market square, with part of the Grand Prix circuit running along its quay.</li>
+        <li><strong>Place du Casino:</strong> The glittering center of Monte Carlo, surrounded by the Casino, the Hotel de Paris, and the Cafe de Paris, where supercars line up outside and the gardens slope down toward the sea.</li>
+        <li><strong>Carre d’Or:</strong> The “Golden Square” of luxury shopping around the casino gardens and Avenue des Beaux-Arts, home to boutiques of the world’s top fashion and jewelry houses.</li>
+        <li><strong>Port Hercule:</strong> Monaco’s main harbor in the La Condamine district, packed with superyachts, waterfront cafes, and a lively market square, with part of the Grand Prix circuit running along its quay.</li>
         <li><strong>Monaco-Ville:</strong> The old town on “Le Rocher,” a rocky headland above the harbor, with narrow medieval lanes, the Prince’s Palace, the cathedral, and panoramic views over the coast.</li>
         <li><strong>Larvotto:</strong> Monaco’s main public beach district on the eastern side of Monte Carlo, with a renovated seafront promenade, beach clubs, and restaurants.</li>
         <li><strong>Fontvieille:</strong> A modern district built on land reclaimed from the sea, with a quiet marina, the Princess Grace Rose Garden, and the Louis II Stadium.</li>
@@ -5554,12 +5554,12 @@ export const posts = [
 
       <h2>What Are the Best Products to Buy in Monte Carlo?</h2>
       <ul>
-        <li><strong>Luxury Fashion and Jewelry:</strong> The boutiques of the Carré d’Or and the Métropole shopping center are among the most exclusive places on the Riviera to shop for designer clothing, watches, and jewelry.</li>
+        <li><strong>Luxury Fashion and Jewelry:</strong> The boutiques of the Carre d’Or and the Metropole shopping center are among the most exclusive places on the Riviera to shop for designer clothing, watches, and jewelry.</li>
         <li><strong>L’Orangerie Liqueur:</strong> A local liqueur made from the bitter oranges that grow on the trees lining Monaco’s streets, a unique taste of the principality.</li>
         <li><strong>Chocolates from the Chocolaterie de Monaco:</strong> The historic chocolate maker near the Prince’s Palace, once a supplier to the royal household, known for elegant boxes of chocolates and sweets.</li>
         <li><strong>Monaco Stamps and Coins:</strong> Monaco’s postage stamps and euro coins are popular with collectors, sold at the stamp and coin museum and local post offices.</li>
         <li><strong>Grand Prix Memorabilia:</strong> Caps, model cars, posters, and team gear celebrating the Monaco Grand Prix and the Monte-Carlo Rally, available in shops around the harbor.</li>
-        <li><strong>Riviera Perfumes and Soaps:</strong> Fragrances and Provençal-style soaps from nearby Grasse and the surrounding region, a classic French Riviera souvenir.</li>
+        <li><strong>Riviera Perfumes and Soaps:</strong> Fragrances and Provencal-style soaps from nearby Grasse and the surrounding region, a classic French Riviera souvenir.</li>
       </ul>
 
       <h2>What Are the Must-Try Foods in Monte Carlo?</h2>
@@ -5567,16 +5567,16 @@ export const posts = [
         <li><strong>Barbagiuan:</strong> Monaco’s national dish, small fried pastries filled with Swiss chard, ricotta, rice, and Parmesan, traditionally eaten on the national day in November.</li>
         <li><strong>Socca:</strong> A thin, crispy chickpea flour pancake cooked in a wood-fired oven and sprinkled with black pepper, a favorite street snack along the Riviera.</li>
         <li><strong>Stocafi:</strong> A traditional Monegasque stew of dried cod slowly simmered with tomatoes, olives, garlic, and white wine.</li>
-        <li><strong>Pissaladière:</strong> A savory tart topped with slow-cooked onions, anchovies, and black olives, found in bakeries across Monaco and Nice.</li>
-        <li><strong>Fougasse Monégasque:</strong> A sweet flat bread flavored with orange blossom water and decorated with almonds and colorful aniseed sprinkles in Monaco’s red and white.</li>
-        <li><strong>Fine Dining:</strong> Monte Carlo is home to several Michelin-starred restaurants, including Le Louis XV by Alain Ducasse at the Hôtel de Paris, celebrated for its refined Riviera cuisine.</li>
+        <li><strong>Pissaladiere:</strong> A savory tart topped with slow-cooked onions, anchovies, and black olives, found in bakeries across Monaco and Nice.</li>
+        <li><strong>Fougasse Monegasque:</strong> A sweet flat bread flavored with orange blossom water and decorated with almonds and colorful aniseed sprinkles in Monaco’s red and white.</li>
+        <li><strong>Fine Dining:</strong> Monte Carlo is home to several Michelin-starred restaurants, including Le Louis XV by Alain Ducasse at the Hotel de Paris, celebrated for its refined Riviera cuisine.</li>
       </ul>
 
       <h2>What Are the Best Historical Places to Visit in Monte Carlo?</h2>
       <ul>
-        <li><strong>Casino de Monte-Carlo:</strong> The legendary Belle Époque casino, completed in its present form by Charles Garnier, architect of the Paris Opera, with gilded gaming rooms, frescoes, and stained glass; visitors can tour the building during the day.</li>
-        <li><strong>Opéra de Monte-Carlo:</strong> The Salle Garnier, an ornate opera house built inside the casino complex in 1879, which has hosted world premieres by composers such as Puccini and Ravel.</li>
-        <li><strong>Hôtel de Paris:</strong> The grand hotel opened in 1864 on Place du Casino, which has welcomed royalty, writers, and film stars for over 150 years.</li>
+        <li><strong>Casino de Monte-Carlo:</strong> The legendary Belle Epoque casino, completed in its present form by Charles Garnier, architect of the Paris Opera, with gilded gaming rooms, frescoes, and stained glass; visitors can tour the building during the day.</li>
+        <li><strong>Opera de Monte-Carlo:</strong> The Salle Garnier, an ornate opera house built inside the casino complex in 1879, which has hosted world premieres by composers such as Puccini and Ravel.</li>
+        <li><strong>Hotel de Paris:</strong> The grand hotel opened in 1864 on Place du Casino, which has welcomed royalty, writers, and film stars for over 150 years.</li>
         <li><strong>Prince’s Palace of Monaco:</strong> The official residence of the Grimaldi family, a fortress dating back to the 13th century, where the changing of the guard takes place every day just before noon.</li>
         <li><strong>Monaco Cathedral:</strong> The white stone Romanesque-Revival Cathedral of Our Lady Immaculate in Monaco-Ville, where Princess Grace and Prince Rainier III are buried.</li>
         <li><strong>Oceanographic Museum:</strong> A monumental museum built into the cliffs of Le Rocher, founded by Prince Albert I in 1910 and once directed by Jacques-Yves Cousteau, with a famous aquarium and rooftop views.</li>
@@ -5601,7 +5601,7 @@ export const posts = [
       <h2>What Are the Most Popular Areas to Visit in Laos?</h2>
       <ul>
         <li><strong>Luang Prabang:</strong> The former royal capital and a UNESCO World Heritage town on a peninsula between the Mekong and Nam Khan rivers, filled with temples, French colonial houses, a lively night market, the dawn alms-giving ceremony of the monks, and the turquoise pools of nearby Kuang Si Falls.</li>
-        <li><strong>Vientiane:</strong> The laid-back capital on the banks of the Mekong, with golden stupas, French-era boulevards, riverside sunset promenades, and a growing café scene.</li>
+        <li><strong>Vientiane:</strong> The laid-back capital on the banks of the Mekong, with golden stupas, French-era boulevards, riverside sunset promenades, and a growing cafe scene.</li>
         <li><strong>Vang Vieng:</strong> A small town surrounded by towering limestone karsts, famous for river tubing, kayaking, caves, blue lagoons, and hot air balloon rides over the Nam Song River.</li>
         <li><strong>Si Phan Don (4,000 Islands):</strong> A scattering of river islands in the far south where the Mekong spreads wide, perfect for hammock days, cycling, and spotting the rare Irrawaddy dolphins.</li>
         <li><strong>Nong Khiaw:</strong> A peaceful village on the Nam Ou River in the north, surrounded by jungle-covered peaks, with excellent viewpoints, treks, and boat trips to remote villages.</li>
@@ -5625,7 +5625,7 @@ export const posts = [
         <li><strong>Tam Mak Hoong:</strong> The Lao version of green papaya salad, spicy and pungent with fermented fish sauce called padaek.</li>
         <li><strong>Khao Piak Sen:</strong> A comforting noodle soup with thick, chewy rice noodles in a rich chicken broth, topped with fried garlic and herbs, a popular breakfast.</li>
         <li><strong>Or Lam:</strong> A traditional stew from Luang Prabang made with meat, eggplant, herbs, and peppery sakhan wood, which gives a unique numbing spice.</li>
-        <li><strong>Khao Jee:</strong> A legacy of the French era, crusty baguette sandwiches filled with pâté, vegetables, herbs, and chili sauce, sold on street corners across the country.</li>
+        <li><strong>Khao Jee:</strong> A legacy of the French era, crusty baguette sandwiches filled with pate, vegetables, herbs, and chili sauce, sold on street corners across the country.</li>
       </ul>
 
       <h2>What Are the Best Historical Places to Visit in Laos?</h2>
@@ -5689,7 +5689,7 @@ export const posts = [
         <li><strong>Puerto Princesa Underground River:</strong> A UNESCO World Heritage Site and one of the New 7 Wonders of Nature, a navigable river flowing through a vast limestone cave system directly into the sea, explored by paddle boat.</li>
         <li><strong>Tabon Caves:</strong> Known as the “Cradle of Philippine Civilization,” a cave complex in Quezon where human remains around 47,000 years old and the famous Manunggul Jar burial vessel were discovered.</li>
         <li><strong>Plaza Cuartel:</strong> A former Japanese garrison in Puerto Princesa and the site of a tragic World War II massacre of American prisoners of war, now a quiet memorial park.</li>
-        <li><strong>Immaculate Conception Cathedral:</strong> Puerto Princesa’s Gothic-style cathedral with its striking blue and white façade, overlooking the bay.</li>
+        <li><strong>Immaculate Conception Cathedral:</strong> Puerto Princesa’s Gothic-style cathedral with its striking blue and white facade, overlooking the bay.</li>
         <li><strong>Coron Wrecks:</strong> A fleet of Japanese supply ships sunk by American aircraft in 1944, now one of the world’s top wreck diving sites.</li>
         <li><strong>Taytay Fort:</strong> Fuerza de Santa Isabel, a Spanish stone fort built in the 17th century on the coast of Taytay, once the capital of the province.</li>
         <li><strong>Tubbataha Reefs:</strong> A UNESCO-listed marine park far out in the Sulu Sea, reachable only by liveaboard boats between March and June, with spectacular coral walls, sharks, and manta rays.</li>
@@ -5715,7 +5715,7 @@ export const posts = [
         <li><strong>Minato Mirai 21:</strong> Yokohama’s futuristic waterfront district, home to the Landmark Tower, the Cosmo World amusement park with its giant Ferris wheel, shopping malls, museums, and a stunning skyline that glows at night.</li>
         <li><strong>Yokohama Chinatown:</strong> The largest Chinatown in Japan, with colorful gates, the ornate Kanteibyo Temple, and hundreds of restaurants and street stalls packed into a few lively blocks.</li>
         <li><strong>Yamate:</strong> The Bluff, a leafy hillside neighborhood where foreign residents once lived, lined with preserved Western-style mansions, churches, and the Foreigners’ Cemetery, with views over the harbor.</li>
-        <li><strong>Motomachi:</strong> An elegant shopping street at the foot of the Bluff, known for its boutiques, cafés, and long-established local brands that once catered to the foreign community.</li>
+        <li><strong>Motomachi:</strong> An elegant shopping street at the foot of the Bluff, known for its boutiques, cafes, and long-established local brands that once catered to the foreign community.</li>
         <li><strong>Yamashita Park:</strong> A seaside park built on rubble from the 1923 earthquake, with rose gardens, harbor views, and the historic ocean liner Hikawa Maru moored alongside.</li>
         <li><strong>Kannai and Bashamichi:</strong> The historic heart of the old port, with early 20th-century brick and stone buildings, Yokohama Stadium, and the Noge district’s tiny bars and izakayas nearby.</li>
       </ul>
@@ -5727,7 +5727,7 @@ export const posts = [
         <li><strong>Yokohama Scarves:</strong> Silk and printed scarves made with a traditional hand-dyeing technique, a reminder of the city’s history as Japan’s main silk export port.</li>
         <li><strong>Kiyoken Shumai:</strong> Yokohama’s famous pork dumplings, sold in boxes at stations and department stores, a classic edible souvenir loved across Japan.</li>
         <li><strong>Motomachi Goods:</strong> Handbags, shoes, and leather goods from long-standing Motomachi brands such as Kitamura and Mihama.</li>
-        <li><strong>Harbor-Themed Sweets:</strong> Cookies, sablés, and cakes shaped like ships, anchors, and the Landmark Tower, sold in beautiful gift boxes.</li>
+        <li><strong>Harbor-Themed Sweets:</strong> Cookies, sables, and cakes shaped like ships, anchors, and the Landmark Tower, sold in beautiful gift boxes.</li>
       </ul>
 
       <h2>What Are the Must-Try Foods in Yokohama?</h2>
@@ -5756,6 +5756,62 @@ export const posts = [
 
       `,
       image: "/images/yokohama.jpg"
+    },
+    {
+      slug: "discover-dakar",
+      title: "Dakar",
+      keywords: "Dakar travel guide, Senegal, Goree Island, African Renaissance Monument, Lac Rose, Les Almadies, Medina, Sandaga Market, Thieboudienne, Yassa, Senegalese food, Things to do in Dakar, Best time to visit Dakar",
+      summary: "Dakar, the vibrant capital of Senegal on the westernmost tip of mainland Africa, where Atlantic surf breaks, colorful markets, a pulsing music scene, the moving history of Goree Island, and some of West Africa’s best food come together in one energetic city.",
+      metaDescription: "Dakar travel guide: Goree Island, African Renaissance Monument, Lac Rose, Les Almadies, Senegalese food, souvenirs and travel tips.",
+      content: `
+      <p><strong>Dakar</strong> is the capital and largest city of Senegal, home to more than 3.5 million people in its greater area and set on the Cap-Vert Peninsula, the westernmost point of mainland Africa. Once a small Lebou fishing settlement, it grew under French rule into the capital of French West Africa, and after Senegal’s independence in 1960 it became one of the continent’s most important political, cultural, and intellectual centers. Today Dakar is known for its warm hospitality, captured in the Wolof word <em>teranga</em>, its world-famous mbalax music, its contemporary art scene showcased at the Dak’Art Biennale, and its relaxed beaches and surf spots along the Atlantic. The city is served by Blaise Diagne International Airport, about an hour’s drive away and connected by the fast Regional Express Train (TER). French is the official language, while Wolof is spoken by almost everyone in daily life, and the currency is the West African CFA franc. The best time to visit is the dry season from November to May, when days are sunny and breezy, while the rainy season from July to October brings heat, humidity, and short heavy showers.</p>
+
+      <h2>What Are the Most Popular Areas to Visit in Dakar?</h2>
+      <ul>
+        <li><strong>Plateau:</strong> The administrative and business heart of the city, with Independence Square, the Presidential Palace, colonial-era buildings, the Kermel Market, and the busy Sandaga Market nearby.</li>
+        <li><strong>Medina:</strong> A lively, traditional neighborhood built in the early 20th century, full of tailors, street vendors, small mosques, and the energy of everyday Dakar life.</li>
+        <li><strong>Les Almadies:</strong> The westernmost tip of the peninsula, with seafood restaurants, upscale hotels, ocean-view bars, and the best spot in the city to watch the sunset over the Atlantic.</li>
+        <li><strong>Ngor and Ngor Island:</strong> A laid-back fishing village with a small island just offshore, reached by a short pirogue ride, offering calm beaches, surf breaks, and colorful painted houses.</li>
+        <li><strong>Yoff:</strong> A traditional Lebou fishing community where brightly painted pirogues line the beach and the sacred Layene Mausoleum stands by the sea.</li>
+        <li><strong>Ouakam and Mamelles:</strong> Coastal neighborhoods home to the Ouakam Mosque on the cliffs, the Mamelles Lighthouse, and the giant African Renaissance Monument.</li>
+      </ul>
+
+      <h2>What Are the Best Products to Buy in Dakar?</h2>
+      <ul>
+        <li><strong>Wax Print Fabrics:</strong> Bold, colorful African wax cloth sold by the meter at markets like HLM and Sandaga, which local tailors can turn into custom clothing in just a few days.</li>
+        <li><strong>Sous-Verre Paintings:</strong> A traditional Senegalese art form of vivid paintings made on the reverse side of glass, often showing daily life, religious figures, and folk stories.</li>
+        <li><strong>Djembe Drums and Kora:</strong> Handmade percussion instruments and the beautiful 21-string kora harp, reflecting the country’s deep musical traditions.</li>
+        <li><strong>Wooden Carvings and Masks:</strong> Hand-carved sculptures, masks, and furniture found at the Soumbedioune artisan village and craft markets around the city.</li>
+        <li><strong>Bissap and Spices:</strong> Dried hibiscus flowers for making Senegal’s favorite drink, along with cafe Touba spices, baobab powder, and local peppers.</li>
+        <li><strong>Silver and Leather Goods:</strong> Fine filigree silver jewelry and handmade leather sandals, bags, and belts crafted by local artisans.</li>
+      </ul>
+
+      <h2>What Are the Must-Try Foods in Dakar?</h2>
+      <ul>
+        <li><strong>Thieboudienne:</strong> Senegal’s national dish, fish cooked with broken rice in a rich tomato sauce with vegetables like cassava, carrots, eggplant, and cabbage, traditionally shared from one large platter.</li>
+        <li><strong>Yassa:</strong> Chicken or fish marinated in lemon, mustard, and plenty of slow-cooked onions, served over white rice, tangy and full of flavor.</li>
+        <li><strong>Mafe:</strong> A hearty stew of meat cooked in a creamy peanut sauce with vegetables, a comforting favorite across West Africa.</li>
+        <li><strong>Grilled Fish at Soumbedioune:</strong> Freshly caught fish chosen at the evening fish market and grilled on the spot along the waterfront.</li>
+        <li><strong>Pastels and Fataya:</strong> Crispy fried pastries filled with spiced fish or meat, usually served with a spicy onion and tomato sauce, perfect as a street snack.</li>
+        <li><strong>Bissap, Bouye, and Cafe Touba:</strong> A sweet hibiscus drink, a creamy baobab fruit juice, and a spiced coffee flavored with Guinea pepper, three local drinks you will find everywhere.</li>
+      </ul>
+
+      <h2>What Are the Best Historical and Natural Places to Visit in Dakar?</h2>
+      <ul>
+        <li><strong>Goree Island:</strong> A UNESCO World Heritage Site a short ferry ride from the port, with pastel colonial houses, quiet car-free streets, and the House of Slaves, a powerful memorial to the Atlantic slave trade.</li>
+        <li><strong>African Renaissance Monument:</strong> A 49-meter bronze statue standing on one of the Mamelles hills, one of the tallest statues in Africa, with panoramic views over the city and ocean from its top.</li>
+        <li><strong>Museum of Black Civilizations:</strong> A large modern museum opened in 2018, presenting the history, art, and cultures of Africa and the African diaspora.</li>
+        <li><strong>IFAN Museum of African Arts:</strong> One of the oldest museums in West Africa, with a fine collection of masks, textiles, and traditional objects from across the region.</li>
+        <li><strong>Lac Rose:</strong> Lake Retba, about an hour from the city, famous for its pink waters caused by salt-loving algae, where workers still harvest salt by hand.</li>
+        <li><strong>Mosque of the Divinity:</strong> A striking white mosque on the cliffs of Ouakam, overlooking the ocean and especially beautiful at sunset.</li>
+        <li><strong>Iles de la Madeleine:</strong> A small national park of volcanic islands off the coast, home to seabirds and rocky landscapes, reachable by boat on calm days.</li>
+      </ul>
+
+      <hr/>
+      <p>Whether you're riding a pirogue to Goree Island, bargaining for wax fabric at Sandaga Market, watching the sun sink into the Atlantic at Les Almadies, or sharing a steaming platter of thieboudienne with new friends, Dakar welcomes every visitor with the true spirit of teranga, a city full of rhythm, color, and history at the edge of Africa.</p>
+
+      `,
+      image: "/images/dakar.jpg"
     }
 
 ];
