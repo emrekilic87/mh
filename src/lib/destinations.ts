@@ -113,6 +113,11 @@ const countryBySlug: Record<string, string> = {
   "discover-palawan": "philippines",
   "discover-yokohama": "japan",
   "discover-dakar": "senegal",
+  "discover-chefchaouen": "morocco",
+  "discover-samarkand": "uzbekistan",
+  "discover-matera": "italy",
+  "discover-ushuaia": "argentina",
+  "discover-hoi-an": "vietnam",
 };
 
 const continentByCountry: Record<string, string> = {
