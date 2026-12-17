@@ -2,7 +2,7 @@ export const siteMetadata = {
     title: 'Multi Hats - Travel Blog for Curious Explorers',
     author: 'Multi Hats',
     headerTitle: 'Multi Hats - Travel Blog for Curious Explorers',
-    description: 'Multi Hats is an travel blog that shares travel guides, itineraries, and tips for modern explorers who want to experience the world.',
+    description: 'Multi Hats is a travel blog that shares travel guides, itineraries, and tips for modern explorers who want to experience the world.',
     language: 'en-us',
     theme: 'dark', // system, dark or light
     siteUrl: 'https://www.multihatsblog.com',
