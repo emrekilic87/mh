@@ -6371,6 +6371,294 @@ export const posts = [
 
       `,
       image: "/images/tromso.jpg"
+    },
+    {
+      slug: "discover-kyoto",
+      title: "Kyoto",
+      keywords: "Kyoto travel guide, Kyoto Japan, Fushimi Inari Taisha, Kinkaku-ji, Kiyomizu-dera, Arashiyama Bamboo Grove, Gion, Geisha district, Nijo Castle, Philosopher's Path, Nishiki Market, Kaiseki, Matcha, Things to do in Kyoto, Best time to visit Kyoto",
+      summary: "Kyoto, Japan’s former imperial capital for more than a thousand years, where thousands of temples and shrines, the red torii gates of Fushimi Inari, the geisha streets of Gion, peaceful Zen gardens, and refined kaiseki cuisine reveal the traditional soul of Japan.",
+      metaDescription: "Kyoto travel guide: Fushimi Inari, Kinkaku-ji, Kiyomizu-dera, Arashiyama, Gion, Japanese food, shopping and travel tips.",
+      content: `
+      <p><strong>Kyoto</strong> is a city of around 1.4 million people in the Kansai region of western Honshu, Japan’s main island. Founded as Heian-kyo in 794, it served as the imperial capital of Japan for more than a thousand years until the capital moved to Tokyo in 1868. Thanks to this long history, Kyoto is home to around 1,600 Buddhist temples and hundreds of Shinto shrines, and 17 of its historic sites are listed together as the UNESCO World Heritage Site “Historic Monuments of Ancient Kyoto”. Today the city combines quiet Zen gardens, wooden machiya townhouses, and the geisha (known locally as geiko) culture of Gion with a lively modern center. Kyoto has no airport of its own: most international visitors arrive at Kansai International Airport, about 75 minutes away by the Haruka express train, while the shinkansen bullet train connects Kyoto Station to Tokyo in just over two hours. Japanese is the official language, English signage is common in tourist areas, and the currency is the Japanese yen. The best times to visit are spring (late March to early April) for the cherry blossoms and autumn (November) for the red and golden maple leaves.</p>
+
+      <h2>What Are the Most Popular Areas to Visit in Kyoto?</h2>
+      <ul>
+        <li><strong>Gion:</strong> Kyoto’s most famous geisha district, with wooden teahouses, lantern-lit lanes such as Hanamikoji Street, and the chance to spot a geiko or maiko in the early evening.</li>
+        <li><strong>Higashiyama:</strong> A beautifully preserved historic district with the sloping stone streets of Sannenzaka and Ninenzaka, lined with traditional shops and tea houses leading up to Kiyomizu-dera.</li>
+        <li><strong>Arashiyama:</strong> A scenic area on the western edge of the city, known for its bamboo grove, the Togetsukyo Bridge, riverside walks, and the Iwatayama Monkey Park.</li>
+        <li><strong>Pontocho:</strong> A narrow, atmospheric alley along the Kamo River packed with restaurants, many of which open riverside dining platforms in summer.</li>
+        <li><strong>Downtown Kyoto (Kawaramachi):</strong> The modern shopping and dining heart of the city, home to covered arcades and the famous Nishiki Market.</li>
+        <li><strong>Philosopher's Path:</strong> A peaceful stone walkway along a canal lined with hundreds of cherry trees, running between Ginkaku-ji and the Nanzen-ji area.</li>
+        <li><strong>Fushimi:</strong> A historic sake-brewing district in southern Kyoto, home to Fushimi Inari Taisha and old brewery buildings along the canals.</li>
+      </ul>
+
+      <h2>What Are the Best Products to Buy in Kyoto?</h2>
+      <ul>
+        <li><strong>Uji Matcha:</strong> High-quality powdered green tea from nearby Uji, one of Japan’s most celebrated tea-growing regions.</li>
+        <li><strong>Kiyomizu-yaki Pottery:</strong> Elegant hand-painted ceramics traditionally produced around the slopes leading to Kiyomizu-dera.</li>
+        <li><strong>Kyo-sensu Folding Fans:</strong> Beautifully crafted folding fans made from bamboo and decorated paper, a classic Kyoto souvenir.</li>
+        <li><strong>Nishijin-ori Textiles:</strong> Luxurious woven silk fabrics from Kyoto’s historic Nishijin weaving district, used for kimono and obi sashes.</li>
+        <li><strong>Yatsuhashi:</strong> Kyoto’s most famous sweet, made from rice flour and cinnamon, sold either baked and crunchy or soft and filled with sweet bean paste.</li>
+        <li><strong>Kyoto Tsukemono:</strong> Traditional Japanese pickles, such as senmaizuke (thinly sliced turnip), sold in specialty shops across the city.</li>
+        <li><strong>Fushimi Sake:</strong> Smooth sake brewed with the soft spring water of the Fushimi district.</li>
+      </ul>
+
+      <h2>What Are the Must-Try Foods in Kyoto?</h2>
+      <ul>
+        <li><strong>Kaiseki:</strong> An elegant multi-course meal built around seasonal ingredients and artistic presentation, with deep roots in Kyoto’s tea ceremony culture.</li>
+        <li><strong>Yudofu:</strong> Soft tofu simmered in a light kombu broth, a simple and comforting dish especially popular near the temples of Nanzen-ji and Arashiyama.</li>
+        <li><strong>Yuba:</strong> Delicate sheets of tofu skin, a Kyoto specialty served fresh, in soups, or as part of vegetarian temple cuisine.</li>
+        <li><strong>Shojin Ryori:</strong> Traditional Buddhist vegetarian cuisine, served at several temples throughout the city.</li>
+        <li><strong>Obanzai:</strong> Kyoto-style home cooking made of small seasonal side dishes using local vegetables, tofu, and fish.</li>
+        <li><strong>Nishin Soba:</strong> Buckwheat noodles in hot broth topped with sweet simmered herring, a well-known local dish.</li>
+        <li><strong>Matcha Sweets:</strong> Matcha ice cream, parfaits, and wagashi (traditional Japanese confections) made with green tea from Uji.</li>
+      </ul>
+
+      <h2>What Are the Best Historical and Natural Places to Visit in Kyoto?</h2>
+      <ul>
+        <li><strong>Fushimi Inari Taisha:</strong> The head shrine of the god Inari, famous for its thousands of bright vermilion torii gates winding up the slopes of Mount Inari.</li>
+        <li><strong>Kinkaku-ji:</strong> The Golden Pavilion, a Zen temple whose upper floors are covered in gold leaf, reflected beautifully in the surrounding pond.</li>
+        <li><strong>Kiyomizu-dera:</strong> A temple founded in 778, known for its large wooden stage built without nails, which offers wonderful views over the city.</li>
+        <li><strong>Arashiyama Bamboo Grove:</strong> A path through towering stalks of bamboo, one of the most photographed places in Japan, best visited early in the morning.</li>
+        <li><strong>Nijo Castle:</strong> Built in 1603 by Tokugawa Ieyasu, the castle is famous for its painted interiors and “nightingale floors” that chirp when walked upon.</li>
+        <li><strong>Ginkaku-ji:</strong> The Silver Pavilion, a Zen temple with a beautiful moss garden and a carefully raked sand garden.</li>
+        <li><strong>Ryoan-ji:</strong> A Zen temple home to Japan’s most famous rock garden, with 15 stones arranged on raked white gravel.</li>
+      </ul>
+
+      <hr/>
+      <p>Whether you're walking beneath thousands of red torii gates at Fushimi Inari, wandering the lantern-lit lanes of Gion in search of a geiko, meditating in front of a Zen rock garden, strolling through the Arashiyama bamboo grove, or sitting down to an exquisite kaiseki dinner, Kyoto offers a timeless glimpse into traditional Japan that makes it one of the most unforgettable cities in the world.</p>
+
+      `,
+      image: "/images/kyoto.jpg"
+    },
+    {
+      slug: "discover-quebec-city",
+      title: "Quebec City",
+      keywords: "Quebec City travel guide, Quebec City Canada, Old Quebec, Chateau Frontenac, Petit-Champlain, Citadelle of Quebec, Plains of Abraham, Montmorency Falls, Ile d'Orleans, Quebec Winter Carnival, Poutine, Maple syrup, Things to do in Quebec City, Best time to visit Quebec City",
+      summary: "Quebec City, the charming French-speaking capital of Quebec, where the fairytale Chateau Frontenac, the only fortified city walls north of Mexico, cobblestone streets of Petit-Champlain, maple treats, and a famous winter carnival bring a piece of old Europe to North America.",
+      metaDescription: "Quebec City travel guide: Old Quebec, Chateau Frontenac, Petit-Champlain, Citadelle, Montmorency Falls, Quebec food, shopping and travel tips.",
+      content: `
+      <p><strong>Quebec City</strong> is the capital of the Canadian province of Quebec, home to around 550,000 people, set on a cliff above the Saint Lawrence River. Founded by the French explorer Samuel de Champlain in 1608, it is one of the oldest cities in North America. Its historic center, Old Quebec, was added to the UNESCO World Heritage list in 1985 and is the only city north of Mexico whose fortified walls still survive. With its stone houses, narrow cobblestone streets, and the famous Chateau Frontenac towering over the river, the city has a distinctly European atmosphere. The city was the site of the Battle of the Plains of Abraham in 1759, a turning point in the struggle between France and Britain for control of North America. Quebec City Jean Lesage International Airport is located about 15 kilometers from the city center. French is the official language and the mother tongue of almost all residents, though English is widely understood in tourist areas, and the currency is the Canadian dollar. The best time to visit is from June to September for warm weather and festivals, or in late January and February for the Quebec Winter Carnival, one of the largest winter festivals in the world.</p>
+
+      <h2>What Are the Most Popular Areas to Visit in Quebec City?</h2>
+      <ul>
+        <li><strong>Old Quebec (Upper Town):</strong> The walled historic center on top of Cap Diamant, home to the Chateau Frontenac, Dufferin Terrace, and many of the city’s main landmarks.</li>
+        <li><strong>Petit-Champlain:</strong> One of the oldest shopping streets in North America, a charming pedestrian lane in the Lower Town filled with boutiques, cafés, and seasonal decorations.</li>
+        <li><strong>Place Royale:</strong> The square where Champlain founded the city in 1608, surrounded by 17th and 18th-century stone houses and the church of Notre-Dame-des-Victoires.</li>
+        <li><strong>Old Port:</strong> The revitalized waterfront along the Saint Lawrence River with a marina, markets, and walking paths.</li>
+        <li><strong>Grande Allee:</strong> A lively avenue just outside the city walls, lined with restaurants, terraces, and bars, especially busy on summer evenings.</li>
+        <li><strong>Saint-Roch:</strong> A trendy downtown neighborhood with independent shops, microbreweries, and some of the city’s most creative restaurants.</li>
+      </ul>
+
+      <h2>What Are the Best Products to Buy in Quebec City?</h2>
+      <ul>
+        <li><strong>Maple Syrup:</strong> Quebec produces the majority of the world’s maple syrup, making it the most popular souvenir, along with maple butter and maple candies.</li>
+        <li><strong>Ice Cider:</strong> A sweet dessert drink made from apples frozen naturally by Quebec’s cold winters, a local specialty.</li>
+        <li><strong>Ice Wine:</strong> A rich dessert wine made from grapes harvested while frozen on the vine.</li>
+        <li><strong>Quebec Cheeses:</strong> The province produces hundreds of artisanal cheeses, many of them from nearby Ile d'Orleans and Charlevoix.</li>
+        <li><strong>Indigenous Art:</strong> Carvings, jewelry, and crafts made by First Nations and Inuit artists, available in specialized galleries.</li>
+        <li><strong>Local Crafts and Art:</strong> Paintings, ceramics, and handmade goods sold in the galleries of Old Quebec and along the artists’ lane of Rue du Tresor.</li>
+      </ul>
+
+      <h2>What Are the Must-Try Foods in Quebec City?</h2>
+      <ul>
+        <li><strong>Poutine:</strong> Quebec’s iconic dish of French fries topped with fresh cheese curds and hot gravy.</li>
+        <li><strong>Tourtiere:</strong> A traditional savory meat pie, usually made with spiced pork, especially popular during the holidays.</li>
+        <li><strong>Pea Soup:</strong> A hearty yellow pea soup with ham, a classic of traditional Quebec cooking.</li>
+        <li><strong>Maple Taffy (Tire sur la neige):</strong> Hot maple syrup poured onto fresh snow and rolled onto a stick as it hardens, a favorite winter treat.</li>
+        <li><strong>Sugar Pie (Tarte au sucre):</strong> A sweet, rich pie made with brown sugar or maple syrup and cream.</li>
+        <li><strong>Pouding Chomeur:</strong> A simple, comforting cake baked in a hot maple or brown sugar syrup, created during the Great Depression.</li>
+        <li><strong>Cretons:</strong> A spiced pork spread traditionally eaten on toast for breakfast.</li>
+      </ul>
+
+      <h2>What Are the Best Historical and Natural Places to Visit in Quebec City?</h2>
+      <ul>
+        <li><strong>Chateau Frontenac:</strong> Opened in 1893, this grand hotel with its copper roofs and turrets dominates the skyline and is often called the most photographed hotel in the world.</li>
+        <li><strong>Citadelle of Quebec:</strong> A star-shaped fortress on Cap Diamant, still an active military base and home to the Royal 22nd Regiment, with a museum and the changing of the guard in summer.</li>
+        <li><strong>Fortifications of Quebec:</strong> Nearly 4.6 kilometers of walls, gates, and bastions surrounding Old Quebec, which can be explored on foot.</li>
+        <li><strong>Plains of Abraham:</strong> The site of the 1759 battle between the French and British armies, now a large urban park ideal for walking, picnics, and cross-country skiing.</li>
+        <li><strong>Notre-Dame de Quebec Basilica-Cathedral:</strong> The seat of the oldest Catholic diocese in the Americas north of Mexico, with a richly decorated interior.</li>
+        <li><strong>Montmorency Falls:</strong> A spectacular 83-meter waterfall about 15 minutes from the city, about 30 meters higher than Niagara Falls, with a suspension bridge and cable car.</li>
+        <li><strong>Ile d'Orleans:</strong> A peaceful rural island in the Saint Lawrence River, known for its farms, vineyards, cideries, strawberry fields, and historic villages.</li>
+      </ul>
+
+      <hr/>
+      <p>Whether you're walking the cobblestone streets of Petit-Champlain, admiring the Chateau Frontenac from Dufferin Terrace, exploring the ancient city walls, watching the mighty Montmorency Falls, enjoying maple taffy on snow during the Winter Carnival, or sitting down to a warm plate of poutine, Quebec City offers a unique blend of French charm and North American spirit that makes it one of the most enchanting destinations in Canada.</p>
+
+      `,
+      image: "/images/quebec-city.jpg"
+    },
+    {
+      slug: "discover-cusco",
+      title: "Cusco",
+      keywords: "Cusco travel guide, Cusco Peru, Machu Picchu, Sacred Valley, Plaza de Armas Cusco, San Blas, Sacsayhuaman, Qorikancha, Rainbow Mountain, Inca Empire, Inti Raymi, Peruvian food, Things to do in Cusco, Best time to visit Cusco",
+      summary: "Cusco, the historic capital of the Inca Empire high in the Peruvian Andes, where massive Inca stone walls meet colonial churches, colorful markets sell alpaca textiles, and the Sacred Valley and Machu Picchu are just a train ride away.",
+      metaDescription: "Cusco travel guide: Machu Picchu, Sacred Valley, Plaza de Armas, Sacsayhuaman, Qorikancha, Rainbow Mountain, Peruvian food and travel tips.",
+      content: `
+      <p><strong>Cusco</strong> is a city in the southern Peruvian Andes, home to around 430,000 people and located at an altitude of about 3,400 meters above sea level. It was the capital of the Inca Empire, the largest empire in pre-Columbian America, until the Spanish conquest in the 16th century. The Spanish built churches, mansions, and convents directly on top of Inca foundations, and the perfectly fitted Inca stone walls can still be seen throughout the city today. In 1983 the city of Cusco was declared a UNESCO World Heritage Site. Cusco is also the main gateway to the Sacred Valley and Machu Picchu, making it one of the most visited cities in South America. Alejandro Velasco Astete International Airport is located only a few kilometers from the city center, with frequent flights from Lima. Spanish and Quechua are both widely spoken, and the currency is the Peruvian sol. Because of the high altitude, it is wise to take the first day slowly and drink plenty of water or coca tea. The best time to visit is during the dry season from May to September, especially around June 24, when the city celebrates the Inti Raymi festival of the sun.</p>
+
+      <h2>What Are the Most Popular Areas to Visit in Cusco?</h2>
+      <ul>
+        <li><strong>Plaza de Armas:</strong> The main square of Cusco, once the heart of the Inca capital, surrounded by the cathedral, the Church of the Society of Jesus, and colonial arcades.</li>
+        <li><strong>San Blas:</strong> A bohemian neighborhood of steep, narrow streets and whitewashed houses, known for its artisan workshops, cafés, and city views.</li>
+        <li><strong>San Pedro Market:</strong> Cusco’s main local market, where you can try fresh juices and local dishes and shop for produce and souvenirs.</li>
+        <li><strong>Hatun Rumiyoc Street:</strong> A narrow street lined with impressive Inca stone walls, home to the famous Twelve-Angled Stone.</li>
+        <li><strong>Sacred Valley:</strong> The fertile valley of the Urubamba River near Cusco, dotted with Inca ruins, traditional villages, and markets.</li>
+        <li><strong>Ollantaytambo:</strong> A charming town in the Sacred Valley that preserves its Inca street layout and is a main departure point for trains to Machu Picchu.</li>
+      </ul>
+
+      <h2>What Are the Best Products to Buy in Cusco?</h2>
+      <ul>
+        <li><strong>Alpaca Wool Products:</strong> Soft and warm sweaters, scarves, and blankets made from alpaca wool, one of the most popular souvenirs from Peru.</li>
+        <li><strong>Andean Textiles:</strong> Colorful handwoven textiles made with traditional techniques and natural dyes by weaving communities around Cusco.</li>
+        <li><strong>Silver Jewelry:</strong> Handmade silver jewelry, often decorated with Andean and Inca motifs.</li>
+        <li><strong>Peruvian Chocolate:</strong> Chocolate made from Peruvian cacao, sold in local shops and chocolate museums.</li>
+        <li><strong>Ceramics:</strong> Hand-painted pottery and figurines, many made by artisans in the San Blas neighborhood.</li>
+        <li><strong>Chullo Hats:</strong> Traditional knitted Andean hats with ear flaps and colorful patterns.</li>
+      </ul>
+
+      <h2>What Are the Must-Try Foods in Cusco?</h2>
+      <ul>
+        <li><strong>Cuy:</strong> Roasted guinea pig, a traditional Andean delicacy that has been eaten in the region since pre-Inca times.</li>
+        <li><strong>Alpaca Steak:</strong> Lean, tender alpaca meat, often grilled and served with Andean potatoes.</li>
+        <li><strong>Chiri Uchu:</strong> A traditional cold dish of Cusco served during the Corpus Christi festival, combining meats, cheese, seaweed, and corn.</li>
+        <li><strong>Lomo Saltado:</strong> A popular Peruvian stir-fry of beef, onions, and tomatoes served with fries and rice.</li>
+        <li><strong>Quinoa Soup:</strong> A warming Andean soup made with quinoa and vegetables, perfect for cold evenings at high altitude.</li>
+        <li><strong>Choclo con Queso:</strong> Large-kernel Andean corn served with a slice of fresh cheese, a simple and delicious street snack.</li>
+        <li><strong>Chicha Morada:</strong> A sweet, refreshing drink made from purple corn, pineapple, and cinnamon.</li>
+      </ul>
+
+      <h2>What Are the Best Historical and Natural Places to Visit in Cusco?</h2>
+      <ul>
+        <li><strong>Machu Picchu:</strong> The legendary 15th-century Inca citadel set high on a mountain ridge, one of the New Seven Wonders of the World, reached by train from Cusco or the Sacred Valley and a bus from Aguas Calientes.</li>
+        <li><strong>Sacsayhuaman:</strong> A massive Inca fortress complex overlooking the city, built with enormous stones fitted together without mortar.</li>
+        <li><strong>Qorikancha:</strong> Once the most important temple of the Inca Empire, dedicated to the sun god Inti, with the Convent of Santo Domingo later built on top of its walls.</li>
+        <li><strong>Cusco Cathedral:</strong> A grand colonial cathedral on the Plaza de Armas, famous for its paintings of the Cusco School, including a Last Supper featuring a guinea pig.</li>
+        <li><strong>Twelve-Angled Stone:</strong> A famous stone in an Inca wall, cut with twelve perfectly fitting angles, a symbol of Inca engineering skills.</li>
+        <li><strong>Rainbow Mountain (Vinicunca):</strong> A colorful striped mountain at more than 5,000 meters above sea level, a popular full-day trip from Cusco.</li>
+        <li><strong>Moray and Maras Salt Mines:</strong> The circular Inca agricultural terraces of Moray and the thousands of salt pools of Maras, both in the Sacred Valley.</li>
+      </ul>
+
+      <hr/>
+      <p>Whether you're watching the sunrise over Machu Picchu, touching the perfectly fitted stones of Sacsayhuaman, exploring the bohemian streets of San Blas, shopping for alpaca textiles, celebrating Inti Raymi, or warming up with a bowl of quinoa soup, Cusco offers a unique journey into the heart of the Inca world that makes it one of the most fascinating destinations in South America.</p>
+
+      `,
+      image: "/images/cusco.jpg"
+    },
+    {
+      slug: "discover-cairo",
+      title: "Cairo",
+      keywords: "Cairo travel guide, Cairo Egypt, Pyramids of Giza, Great Sphinx, Grand Egyptian Museum, Egyptian Museum, Khan el-Khalili, Islamic Cairo, Coptic Cairo, Citadel of Saladin, Nile felucca, Koshari, Egyptian food, Things to do in Cairo, Best time to visit Cairo",
+      summary: "Cairo, Egypt’s vast and vibrant capital on the Nile, where the Pyramids of Giza and the Great Sphinx rise at the edge of the city, the medieval lanes of Islamic Cairo hide grand mosques and bustling bazaars, and the treasures of Tutankhamun await in world-class museums.",
+      metaDescription: "Cairo travel guide: Pyramids of Giza, Sphinx, Grand Egyptian Museum, Khan el-Khalili, Islamic and Coptic Cairo, Egyptian food and travel tips.",
+      content: `
+      <p><strong>Cairo</strong> is the capital of Egypt and the largest city in the Arab world and Africa, with more than 20 million people living in its metropolitan area. Located on the banks of the Nile River just south of the Nile Delta, the city was founded in 969 by the Fatimid dynasty, although the area has been inhabited for thousands of years, with the ancient capital of Memphis and the Pyramids of Giza nearby. Over the centuries Cairo became a great center of Islamic learning and culture, earning it the nickname “the city of a thousand minarets”, and its historic center is listed as a UNESCO World Heritage Site. Today it is a chaotic, energetic metropolis where ancient monuments, medieval mosques, Coptic churches, and modern districts sit side by side. Cairo International Airport is located about 20 kilometers northeast of the city center and is one of the busiest airports in Africa, while Sphinx International Airport serves the western side near Giza. Arabic is the official language, English is common in tourist areas, and the currency is the Egyptian pound. The best time to visit is from October to April, when temperatures are pleasant, as summers in Cairo can be extremely hot.</p>
+
+      <h2>What Are the Most Popular Areas to Visit in Cairo?</h2>
+      <ul>
+        <li><strong>Giza:</strong> The city on the west bank of the Nile, part of Greater Cairo, home to the Pyramids, the Sphinx, and the Grand Egyptian Museum.</li>
+        <li><strong>Islamic Cairo:</strong> The historic medieval heart of the city, full of mosques, madrasas, gates, and bustling markets, centered around Al-Muizz Street.</li>
+        <li><strong>Khan el-Khalili:</strong> Cairo’s famous bazaar dating back to the 14th century, a maze of alleys filled with shops, workshops, and traditional cafés.</li>
+        <li><strong>Coptic Cairo:</strong> The old Christian quarter, home to some of the oldest churches in Egypt, the Ben Ezra Synagogue, and the Coptic Museum.</li>
+        <li><strong>Downtown Cairo:</strong> The district around Tahrir Square, known for its 19th-century European-style buildings, the Egyptian Museum, and lively street life.</li>
+        <li><strong>Zamalek:</strong> A leafy, upscale district on Gezira Island in the Nile, home to the Cairo Tower, embassies, art galleries, cafés, and restaurants.</li>
+      </ul>
+
+      <h2>What Are the Best Products to Buy in Cairo?</h2>
+      <ul>
+        <li><strong>Egyptian Cotton:</strong> World-renowned for its long fibers and softness, used in high-quality bed linens, towels, and clothing.</li>
+        <li><strong>Papyrus:</strong> Paintings on papyrus paper featuring scenes and hieroglyphs inspired by ancient Egyptian art.</li>
+        <li><strong>Spices:</strong> Cumin, hibiscus, saffron, and spice mixes sold by weight in the colorful spice shops of the old markets.</li>
+        <li><strong>Perfume Oils:</strong> Concentrated scented oils sold in perfume shops, often in decorative hand-blown glass bottles.</li>
+        <li><strong>Brass Lanterns:</strong> Handcrafted metal lanterns with intricate cut-out patterns, made in workshops in Islamic Cairo.</li>
+        <li><strong>Cartouche Jewelry:</strong> Silver or gold pendants engraved with your name in hieroglyphs, a classic Egyptian souvenir.</li>
+        <li><strong>Mother-of-Pearl Boxes:</strong> Wooden boxes and backgammon boards decorated with fine mother-of-pearl inlay.</li>
+      </ul>
+
+      <h2>What Are the Must-Try Foods in Cairo?</h2>
+      <ul>
+        <li><strong>Koshari:</strong> Egypt’s national dish, a hearty mix of rice, lentils, pasta, and chickpeas topped with spicy tomato sauce and crispy fried onions.</li>
+        <li><strong>Ful Medames:</strong> Slow-cooked fava beans seasoned with olive oil, cumin, and lemon, the classic Egyptian breakfast.</li>
+        <li><strong>Ta'ameya:</strong> The Egyptian version of falafel, made from fava beans instead of chickpeas, green inside and crispy outside.</li>
+        <li><strong>Molokhia:</strong> A green soup made from jute leaves with garlic and coriander, often served with rice, chicken, or rabbit.</li>
+        <li><strong>Mahshi:</strong> Vegetables such as zucchini, peppers, and vine leaves stuffed with seasoned rice and herbs.</li>
+        <li><strong>Feteer Meshaltet:</strong> A flaky, layered pastry that can be eaten sweet with honey or savory with cheese.</li>
+        <li><strong>Om Ali:</strong> A warm Egyptian bread pudding made with pastry, milk, nuts, and raisins.</li>
+      </ul>
+
+      <h2>What Are the Best Historical and Natural Places to Visit in Cairo?</h2>
+      <ul>
+        <li><strong>Pyramids of Giza:</strong> Built more than 4,500 years ago, the Great Pyramid of Khufu is the oldest of the Seven Wonders of the Ancient World and the only one still standing.</li>
+        <li><strong>Great Sphinx of Giza:</strong> The giant limestone statue with a lion’s body and a human head that has guarded the Giza Plateau for thousands of years.</li>
+        <li><strong>Grand Egyptian Museum:</strong> A vast new museum near the Pyramids dedicated to ancient Egypt, displaying the complete treasures of Tutankhamun.</li>
+        <li><strong>Egyptian Museum:</strong> The historic museum on Tahrir Square, opened in 1902, holding an enormous collection of ancient Egyptian artifacts.</li>
+        <li><strong>Citadel of Saladin:</strong> A medieval fortress built in the 12th century, home to the Mosque of Muhammad Ali with its domes and slender minarets overlooking the city.</li>
+        <li><strong>Al-Azhar Mosque:</strong> Founded by the Fatimids in the 10th century, it is one of the oldest mosques in Cairo and the home of one of the world’s oldest universities.</li>
+        <li><strong>Saqqara:</strong> A vast ancient burial ground south of Cairo, home to the Step Pyramid of Djoser, considered the oldest large stone building in Egypt.</li>
+      </ul>
+
+      <hr/>
+      <p>Whether you're standing in front of the Pyramids of Giza, gazing at the golden mask of Tutankhamun, bargaining for spices in Khan el-Khalili, sailing on the Nile in a traditional felucca at sunset, or digging into a steaming plate of koshari, Cairo offers an extraordinary journey through thousands of years of history that makes it one of the most unforgettable cities in the world.</p>
+
+      `,
+      image: "/images/cairo.jpg"
+    },
+    {
+      slug: "discover-edinburgh",
+      title: "Edinburgh",
+      keywords: "Edinburgh travel guide, Edinburgh Scotland, Edinburgh Castle, Royal Mile, Arthur's Seat, Palace of Holyroodhouse, Calton Hill, Edinburgh Festival Fringe, Hogmanay, Old Town, New Town, Dean Village, Scotch whisky, Haggis, Things to do in Edinburgh, Best time to visit Edinburgh",
+      summary: "Edinburgh, Scotland’s historic capital, where a medieval castle crowns an ancient volcano, the Royal Mile links the castle to a royal palace, Georgian streets fill the New Town, and the world’s largest arts festival takes over the city every August.",
+      metaDescription: "Edinburgh travel guide: Edinburgh Castle, Royal Mile, Arthur's Seat, Holyroodhouse, festivals, Scottish food, whisky and travel tips.",
+      content: `
+      <p><strong>Edinburgh</strong> is the capital of Scotland, with around 520,000 inhabitants, located on the southern shore of the Firth of Forth. Built on a series of hills and extinct volcanoes, the city is dominated by Edinburgh Castle, which sits on top of Castle Rock. Its medieval Old Town and the elegant Georgian New Town, built from the late 18th century, together form a UNESCO World Heritage Site listed in 1995. Edinburgh has long been a center of learning and culture and was one of the main centers of the Scottish Enlightenment. Every August the city hosts the Edinburgh Festival Fringe, the largest arts festival in the world, along with the Edinburgh International Festival and the Royal Edinburgh Military Tattoo, while Hogmanay is one of the world’s most famous New Year’s celebrations. Edinburgh Airport is located about 13 kilometers west of the city center and is connected by tram and bus. English is the main language, and the currency is the pound sterling, with Scottish banks issuing their own banknotes. The best time to visit is from May to September, when days are long and the weather is mild, with August being the busiest month because of the festivals.</p>
+
+      <h2>What Are the Most Popular Areas to Visit in Edinburgh?</h2>
+      <ul>
+        <li><strong>Royal Mile:</strong> The historic main street of the Old Town, running from Edinburgh Castle down to the Palace of Holyroodhouse, lined with shops, pubs, and narrow alleys known as closes.</li>
+        <li><strong>Old Town:</strong> The medieval heart of the city, with tall stone buildings, hidden courtyards, and winding streets such as Victoria Street and Cockburn Street.</li>
+        <li><strong>New Town:</strong> An elegant Georgian district with grand squares and the shopping streets of Princes Street and George Street.</li>
+        <li><strong>Grassmarket:</strong> A historic marketplace below the castle, now full of lively pubs, restaurants, and independent shops.</li>
+        <li><strong>Dean Village:</strong> A picturesque former mill village along the Water of Leith, just a short walk from the city center.</li>
+        <li><strong>Stockbridge:</strong> A charming neighborhood with a village feel, known for its Sunday market, cafés, and boutiques.</li>
+        <li><strong>Leith:</strong> Edinburgh’s historic port district, home to a thriving restaurant scene and the Royal Yacht Britannia.</li>
+      </ul>
+
+      <h2>What Are the Best Products to Buy in Edinburgh?</h2>
+      <ul>
+        <li><strong>Scotch Whisky:</strong> Single malts and blends from Scotland’s many distilleries, sold in specialist whisky shops throughout the city.</li>
+        <li><strong>Cashmere:</strong> Luxurious Scottish cashmere sweaters, scarves, and accessories.</li>
+        <li><strong>Tartan Products:</strong> Kilts, scarves, and blankets made in traditional tartan patterns, many linked to Scottish clans.</li>
+        <li><strong>Harris Tweed:</strong> Handwoven wool fabric from the Outer Hebrides, made into jackets, bags, and caps.</li>
+        <li><strong>Shortbread:</strong> Scotland’s famous buttery biscuit, often sold in decorative tins.</li>
+        <li><strong>Tablet:</strong> A traditional Scottish sweet made from sugar, condensed milk, and butter, similar to fudge but firmer.</li>
+      </ul>
+
+      <h2>What Are the Must-Try Foods in Edinburgh?</h2>
+      <ul>
+        <li><strong>Haggis, Neeps and Tatties:</strong> Scotland’s national dish of haggis served with mashed turnips and potatoes, often accompanied by a whisky sauce.</li>
+        <li><strong>Cullen Skink:</strong> A creamy and comforting soup made with smoked haddock, potatoes, and onions.</li>
+        <li><strong>Scottish Salmon:</strong> Fresh or smoked salmon from Scotland’s cold waters, served in many forms across the city.</li>
+        <li><strong>Full Scottish Breakfast:</strong> A hearty breakfast with eggs, bacon, sausage, black pudding, haggis, tattie scones, and beans.</li>
+        <li><strong>Scotch Pie:</strong> A small double-crust pie filled with spiced minced meat, a popular snack.</li>
+        <li><strong>Cranachan:</strong> A traditional dessert of whipped cream, raspberries, toasted oats, honey, and whisky.</li>
+      </ul>
+
+      <h2>What Are the Best Historical and Natural Places to Visit in Edinburgh?</h2>
+      <ul>
+        <li><strong>Edinburgh Castle:</strong> The city’s most famous landmark, standing on an extinct volcano, home to the Scottish Crown Jewels (the Honours of Scotland) and St Margaret’s Chapel, the oldest building in Edinburgh.</li>
+        <li><strong>Palace of Holyroodhouse:</strong> The official residence of the British monarch in Scotland, at the end of the Royal Mile, famous for its connection to Mary, Queen of Scots.</li>
+        <li><strong>Arthur's Seat:</strong> An ancient volcano in Holyrood Park rising 251 meters above the city, offering spectacular views after a short hike.</li>
+        <li><strong>St Giles' Cathedral:</strong> A historic church on the Royal Mile with a distinctive crown-shaped spire and the ornate Thistle Chapel.</li>
+        <li><strong>Calton Hill:</strong> A hill in the city center with monuments such as the unfinished National Monument and classic views over the city and the castle.</li>
+        <li><strong>National Museum of Scotland:</strong> A free museum covering Scottish history, culture, and natural science, with a rooftop terrace offering great views.</li>
+        <li><strong>Greyfriars Kirkyard:</strong> A historic graveyard near the Old Town, famous for the story of Greyfriars Bobby, the loyal dog who guarded his owner’s grave.</li>
+      </ul>
+
+      <hr/>
+      <p>Whether you're exploring the mighty Edinburgh Castle, walking down the Royal Mile, climbing Arthur's Seat for a sunset view, enjoying a show at the Festival Fringe, celebrating Hogmanay, or sitting by the fire in a cozy pub with a dram of whisky and a plate of haggis, Edinburgh offers a captivating mix of history, culture, and Scottish charm that makes it one of the most beautiful cities in Europe.</p>
+
+      `,
+      image: "/images/edinburgh.jpg"
     }
 
 ];
