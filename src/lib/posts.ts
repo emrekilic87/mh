@@ -6659,6 +6659,294 @@ export const posts = [
 
       `,
       image: "/images/edinburgh.jpg"
+    },
+    {
+      slug: "discover-budapest",
+      title: "Budapest",
+      keywords: "Budapest travel guide, Budapest Hungary, Hungarian Parliament Building, Buda Castle, Fisherman's Bastion, Chain Bridge, Szechenyi Thermal Bath, Danube River, Ruin bars, Jewish Quarter, Hungarian goulash, Things to do in Budapest, Best time to visit Budapest",
+      summary: "Budapest, Hungary's grand capital on the Danube, where the hills of Buda meet the boulevards of Pest, thermal baths steam year-round, and the Hungarian Parliament Building lights up the river at night.",
+      metaDescription: "Budapest travel guide: Hungarian Parliament, Buda Castle, Fisherman's Bastion, thermal baths, ruin bars, Hungarian food and travel tips.",
+      content: `
+      <p><strong>Budapest</strong> is the capital and largest city of Hungary, with around 1.7 million inhabitants, located on both banks of the Danube River in the center of the country. The city was officially created in 1873 by the unification of Buda and Obuda on the hilly west bank with Pest on the flat east bank. Its Danube riverbanks, the Buda Castle Quarter, and Andrassy Avenue are listed as a UNESCO World Heritage Site. Budapest sits on more than a hundred thermal springs and is famous for its historic bathhouses, some of which date back to the Ottoman period. Budapest Ferenc Liszt International Airport is located about 16 kilometers southeast of the city center. The official language is Hungarian, and the currency is the Hungarian forint (HUF). The best time to visit is in spring (April to May) and autumn (September to October), when the weather is pleasant, while December is popular for its Christmas markets.</p>
+
+      <h2>What Are the Most Popular Areas to Visit in Budapest?</h2>
+      <ul>
+        <li><strong>Castle District:</strong> The historic hilltop quarter of Buda with cobbled streets, medieval houses, Buda Castle, Matthias Church, and Fisherman's Bastion.</li>
+        <li><strong>Jewish Quarter:</strong> A lively part of Pest's District VII, home to the Dohany Street Synagogue and the city's famous ruin bars such as Szimpla Kert.</li>
+        <li><strong>Andrassy Avenue:</strong> An elegant boulevard lined with mansions, the Hungarian State Opera House, and luxury shops, leading to Heroes' Square.</li>
+        <li><strong>Vaci Street:</strong> The main pedestrian shopping street of Pest, running from Vorosmarty Square to the Great Market Hall.</li>
+        <li><strong>Danube Promenade:</strong> A riverside walkway on the Pest side with views of Buda Castle and the Chain Bridge, especially beautiful at sunset.</li>
+        <li><strong>Margaret Island:</strong> A green island in the middle of the Danube with parks, a running track, a musical fountain, and medieval ruins.</li>
+        <li><strong>City Park (Varosliget):</strong> A large park behind Heroes' Square with Vajdahunyad Castle, the Szechenyi Thermal Bath, and the Budapest Zoo.</li>
+      </ul>
+
+      <h2>What Are the Best Historical and Natural Places to Visit in Budapest?</h2>
+      <ul>
+        <li><strong>Hungarian Parliament Building:</strong> One of the largest parliament buildings in the world, a Gothic Revival masterpiece on the Danube that houses the Holy Crown of Hungary.</li>
+        <li><strong>Buda Castle:</strong> The historic royal palace complex on Castle Hill, now home to the Hungarian National Gallery and the Budapest History Museum.</li>
+        <li><strong>Fisherman's Bastion:</strong> A fairytale-like terrace with seven towers next to Matthias Church, offering one of the best views of the Parliament and the river.</li>
+        <li><strong>Szechenyi Chain Bridge:</strong> The first permanent bridge connecting Buda and Pest, opened in 1849 and guarded by stone lions.</li>
+        <li><strong>St. Stephen's Basilica:</strong> The city's largest church, with a dome offering panoramic views over Pest.</li>
+        <li><strong>Szechenyi Thermal Bath:</strong> One of the largest medicinal bath complexes in Europe, with yellow neo-Baroque buildings and warm outdoor pools open all year.</li>
+        <li><strong>Gellert Hill:</strong> A hill on the Buda side topped by the Citadella and the Liberty Statue, with sweeping views of the city and the Danube.</li>
+      </ul>
+
+      <h2>What Are the Best Products to Buy in Budapest?</h2>
+      <ul>
+        <li><strong>Hungarian Paprika:</strong> The country's most famous spice, sold sweet or hot in colorful bags and tins.</li>
+        <li><strong>Tokaji Wine:</strong> A world-famous sweet dessert wine from the Tokaj region of northeastern Hungary.</li>
+        <li><strong>Herend Porcelain:</strong> Fine hand-painted porcelain from one of the oldest porcelain manufacturers in Europe.</li>
+        <li><strong>Pick Salami:</strong> A traditional Hungarian winter salami made from pork and spices.</li>
+        <li><strong>Unicum:</strong> A dark herbal liqueur made from a secret recipe of more than 40 herbs, sold in a distinctive round bottle.</li>
+        <li><strong>Hungarian Embroidery:</strong> Colorful folk embroidery, especially in the Kalocsa and Matyo styles, on tablecloths, blouses, and pillowcases.</li>
+      </ul>
+
+      <h2>What Are the Must-Try Foods in Budapest?</h2>
+      <ul>
+        <li><strong>Goulash (Gulyas):</strong> Hungary's national dish, a hearty beef soup with paprika, potatoes, and vegetables.</li>
+        <li><strong>Langos:</strong> Deep-fried flatbread, usually topped with sour cream, garlic, and grated cheese.</li>
+        <li><strong>Chicken Paprikash:</strong> Chicken cooked in a creamy paprika sauce and served with small egg dumplings called nokedli.</li>
+        <li><strong>Chimney Cake (Kurtoskalacs):</strong> A sweet spiral pastry baked over an open fire and coated in sugar, cinnamon, or nuts.</li>
+        <li><strong>Stuffed Cabbage (Toltott Kaposzta):</strong> Cabbage leaves filled with minced meat and rice, cooked in a sauerkraut and paprika sauce.</li>
+        <li><strong>Dobos Torte:</strong> A layered sponge cake with chocolate buttercream and a crunchy caramel top.</li>
+        <li><strong>Somloi Galuska:</strong> A popular dessert of sponge cake layers with vanilla cream, walnuts, raisins, and chocolate sauce.</li>
+      </ul>
+
+      <hr/>
+      <p>Whether you're soaking in the warm waters of the Szechenyi Bath, admiring the Parliament lit up over the Danube, wandering through the Castle District, enjoying a night out in the ruin bars, or warming up with a bowl of goulash and a slice of Dobos torte, Budapest offers a memorable mix of history, culture, and relaxation that makes it one of the most beautiful capitals in Europe.</p>
+
+      `,
+      image: "/images/budapest.jpg"
+    },
+    {
+      slug: "discover-jaipur",
+      title: "Jaipur",
+      keywords: "Jaipur travel guide, Jaipur India, Pink City, Rajasthan, Amber Fort, Hawa Mahal, City Palace Jaipur, Jantar Mantar, Nahargarh Fort, Jal Mahal, Johari Bazaar, Block printing, Dal baati churma, Things to do in Jaipur, Best time to visit Jaipur",
+      summary: "Jaipur, the Pink City and capital of Rajasthan, where the honeycomb facade of Hawa Mahal overlooks busy bazaars, Amber Fort rises above the hills, and royal palaces tell the story of the Rajput maharajas.",
+      metaDescription: "Jaipur travel guide: Amber Fort, Hawa Mahal, City Palace, Jantar Mantar, bazaars, Rajasthani food, shopping and travel tips.",
+      content: `
+      <p><strong>Jaipur</strong> is the capital and largest city of the Indian state of Rajasthan, with more than 3 million inhabitants, located in the north of India about 280 kilometers southwest of Delhi. The city was founded in 1727 by Maharaja Sawai Jai Singh II and was one of the first planned cities in India, laid out in a grid pattern. It is known as the Pink City because its old town buildings were painted in a terracotta pink color, a tradition linked to the 1876 visit of the Prince of Wales. The walled city of Jaipur was listed as a UNESCO World Heritage Site in 2019, and together with Delhi and Agra it forms India's popular Golden Triangle tourist route. Jaipur International Airport is located about 13 kilometers south of the city center. Hindi and Rajasthani are the main languages, English is widely understood in tourist areas, and the currency is the Indian rupee (INR). The best time to visit is from October to March, when the weather is dry and pleasant, as summers are extremely hot.</p>
+
+      <h2>What Are the Most Popular Areas to Visit in Jaipur?</h2>
+      <ul>
+        <li><strong>Pink City (Old City):</strong> The historic walled city with its pink buildings, city gates, and busy streets, home to Hawa Mahal, City Palace, and Jantar Mantar.</li>
+        <li><strong>Johari Bazaar:</strong> Jaipur's famous jewelry market, known for gemstones, silver, and traditional Rajasthani jewelry.</li>
+        <li><strong>Bapu Bazaar:</strong> A colorful market for textiles, block-printed fabrics, leather sandals, and handicrafts.</li>
+        <li><strong>Tripolia Bazaar:</strong> A traditional market known for lac bangles, brassware, and household goods.</li>
+        <li><strong>MI Road:</strong> One of the city's main streets, with shops, restaurants, and the famous Lassiwala.</li>
+        <li><strong>Amer:</strong> The old town at the foot of Amber Fort, about 11 kilometers from the city center, with temples, stepwells, and historic houses.</li>
+      </ul>
+
+      <h2>What Are the Best Historical and Natural Places to Visit in Jaipur?</h2>
+      <ul>
+        <li><strong>Amber Fort:</strong> A magnificent hilltop fort-palace built from red sandstone and marble, famous for the Sheesh Mahal, its hall of mirrors. It is part of the UNESCO-listed Hill Forts of Rajasthan.</li>
+        <li><strong>Hawa Mahal:</strong> The Palace of Winds, built in 1799, with a five-story pink facade of 953 small windows that allowed royal women to watch street life unseen.</li>
+        <li><strong>City Palace:</strong> The royal residence in the heart of the Pink City, combining Rajput and Mughal architecture, with museums, courtyards, and decorated gates.</li>
+        <li><strong>Jantar Mantar:</strong> An 18th-century astronomical observatory built by Jai Singh II, home to the world's largest stone sundial and listed as a UNESCO World Heritage Site.</li>
+        <li><strong>Nahargarh Fort:</strong> A fort on the Aravalli Hills overlooking the city, popular for sunset views.</li>
+        <li><strong>Jaigarh Fort:</strong> A hilltop fort above Amber Fort, home to the Jaivana, one of the largest cannons on wheels in the world.</li>
+        <li><strong>Jal Mahal:</strong> The Water Palace, standing in the middle of Man Sagar Lake on the road to Amber.</li>
+      </ul>
+
+      <h2>What Are the Best Products to Buy in Jaipur?</h2>
+      <ul>
+        <li><strong>Gemstones and Jewelry:</strong> Jaipur is one of the world's major centers for gemstone cutting, with emeralds, garnets, and traditional kundan and meenakari jewelry.</li>
+        <li><strong>Block-Printed Textiles:</strong> Hand block-printed fabrics from the nearby villages of Sanganer and Bagru, made into bedspreads, scarves, and clothing.</li>
+        <li><strong>Blue Pottery:</strong> Jaipur's signature decorative pottery, painted in blue and white floral patterns.</li>
+        <li><strong>Lac Bangles:</strong> Brightly colored bangles made from lac and decorated with glass and stones.</li>
+        <li><strong>Jutti (Mojari):</strong> Traditional embroidered leather slippers from Rajasthan.</li>
+        <li><strong>Carpets and Dhurries:</strong> Hand-knotted carpets and flat-woven cotton rugs in traditional designs.</li>
+      </ul>
+
+      <h2>What Are the Must-Try Foods in Jaipur?</h2>
+      <ul>
+        <li><strong>Dal Baati Churma:</strong> Rajasthan's signature dish of baked wheat balls served with lentil curry and a sweet crumbled wheat dessert.</li>
+        <li><strong>Pyaaz Kachori:</strong> A deep-fried pastry filled with spiced onions, a favorite breakfast snack in Jaipur.</li>
+        <li><strong>Laal Maas:</strong> A fiery Rajasthani mutton curry cooked with red chilies.</li>
+        <li><strong>Gatte ki Sabzi:</strong> Gram flour dumplings cooked in a spiced yogurt gravy.</li>
+        <li><strong>Ker Sangri:</strong> A traditional desert dish made from dried berries and beans with spices.</li>
+        <li><strong>Ghewar:</strong> A disc-shaped sweet made from flour and ghee, soaked in sugar syrup and often topped with rabri.</li>
+        <li><strong>Lassi:</strong> A thick yogurt drink, traditionally served in clay cups.</li>
+      </ul>
+
+      <hr/>
+      <p>Whether you're exploring the mirrored halls of Amber Fort, photographing the facade of Hawa Mahal, shopping for gemstones and block-printed fabrics in the bazaars, watching the sunset from Nahargarh Fort, or enjoying a plate of dal baati churma with a cup of lassi, Jaipur offers a royal and colorful journey into Rajasthan that makes it one of the most unforgettable cities in India.</p>
+
+      `,
+      image: "/images/jaipur.jpg"
+    },
+    {
+      slug: "discover-queenstown",
+      title: "Queenstown",
+      keywords: "Queenstown travel guide, Queenstown New Zealand, Lake Wakatipu, The Remarkables, Skyline Gondola, Bungy jumping, Kawarau Bridge, Shotover Jet, Milford Sound, Arrowtown, Glenorchy, Coronet Peak, Fergburger, Things to do in Queenstown, Best time to visit Queenstown",
+      summary: "Queenstown, New Zealand's adventure capital on the shores of Lake Wakatipu, where the jagged peaks of The Remarkables meet bungy jumps, jet boats, ski fields, vineyards, and some of the most spectacular scenery in the world.",
+      metaDescription: "Queenstown travel guide: Lake Wakatipu, Skyline Gondola, bungy jumping, Milford Sound, Arrowtown, skiing, local food and travel tips.",
+      content: `
+      <p><strong>Queenstown</strong> is a resort town in the Otago region of New Zealand's South Island, located on the shores of Lake Wakatipu and surrounded by mountains including The Remarkables. The area grew rapidly after gold was discovered in the Shotover River in 1862, and today it is one of the most popular tourist destinations in New Zealand. Queenstown is known as the adventure capital of the world: the first commercial bungy jump was launched here at the Kawarau Gorge Suspension Bridge in 1988. The town is also a major ski destination in winter and the main gateway to Fiordland and Milford Sound. Queenstown Airport is located about 8 kilometers from the town center and has flights to major New Zealand cities and Australia. English is the main language, Maori is also an official language of New Zealand, and the currency is the New Zealand dollar (NZD). The best time to visit is from December to February for hiking and summer activities, or from June to August for skiing and snowboarding.</p>
+
+      <h2>What Are the Most Popular Areas to Visit in Queenstown?</h2>
+      <ul>
+        <li><strong>Queenstown Town Centre:</strong> A compact and lively center with restaurants, bars, adventure booking offices, and shops close to the lake.</li>
+        <li><strong>Queenstown Waterfront:</strong> The lakeside promenade and beach, where boats depart and street performers entertain visitors.</li>
+        <li><strong>Queenstown Gardens:</strong> A peaceful park on a peninsula in Lake Wakatipu, with walking paths, a disc golf course, and mountain views.</li>
+        <li><strong>Arrowtown:</strong> A charming historic gold mining town about 20 minutes away, with restored miners' cottages and beautiful autumn colors.</li>
+        <li><strong>Glenorchy:</strong> A small village at the head of Lake Wakatipu, surrounded by dramatic landscapes used as filming locations for The Lord of the Rings.</li>
+        <li><strong>Frankton:</strong> A lakeside area near the airport with shopping centers and a waterfront walking track.</li>
+        <li><strong>Gibbston Valley:</strong> A wine region in the Kawarau Gorge, known for its Pinot Noir and cellar doors.</li>
+      </ul>
+
+      <h2>What Are the Best Historical and Natural Places to Visit in Queenstown?</h2>
+      <ul>
+        <li><strong>Lake Wakatipu:</strong> A long, Z-shaped glacial lake surrounded by mountains, perfect for cruises, kayaking, and jet boating.</li>
+        <li><strong>Skyline Gondola and Bob's Peak:</strong> A gondola ride above the town with panoramic views of the lake and The Remarkables, plus a luge track at the top.</li>
+        <li><strong>The Remarkables:</strong> A dramatic mountain range overlooking Queenstown, home to a popular ski field in winter.</li>
+        <li><strong>Kawarau Gorge Suspension Bridge:</strong> A historic bridge from 1880 and the birthplace of commercial bungy jumping.</li>
+        <li><strong>TSS Earnslaw:</strong> A historic coal-fired steamship from 1912 that still cruises Lake Wakatipu to Walter Peak High Country Farm.</li>
+        <li><strong>Milford Sound:</strong> A spectacular fiord in Fiordland National Park with waterfalls and steep cliffs, reachable on a day trip by coach or by scenic flight.</li>
+        <li><strong>Ben Lomond Track:</strong> A challenging hike to a summit with one of the best views in the region.</li>
+      </ul>
+
+      <h2>What Are the Best Products to Buy in Queenstown?</h2>
+      <ul>
+        <li><strong>Merino Wool Clothing:</strong> Soft, warm, and lightweight clothing made from New Zealand merino wool.</li>
+        <li><strong>Possum Merino Knitwear:</strong> Very warm sweaters, gloves, and hats made from a blend of possum fur and merino wool.</li>
+        <li><strong>Pounamu (Greenstone):</strong> New Zealand jade, carved into traditional Maori pendants with symbolic meanings.</li>
+        <li><strong>Central Otago Pinot Noir:</strong> Award-winning red wine from the vineyards around Queenstown.</li>
+        <li><strong>Manuka Honey:</strong> A famous New Zealand honey made by bees that feed on the manuka bush.</li>
+        <li><strong>Outdoor Gear:</strong> Quality hiking, skiing, and outdoor equipment from the many specialist shops in town.</li>
+      </ul>
+
+      <h2>What Are the Must-Try Foods in Queenstown?</h2>
+      <ul>
+        <li><strong>Fergburger:</strong> Queenstown's legendary burger shop, famous for its huge gourmet burgers and long queues.</li>
+        <li><strong>New Zealand Lamb:</strong> Tender local lamb, often served roasted or as rack of lamb.</li>
+        <li><strong>Green-Lipped Mussels:</strong> Large native New Zealand mussels, served steamed or in chowder.</li>
+        <li><strong>Blue Cod:</strong> A popular local white fish, often served as fish and chips.</li>
+        <li><strong>Pavlova:</strong> A meringue dessert topped with cream and fresh fruit, a favorite in New Zealand.</li>
+        <li><strong>Hokey Pokey Ice Cream:</strong> Vanilla ice cream with small pieces of crunchy honeycomb toffee.</li>
+      </ul>
+
+      <hr/>
+      <p>Whether you're jumping off the Kawarau Bridge, riding the Skyline Gondola at sunset, cruising across Lake Wakatipu on the TSS Earnslaw, skiing on The Remarkables, taking a day trip to Milford Sound, or waiting in line for a Fergburger, Queenstown offers an exciting mix of adventure and natural beauty that makes it one of the most spectacular destinations in New Zealand.</p>
+
+      `,
+      image: "/images/queenstown.jpg"
+    },
+    {
+      slug: "discover-buenos-aires",
+      title: "Buenos Aires",
+      keywords: "Buenos Aires travel guide, Buenos Aires Argentina, Tango, San Telmo, La Boca, Caminito, Recoleta Cemetery, Palermo, Teatro Colon, Obelisco, Casa Rosada, Plaza de Mayo, Asado, Malbec, Things to do in Buenos Aires, Best time to visit Buenos Aires",
+      summary: "Buenos Aires, Argentina's passionate capital on the Rio de la Plata, where tango dancers fill the streets of San Telmo, grand boulevards recall Paris, and long dinners of steak and Malbec stretch late into the night.",
+      metaDescription: "Buenos Aires travel guide: San Telmo, La Boca, Recoleta, Palermo, Teatro Colon, tango, Argentine food, shopping and travel tips.",
+      content: `
+      <p><strong>Buenos Aires</strong> is the capital and largest city of Argentina, with around 3 million inhabitants in the city itself and more than 15 million in the metropolitan area, located on the western shore of the Rio de la Plata. The city was first founded by Pedro de Mendoza in 1536 and permanently established by Juan de Garay in 1580. Large waves of European immigration, especially from Italy and Spain, shaped its culture and architecture, and Buenos Aires is often called the Paris of South America. The city is the birthplace of tango, which is recognized by UNESCO as an Intangible Cultural Heritage. Ministro Pistarini International Airport (Ezeiza) is located about 22 kilometers southwest of the city center, while Aeroparque Jorge Newbery near the center handles mostly domestic and regional flights. The official language is Spanish, and the currency is the Argentine peso (ARS). The best time to visit is in spring (September to November) and autumn (March to May), when temperatures are mild.</p>
+
+      <h2>What Are the Most Popular Areas to Visit in Buenos Aires?</h2>
+      <ul>
+        <li><strong>San Telmo:</strong> The city's oldest neighborhood, with cobblestone streets, colonial houses, antique shops, tango shows, and the Sunday street fair on Defensa Street.</li>
+        <li><strong>La Boca:</strong> A historic port neighborhood famous for the colorful houses of Caminito and La Bombonera, the stadium of Boca Juniors.</li>
+        <li><strong>Palermo:</strong> The city's largest neighborhood, with parks, trendy cafés, restaurants, boutiques, and nightlife in Palermo Soho and Palermo Hollywood.</li>
+        <li><strong>Recoleta:</strong> An elegant district with French-style mansions, museums, and the famous Recoleta Cemetery.</li>
+        <li><strong>Puerto Madero:</strong> A modern waterfront district with restored brick warehouses, restaurants, and the Puente de la Mujer footbridge.</li>
+        <li><strong>Microcentro:</strong> The historic city center around Plaza de Mayo, Avenida de Mayo, and the busy pedestrian Florida Street.</li>
+      </ul>
+
+      <h2>What Are the Best Historical and Natural Places to Visit in Buenos Aires?</h2>
+      <ul>
+        <li><strong>Plaza de Mayo and Casa Rosada:</strong> The historic main square of the city, facing the pink presidential palace, the Metropolitan Cathedral, and the Cabildo.</li>
+        <li><strong>Recoleta Cemetery:</strong> A remarkable cemetery of ornate marble mausoleums, including the tomb of Eva Peron.</li>
+        <li><strong>Teatro Colon:</strong> One of the most famous opera houses in the world, known for its outstanding acoustics, with guided tours available.</li>
+        <li><strong>Obelisco:</strong> The city's iconic monument on Avenida 9 de Julio, built in 1936 to mark the 400th anniversary of the first founding of the city.</li>
+        <li><strong>El Ateneo Grand Splendid:</strong> A former theater converted into a bookshop, often listed among the most beautiful bookstores in the world.</li>
+        <li><strong>Palermo Woods (Bosques de Palermo):</strong> A large green area with lakes, a rose garden, and the Japanese Garden.</li>
+        <li><strong>Tigre Delta:</strong> A network of rivers and islands just north of the city, popular for boat trips and weekend escapes.</li>
+      </ul>
+
+      <h2>What Are the Best Products to Buy in Buenos Aires?</h2>
+      <ul>
+        <li><strong>Leather Goods:</strong> High-quality Argentine leather jackets, bags, belts, and shoes.</li>
+        <li><strong>Mate Gourd and Bombilla:</strong> The traditional cup and metal straw used to drink mate, Argentina's national drink.</li>
+        <li><strong>Yerba Mate:</strong> The dried herb used to prepare mate, available in many brands and blends.</li>
+        <li><strong>Malbec Wine:</strong> Argentina's signature red wine, mostly from the Mendoza region.</li>
+        <li><strong>Dulce de Leche:</strong> A sweet caramel spread made from milk and sugar, sold in jars everywhere.</li>
+        <li><strong>Alfajores:</strong> Popular cookie sandwiches filled with dulce de leche, often coated in chocolate.</li>
+        <li><strong>Antiques:</strong> Vintage furniture, silverware, and collectibles from the shops and fair of San Telmo.</li>
+      </ul>
+
+      <h2>What Are the Must-Try Foods in Buenos Aires?</h2>
+      <ul>
+        <li><strong>Asado:</strong> Argentina's famous barbecue of beef cuts, sausages, and offal, grilled slowly in a parrilla.</li>
+        <li><strong>Empanadas:</strong> Baked or fried pastries filled with beef, chicken, ham and cheese, or other fillings.</li>
+        <li><strong>Choripan:</strong> A grilled chorizo sausage in bread, usually topped with chimichurri sauce.</li>
+        <li><strong>Milanesa:</strong> A breaded and fried beef or chicken cutlet, a classic of everyday Argentine cooking.</li>
+        <li><strong>Provoleta:</strong> A thick slice of provolone cheese grilled until melted and topped with oregano.</li>
+        <li><strong>Medialunas:</strong> Small sweet croissants, typically eaten for breakfast with coffee.</li>
+        <li><strong>Helado:</strong> Argentine ice cream, influenced by Italian gelato, with dulce de leche as a favorite flavor.</li>
+      </ul>
+
+      <hr/>
+      <p>Whether you're watching tango dancers in San Telmo, wandering through the colorful streets of Caminito, exploring the marble tombs of Recoleta Cemetery, attending a performance at Teatro Colon, or enjoying a long asado dinner with a glass of Malbec, Buenos Aires offers a passionate mix of culture, history, and flavor that makes it one of the most exciting cities in South America.</p>
+
+      `,
+      image: "/images/buenos-aires.jpg"
+    },
+    {
+      slug: "discover-nairobi",
+      title: "Nairobi",
+      keywords: "Nairobi travel guide, Nairobi Kenya, Nairobi National Park, Giraffe Centre, Sheldrick Wildlife Trust, Karen Blixen Museum, Nairobi National Museum, Karura Forest, Maasai Market, Safari, Nyama choma, Kenyan coffee, Things to do in Nairobi, Best time to visit Nairobi",
+      summary: "Nairobi, Kenya's energetic capital and the gateway to East African safaris, where giraffes and rhinos roam a national park on the edge of the city, baby elephants are cared for at an orphanage, and a vibrant food and culture scene awaits.",
+      metaDescription: "Nairobi travel guide: Nairobi National Park, Giraffe Centre, elephant orphanage, Karen Blixen Museum, Kenyan food, shopping and travel tips.",
+      content: `
+      <p><strong>Nairobi</strong> is the capital and largest city of Kenya, with more than 4 million inhabitants, located in the south-central part of the country at an altitude of about 1,700 meters. The city was founded in 1899 as a supply depot on the Uganda Railway, and its name comes from the Maasai phrase meaning "cool water". It became the capital of the British colony in 1905 and remained the capital after Kenya's independence in 1963. Today Nairobi is one of the most important business and diplomatic centers in Africa, hosting the headquarters of the United Nations Environment Programme, and it is the main starting point for safaris to the Maasai Mara, Amboseli, and other national parks. Jomo Kenyatta International Airport is located about 15 kilometers southeast of the city center and is one of the busiest airports in East Africa. Swahili and English are the official languages, and the currency is the Kenyan shilling (KES). Thanks to its high altitude, Nairobi has a mild climate all year, and the best time to visit is during the dry seasons from June to October and from January to February.</p>
+
+      <h2>What Are the Most Popular Areas to Visit in Nairobi?</h2>
+      <ul>
+        <li><strong>Karen:</strong> A green and leafy suburb named after Karen Blixen, home to the Giraffe Centre, the Karen Blixen Museum, and many restaurants and craft shops.</li>
+        <li><strong>Westlands:</strong> A modern commercial district with shopping malls, hotels, restaurants, and Nairobi's liveliest nightlife.</li>
+        <li><strong>Central Business District:</strong> The city center with the Kenyatta International Convention Centre, City Market, and historic colonial-era buildings.</li>
+        <li><strong>Langata:</strong> A suburb bordering Nairobi National Park, close to many of the city's wildlife attractions.</li>
+        <li><strong>Gigiri:</strong> A diplomatic area home to the United Nations Office at Nairobi and the Village Market shopping center.</li>
+        <li><strong>Kilimani:</strong> A popular residential area with cafés, restaurants, and the Yaya Centre shopping mall.</li>
+      </ul>
+
+      <h2>What Are the Best Historical and Natural Places to Visit in Nairobi?</h2>
+      <ul>
+        <li><strong>Nairobi National Park:</strong> A wildlife park just 7 kilometers from the city center, where lions, giraffes, zebras, buffaloes, and rhinos can be seen against the city skyline.</li>
+        <li><strong>Sheldrick Wildlife Trust:</strong> A famous orphanage for baby elephants and rhinos, where visitors can watch the young elephants during their daily visiting hour.</li>
+        <li><strong>Giraffe Centre:</strong> A conservation center for the endangered Rothschild's giraffe, where visitors can feed giraffes from a raised platform.</li>
+        <li><strong>Karen Blixen Museum:</strong> The former farmhouse of the Danish author of Out of Africa, set at the foot of the Ngong Hills.</li>
+        <li><strong>Nairobi National Museum:</strong> Kenya's main museum, with exhibits on the country's history, culture, art, and natural history.</li>
+        <li><strong>Karura Forest:</strong> A large urban forest with walking and cycling trails, waterfalls, and caves.</li>
+        <li><strong>Bomas of Kenya:</strong> A cultural center showcasing traditional homesteads, music, and dances of Kenya's ethnic groups.</li>
+      </ul>
+
+      <h2>What Are the Best Products to Buy in Nairobi?</h2>
+      <ul>
+        <li><strong>Kenyan Coffee:</strong> High-quality Arabica coffee grown in the fertile highlands around Mount Kenya.</li>
+        <li><strong>Kenyan Tea:</strong> Kenya is one of the world's largest tea exporters, known for its strong black tea.</li>
+        <li><strong>Maasai Beadwork:</strong> Colorful handmade necklaces, bracelets, and belts made by Maasai artisans.</li>
+        <li><strong>Kiondo Baskets:</strong> Traditional handwoven sisal baskets with leather straps.</li>
+        <li><strong>Soapstone Carvings:</strong> Bowls, sculptures, and animal figures carved from Kisii soapstone.</li>
+        <li><strong>Kikoy and Kanga:</strong> Brightly colored cotton fabrics used as wraps, sarongs, and scarves.</li>
+        <li><strong>Wood Carvings:</strong> Handcrafted animal figures, masks, and kitchenware, widely sold at the Maasai Market.</li>
+      </ul>
+
+      <h2>What Are the Must-Try Foods in Nairobi?</h2>
+      <ul>
+        <li><strong>Nyama Choma:</strong> Kenya's beloved grilled meat, usually goat or beef, served with kachumbari salad.</li>
+        <li><strong>Ugali:</strong> A staple dish of maize flour cooked into a firm dough, eaten with stews and vegetables.</li>
+        <li><strong>Sukuma Wiki:</strong> Collard greens sauteed with onions and tomatoes, a common side dish with ugali.</li>
+        <li><strong>Pilau:</strong> Spiced rice cooked with meat, influenced by Swahili coastal cuisine.</li>
+        <li><strong>Chapati:</strong> A soft, layered flatbread served with stews and curries.</li>
+        <li><strong>Mandazi:</strong> A lightly sweet fried dough, often eaten with tea for breakfast.</li>
+        <li><strong>Githeri:</strong> A traditional Kenyan dish of boiled maize and beans.</li>
+      </ul>
+
+      <hr/>
+      <p>Whether you're spotting lions and rhinos with the city skyline behind them, feeding giraffes at the Giraffe Centre, watching baby elephants at the Sheldrick Wildlife Trust, shopping for beadwork at the Maasai Market, or enjoying a plate of nyama choma with a cup of Kenyan tea, Nairobi offers an exciting mix of wildlife, culture, and city life that makes it the perfect starting point for an East African adventure.</p>
+
+      `,
+      image: "/images/nairobi.jpg"
     }
 
 ];

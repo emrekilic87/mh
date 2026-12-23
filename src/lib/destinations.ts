@@ -128,6 +128,11 @@ const countryBySlug: Record<string, string> = {
   "discover-cusco": "peru",
   "discover-cairo": "egypt",
   "discover-edinburgh": "uk",
+  "discover-budapest": "hungary",
+  "discover-jaipur": "india",
+  "discover-queenstown": "new-zealand",
+  "discover-buenos-aires": "argentina",
+  "discover-nairobi": "kenya",
 };
 
 const continentByCountry: Record<string, string> = {
@@ -139,13 +144,13 @@ const continentByCountry: Record<string, string> = {
   luxembourg: "europe", greece: "europe", uk: "europe", sweden: "europe", belgium: "europe",
   czechia: "europe", germany: "europe", poland: "europe", georgia: "europe", russia: "europe",
   finland: "europe", azerbaijan: "europe", iceland: "europe", serbia: "europe", monaco: "europe",
-  malta: "europe",
+  malta: "europe", hungary: "europe",
   mexico: "north-america", usa: "north-america", cuba: "north-america", bahamas: "north-america",
   curacao: "north-america", canada: "north-america",
   chile: "south-america", argentina: "south-america", brazil: "south-america", peru: "south-america",
   ecuador: "south-america", uruguay: "south-america", colombia: "south-america",
   tanzania: "africa", "south-africa": "africa", morocco: "africa", tunisia: "africa",
-  senegal: "africa", egypt: "africa",
+  senegal: "africa", egypt: "africa", kenya: "africa",
   "new-zealand": "oceania", australia: "oceania",
 };
 
