@@ -19,9 +19,34 @@ function travelpayoutsLink(url: string, programId: string, campaignId: string, s
   return `https://tp.media/r?${params.toString()}`;
 }
 
+// Affiliate'siz düz Klook arama URL'si (botlar buraya gönderilir).
+export function klookSearchUrl(query: string): string {
+  return `https://www.klook.com/en-US/search/result/?query=${encodeURIComponent(query)}`;
+}
+
+// Travelpayouts üzerinden giden affiliate Klook linki. Sadece /go/klook route'u kullanır.
+export function klookAffiliateUrl(query: string, subId?: string): string {
+  return travelpayoutsLink(klookSearchUrl(query), KLOOK_PROGRAM_ID, KLOOK_CAMPAIGN_ID, subId);
+}
+
+// Sayfalara konan link: kendi /go/klook endpoint'imiz. Bot filtresi orada yapılır
+// (bkz. src/app/go/klook/route.ts), böylece Travelpayouts paneline bot tıkları düşmez.
 export function klookSearchLink(query: string, subId?: string): string {
-  const url = `https://www.klook.com/en-US/search/result/?query=${encodeURIComponent(query)}`;
-  return travelpayoutsLink(url, KLOOK_PROGRAM_ID, KLOOK_CAMPAIGN_ID, subId);
+  const params = new URLSearchParams({ q: query });
+  if (subId) params.set("s", subId);
+  return `/go/klook?${params.toString()}`;
+}
+
+// Bot / crawler / link önizleme user-agent'ları. Bunlar affiliate linkine gönderilmez.
+const BOT_UA =
+  /bot|crawl|spider|slurp|scrap|preview|fetch|scan|monitor|headless|lighthouse|pagespeed|python|curl|wget|httpclient|okhttp|axios|node-fetch|undici|go-http|java\/|libwww|ruby|php|facebookexternalhit|meta-external|whatsapp|telegram|discord|slack|skype|embedly|ahrefs|semrush|mj12|dataforseo|bytespider|petalbot|yandex|baidu|gptbot|chatgpt|oai-search|claude|anthropic|perplexity|amazonbot|applebot|ccbot|duckassist|mistral|google-extended|googleother/i;
+
+export function isBotRequest(headers: Headers): boolean {
+  const ua = headers.get("user-agent") ?? "";
+  if (ua.length < 20 || BOT_UA.test(ua)) return true;
+  // Tarayıcının önceden yüklemesi (prefetch/prerender) gerçek tık değildir.
+  const purpose = `${headers.get("sec-purpose") ?? ""} ${headers.get("purpose") ?? ""}`.toLowerCase();
+  return purpose.includes("prefetch") || purpose.includes("prerender");
 }
 
 // Affiliate linkleri için Google'ın istediği rel değeri.

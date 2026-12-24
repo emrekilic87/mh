@@ -17,10 +17,12 @@ User-agent: DuckAssistBot
 User-agent: MistralAI-User
 Allow: /
 Disallow: /api/
+Disallow: /go/
 
 # Diğer tüm botlar
 User-agent: *
 Allow: /
 Disallow: /api/
+Disallow: /go/
 
 Sitemap: https://www.multihatsblog.com/sitemap.xml
