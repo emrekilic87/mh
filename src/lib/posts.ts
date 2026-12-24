@@ -1,7 +1,14 @@
+// Kıta düzeyinde bölge. Affiliate program seçimi gibi bölgeye göre değişen davranışlar için kullanılır.
+// Karayipler (Havana, Bahamas, Curacao) North America'ya, Türkiye ise seyahat sektöründeki yaygın kullanıma göre Europe'a dahildir.
+// Belirli bir yere ait olmayan yazılarda (ör. AirHelp) null.
+export const REGIONS = ["Europe", "Asia", "Africa", "North America", "South America", "Oceania"] as const;
+export type Region = (typeof REGIONS)[number];
+
 export const posts = [
   {
     slug: "discover-japan",
     title: "Japan",
+    region: "Asia",
     keywords:
       "Japan travel guide, Best places to visit in Japan, Popular Japanese foods, Famous historical sites in Japan, Top cities to visit in Japan, What to buy in Japan, Traditional Japanese products, Japanese culture and tourism, Japan must-try foods, Historic places to see in Japan",
     summary:
@@ -60,6 +67,7 @@ export const posts = [
   {
     slug: "discover-tokyo",
     title: "Tokyo",
+    region: "Asia",
     keywords:
       "Tokyo travel guide, Best places to visit in Tokyo, Things to do in Tokyo, Tokyo street food, Tokyo historical sites, Popular Tokyo neighborhoods, What to eat in Tokyo, Shopping in Tokyo, Tokyo tourist attractions, Tokyo cultural experiences",
     summary:
@@ -113,6 +121,7 @@ export const posts = [
   {
     slug: "discover-mexico",
     title: "Mexico",
+    region: "North America",
     keywords:
       "Mexico travel guide, Best places to visit in Mexico, Mexican street food, Mexican historical sites, What to eat in Mexico, Popular Mexican souvenirs, Mexican culture travel, Famous places in Mexico, Mexican cuisine, Historical landmarks in Mexico",
     summary:
@@ -167,6 +176,7 @@ export const posts = [
   {
     slug: "discover-paris",
     title: "Paris",
+    region: "Europe",
     keywords:
       "Paris travel guide, Best places to visit in Paris, Paris attractions, Paris historical landmarks, What to eat in Paris, French cuisine, Paris shopping guide, Famous streets in Paris, Paris souvenirs, Cultural experiences in Paris",
     summary:
@@ -221,6 +231,7 @@ export const posts = [
   {
     slug: "discover-puerto-vallarta",
     title: "Puerto Vallarta",
+    region: "North America",
     keywords:
       "Puerto Vallarta travel guide, Best places to visit in Puerto Vallarta, Puerto Vallarta beaches, Mexican coastal towns, What to eat in Puerto Vallarta, Puerto Vallarta souvenirs, Puerto Vallarta attractions, Puerto Vallarta food guide, Historical places in Puerto Vallarta, Puerto Vallarta culture",
     summary:
@@ -274,6 +285,7 @@ export const posts = [
   {
     slug: "discover-france",
     title: "France",
+    region: "Europe",
     keywords:
       "France travel guide, Best places to visit in France, French cuisine, French historical landmarks, Shopping in France, What to eat in France, Famous cities in France, French culture and heritage, French souvenirs, France tourist attractions",
     summary:
@@ -328,6 +340,7 @@ export const posts = [
   {
     slug: "discover-south-korea",
     title: "South Korea",
+    region: "Asia",
     keywords:
       "South Korea travel guide, Best places to visit in South Korea, Korean street food, Korean skincare products, Historical sites in Korea, Korean culture travel, Shopping in Seoul, Korean traditional food, Popular cities in Korea, Korea tourist attractions",
     summary:
@@ -382,6 +395,7 @@ export const posts = [
   {
     slug: "discover-gyeongju",
     title: "Gyeongju",
+    region: "Asia",
     keywords:
       "Gyeongju travel guide, Historical places in Gyeongju, Things to do in Gyeongju, Korean heritage sites, Gyeongju traditional food, Best places in Gyeongju, Gyeongju souvenirs, South Korea historical cities, Silla dynasty sites, Gyeongju tourism",
     summary:
@@ -435,6 +449,7 @@ export const posts = [
   {
     slug: "discover-tanzania",
     title: "Tanzania",
+    region: "Africa",
     keywords:
       "Tanzania travel guide, Best places to visit in Tanzania, Safari destinations Tanzania, Tanzanian food, Zanzibar attractions, Historical places in Tanzania, Local products from Tanzania, Cultural tourism in Tanzania, Mount Kilimanjaro travel, Tanzania souvenirs",
     summary:
@@ -489,6 +504,7 @@ export const posts = [
   {
     slug: "discover-zanzibar",
     title: "Zanzibar",
+    region: "Africa",
     keywords:
       "Zanzibar travel guide, Best beaches in Zanzibar, Zanzibar historical places, Zanzibar spices, Zanzibar street food, Things to do in Zanzibar, Zanzibar Stone Town, Zanzibar souvenirs, Swahili culture, Zanzibar tourism",
     summary:
@@ -542,6 +558,7 @@ export const posts = [
   {
     slug: "discover-new-zealand",
     title: "New Zealand",
+    region: "Oceania",
     keywords:
       "New Zealand travel guide, Best places to visit in New Zealand, New Zealand tourist attractions, Maori culture, New Zealand souvenirs, New Zealand cuisine, New Zealand historical sites, Adventure travel New Zealand, North Island highlights, South Island nature",
     summary:
@@ -596,6 +613,7 @@ export const posts = [
   {
     slug: "discover-auckland",
     title: "Auckland",
+    region: "Oceania",
     keywords:
       "Auckland travel guide, Best places to visit in Auckland, Auckland tourist attractions, Things to do in Auckland, Auckland food, Auckland souvenirs, Maori culture Auckland, Auckland neighborhoods, Auckland history, Auckland shopping",
     summary:
@@ -650,6 +668,7 @@ export const posts = [
   {
     slug: "discover-chile",
     title: "Chile",
+    region: "South America",
     keywords:
       "Chile travel guide, Best places to visit in Chile, Chile tourist attractions, Chilean food, Historical sites in Chile, Chile souvenirs, Chilean culture, Patagonia Chile, Santiago travel tips, Chile must-see destinations",
     summary:
@@ -704,6 +723,7 @@ export const posts = [
   {
     slug: "discover-valparaiso",
     title: "Valparaiso",
+    region: "South America",
     keywords:
       "Valparaiso travel guide, Best places to visit in Valparaiso, Valparaiso Chile attractions, Valparaiso historical sites, Street art in Valparaiso, Chile coastal cities, What to eat in Valparaiso, Valparaiso culture, Chile bohemian cities, Valparaiso travel tips",
     summary:
@@ -757,6 +777,7 @@ export const posts = [
   {
     slug: "discover-portugal",
     title: "Portugal",
+    region: "Europe",
     keywords:
       "Portugal travel guide, Best places to visit in Portugal, Portugal tourist attractions, Portuguese food, Historical sites in Portugal, Lisbon travel tips, Portuguese souvenirs, Algarve beaches, Porto wine culture, Portugal must-see cities",
     summary:
@@ -811,6 +832,7 @@ export const posts = [
   {
     slug: "discover-faro",
     title: "Faro",
+    region: "Europe",
     keywords:
       "Faro travel guide, Things to do in Faro, Algarve capital city, Faro historical attractions, Faro Portugal food, Faro old town, Faro sightseeing tips, Best places in Faro, Faro cultural sites, Faro local products",
     summary:
@@ -864,6 +886,7 @@ export const posts = [
   {
     slug: "discover-argentina",
     title: "Argentina",
+    region: "South America",
     keywords:
       "Argentina travel guide, Best places in Argentina, Argentina food culture, Buenos Aires attractions, Patagonia travel, Argentine wine, Historical sites in Argentina, Argentina tourism, What to eat in Argentina, Traditional Argentine products",
     summary:
@@ -918,6 +941,7 @@ export const posts = [
   {
     slug: "discover-mendoza",
     title: "Mendoza",
+    region: "South America",
     keywords:
       "Mendoza Argentina travel, Mendoza wine region, Things to do in Mendoza, Mendoza vineyards, Mendoza Malbec, Mendoza food guide, Historical places in Mendoza, Mendoza city attractions, Argentine wine country, Mendoza cultural highlights",
     summary:
@@ -971,6 +995,7 @@ export const posts = [
   {
     slug: "discover-australia",
     title: "Australia",
+    region: "Oceania",
     keywords:
       "Australia travel guide, Best places to visit in Australia, Australian foods, Historical sites in Australia, Sydney attractions, Outback tourism, Australian souvenirs, What to eat in Australia, Aboriginal heritage, Unique places in Australia",
     summary:
@@ -1025,6 +1050,7 @@ export const posts = [
   {
     slug: "discover-brazil",
     title: "Brazil",
+    region: "South America",
     keywords:
       "Brazil travel guide, Best places to visit in Brazil, Brazilian food culture, Historical sites in Brazil, Rio de Janeiro attractions, Brazilian souvenirs, Brazilian coffee, What to eat in Brazil, Amazon rainforest tourism, Brazil cultural heritage",
     summary:
@@ -1079,6 +1105,7 @@ export const posts = [
   {
     slug: "discover-rio-de-janeiro",
     title: "Rio de Janeiro",
+    region: "South America",
     keywords:
       "Rio de Janeiro travel guide, Best places in Rio, Rio beaches, Brazilian street food, Historical sites in Rio, What to eat in Rio de Janeiro, Christ the Redeemer, Rio Carnival, Rio souvenirs, Brazilian culture",
     summary:
@@ -1133,6 +1160,7 @@ export const posts = [
   {
     slug: "discover-italy",
     title: "Italy",
+    region: "Europe",
     keywords:
       "Italy travel guide, Best places in Italy, Italian food culture, Historical sites in Italy, What to eat in Italy, Italian souvenirs, Italian fashion and wine, Rome tourist attractions, Venice and Florence, Italy cultural experiences",
     summary:
@@ -1187,6 +1215,7 @@ export const posts = [
   {
     slug: "discover-rome",
     title: "Rome",
+    region: "Europe",
     keywords:
       "Rome travel guide, Best places in Rome, Roman historical sites, What to eat in Rome, Rome tourist attractions, Ancient Rome landmarks, Italian food in Rome, Rome shopping, Rome culture, Rome neighborhoods",
     summary:
@@ -1240,6 +1269,7 @@ export const posts = [
   {
     slug: "discover-peru",
     title: "Peru",
+    region: "South America",
     keywords:
       "Peru travel guide, Best places in Peru, Machu Picchu, Peruvian food, Peru souvenirs, Sacred Valley, Cusco attractions, Incan ruins, What to eat in Peru, Peru cultural experiences",
     summary:
@@ -1293,6 +1323,7 @@ export const posts = [
   {
     slug: "discover-spain",
     title: "Spain",
+    region: "Europe",
     keywords:
       "Spain travel guide, Best places in Spain, Spanish cuisine, Historical places in Spain, Spain tourist attractions, Spanish culture, Tapas in Spain, Spanish souvenirs, Flamenco and festivals, Spain sightseeing",
     summary:
@@ -1347,6 +1378,7 @@ export const posts = [
   {
     slug: "discover-barcelona",
     title: "Barcelona",
+    region: "Europe",
     keywords:
       "Barcelona travel guide, Best places in Barcelona, What to do in Barcelona, Barcelona cuisine, Gaudi architecture, Barcelona shopping, Tapas in Barcelona, Historical places in Barcelona, Barcelona food culture, Things to see in Barcelona",
     summary:
@@ -1400,6 +1432,7 @@ export const posts = [
   {
     slug: "discover-ecuador",
     title: "Ecuador",
+    region: "South America",
     keywords:
       "Ecuador travel guide, Best places in Ecuador, What to do in Ecuador, Ecuadorian food, Ecuador souvenirs, Ecuador historical sites, Galapagos Islands travel, Quito Old Town, Ecuadorian markets, Traditional foods in Ecuador",
     summary:
@@ -1453,6 +1486,7 @@ export const posts = [
   {
     slug: "discover-guayaquil",
     title: "Guayaquil",
+    region: "South America",
     keywords:
       "Guayaquil travel guide, Best places in Guayaquil, What to do in Guayaquil, Guayaquil food, Guayaquil souvenirs, Guayaquil historical sites, Malecon 2000, Las Penas neighborhood, Ecuadorian coastal cuisine, Guayaquil attractions",
     summary:
@@ -1506,6 +1540,7 @@ export const posts = [
   {
     slug: "discover-indonesia",
     title: "Indonesia",
+    region: "Asia",
     keywords:
       "Indonesia travel guide, Best places in Indonesia, Indonesian food, Indonesia tourist attractions, Bali travel tips, Indonesian souvenirs, Jakarta sightseeing, Yogyakarta culture, Borobudur Temple, Indonesia island hopping",
     summary:
@@ -1560,6 +1595,7 @@ export const posts = [
   {
     slug: "discover-bali",
     title: "Bali",
+    region: "Asia",
     keywords:
       "Bali travel guide, Best places in Bali, Bali food, Bali tourist attractions, Bali beaches, Ubud Bali, Bali temples, Bali cultural experiences, Bali souvenirs, Bali nightlife",
     summary:
@@ -1614,6 +1650,7 @@ export const posts = [
   {
     slug: "discover-croatia",
     title: "Croatia",
+    region: "Europe",
     keywords:
       "Croatia travel guide, Best places in Croatia, Croatian food, Croatia tourist attractions, Dubrovnik travel tips, Split beaches, Plitvice Lakes, Croatian souvenirs, Historical sites in Croatia, Istria wine",
     summary:
@@ -1668,6 +1705,7 @@ export const posts = [
   {
     slug: "discover-hvar",
     title: "Hvar",
+    region: "Europe",
     keywords:
       "Hvar travel guide, Best places in Hvar, Hvar food, Hvar tourist attractions, Hvar beaches, Hvar nightlife, Historical sites in Hvar, Hvar island, Hvar culture, Hvar shopping",
     summary:
@@ -1721,6 +1759,7 @@ export const posts = [
   {
     slug: "discover-montenegro",
     title: "Montenegro",
+    region: "Europe",
     keywords:
       "Montenegro travel guide, Best places in Montenegro, Montenegro cuisine, Montenegro historical sites, Montenegro coast, What to eat in Montenegro, Shopping in Montenegro, Montenegro culture, Montenegro mountains, Visit Kotor",
     summary:
@@ -1774,6 +1813,7 @@ export const posts = [
   {
     slug: "discover-kotor",
     title: "Kotor",
+    region: "Europe",
     keywords:
       "Kotor travel guide, Best places in Kotor, Kotor historical sites, What to eat in Kotor, Things to do in Kotor, Kotor Old Town, Montenegro coastal towns, Kotor souvenirs, Kotor food specialties, Visit Kotor Montenegro",
     summary:
@@ -1827,6 +1867,7 @@ export const posts = [
   {
     slug: "discover-tulum",
     title: "Tulum",
+    region: "North America",
     keywords:
       "Tulum travel guide, Best places in Tulum, Tulum Mayan ruins, What to eat in Tulum, Things to do in Tulum, Tulum beaches, Tulum eco tourism, Tulum souvenirs, Tulum food guide, Visit Tulum Mexico",
     summary:
@@ -1880,6 +1921,7 @@ export const posts = [
   {
     slug: "discover-sydney",
     title: "Sydney",
+    region: "Oceania",
     keywords:
       "Sydney travel guide, Best places in Sydney, Sydney tourist attractions, What to eat in Sydney, Sydney historical sites, Sydney neighborhoods, Sydney beaches, Australian souvenirs, Sydney food culture, Visit Sydney Australia",
     summary:
@@ -1934,6 +1976,7 @@ export const posts = [
   {
     slug: "discover-thailand",
     title: "Thailand",
+    region: "Asia",
     keywords:
       "Thailand travel guide, Best places in Thailand, Things to do in Thailand, Thai food, Thai culture, Historical sites in Thailand, Shopping in Thailand, Thailand beaches, Thailand temples, Thai souvenirs",
     summary:
@@ -1988,6 +2031,7 @@ export const posts = [
   {
     slug: "discover-phuket",
     title: "Phuket",
+    region: "Asia",
     keywords:
       "Phuket travel guide, Best places in Phuket, Things to do in Phuket, Phuket beaches, Phuket food, Thai souvenirs, Phuket attractions, Historical places in Phuket, What to eat in Phuket, Shopping in Phuket",
     summary:
@@ -2042,6 +2086,7 @@ export const posts = [
   {
     slug: "discover-miami",
     title: "Miami",
+    region: "North America",
     keywords:
       "Miami travel guide, Best places in Miami, Things to do in Miami, Miami beaches, Miami Cuban food, Shopping in Miami, Miami culture, Miami nightlife, Historical sites in Miami, Miami tourism",
     summary:
@@ -2096,6 +2141,7 @@ export const posts = [
   {
     slug: "discover-havana",
     title: "Havana",
+    region: "North America",
     keywords:
       "Havana travel guide, Best places in Havana, Things to do in Havana, Cuban food in Havana, Havana historical sites, Old Havana attractions, Havana culture, Shopping in Havana, Cuban cigars, Havana tourism",
     summary:
@@ -2149,6 +2195,7 @@ export const posts = [
   {
     slug: "discover-vienna",
     title: "Vienna",
+    region: "Europe",
     keywords:
       "Vienna travel guide, Best places to visit in Vienna, Things to do in Vienna, Vienna traditional foods, Vienna historical landmarks, Popular Vienna districts, Shopping in Vienna, Viennese culture, Vienna classical music, Austria tourism",
     summary:
@@ -2202,6 +2249,7 @@ export const posts = [
   {
     slug: "discover-istanbul",
     title: "Istanbul",
+    region: "Europe",
     keywords:
       "Istanbul travel guide, Best places to visit in Istanbul, Things to do in Istanbul, Turkish street food, Istanbul historical landmarks, Popular Istanbul neighborhoods, Shopping in Istanbul, What to eat in Istanbul, Istanbul cultural sites, Istanbul tourist attractions",
     summary:
@@ -2255,6 +2303,7 @@ export const posts = [
   {
     slug: "discover-antalya",
     title: "Antalya",
+    region: "Europe",
     keywords:
       "Antalya travel guide, Best places in Antalya, Things to do in Antalya, Antalya beaches, Antalya historical sites, Turkish cuisine in Antalya, Antalya shopping, Antalya cultural attractions, Antalya old town, Mediterranean Turkiye",
     summary:
@@ -2308,6 +2357,7 @@ export const posts = [
   {
     slug: "discover-turkiye",
     title: "Turkiye",
+    region: "Europe",
     keywords:
       "Turkiye travel guide, Best places in Turkiye, Turkish food, Historical sites in Turkiye, Things to do in Turkiye, Turkish souvenirs, Popular Turkish destinations, Culture of Turkiye, UNESCO sites in Turkiye, Travel Turkiye tips",
     summary:
@@ -2363,6 +2413,7 @@ export const posts = [
   {
     slug: "discover-dublin",
     title: "Dublin",
+    region: "Europe",
     keywords:
       "Dublin travel guide, Best places to visit in Dublin, Things to do in Dublin, Irish food in Dublin, Dublin historical landmarks, Popular Dublin neighborhoods, Shopping in Dublin, Irish culture, Dublin pubs, Dublin tourist attractions",
     summary:
@@ -2416,6 +2467,7 @@ export const posts = [
   {
     slug: "discover-ireland",
     title: "Ireland",
+    region: "Europe",
     keywords:
       "Ireland travel guide, Best places in Ireland, Irish food, Historical sites in Ireland, Irish culture, Things to do in Ireland, Irish souvenirs, Wild Atlantic Way, Castles in Ireland, Visit Ireland tips",
     summary:
@@ -2470,6 +2522,7 @@ export const posts = [
   {
     slug: "discover-luxembourg",
     title: "Luxembourg",
+    region: "Europe",
     keywords:
       "Luxembourg travel guide, Best places in Luxembourg, Things to do in Luxembourg, Luxembourg food, Historical sites in Luxembourg, Luxembourg culture, Luxembourg City highlights, Luxembourg souvenirs, Luxembourg castles, Visit Luxembourg tips",
     summary:
@@ -2523,6 +2576,7 @@ export const posts = [
   {
     slug: "discover-singapore",
     title: "Singapore",
+    region: "Asia",
     keywords:
       "Singapore travel guide, Best places in Singapore, Things to do in Singapore, Singapore street food, Historical sites in Singapore, Singapore souvenirs, Popular areas in Singapore, Singapore cultural attractions, Singapore heritage sites, Visit Singapore tips",
     summary:
@@ -2577,6 +2631,7 @@ export const posts = [
   {
     slug: "discover-ho-chi-minh-city",
     title: "Ho Chi Minh City",
+    region: "Asia",
     keywords:
       "Ho Chi Minh City travel guide, Best places in Ho Chi Minh City, Things to do in Saigon, Vietnamese street food, Historical sites in Ho Chi Minh City, Saigon souvenirs, Ben Thanh Market, Saigon culture, Ho Chi Minh attractions, Vietnam urban travel",
     summary:
@@ -2630,6 +2685,7 @@ export const posts = [
   {
     slug: "discover-athens",
     title: "Athens",
+    region: "Europe",
     keywords:
       "Athens travel guide, Best areas in Athens, Athens historical sites, Greek food in Athens, Athens souvenirs, Acropolis tour, Plaka district Athens, Greek olive oil, Things to do in Athens, Ancient ruins Greece",
     summary:
@@ -2683,6 +2739,7 @@ export const posts = [
   {
     slug: "discover-split",
     title: "Split",
+    region: "Europe",
     keywords:
       "Split travel guide, Best areas in Split Croatia, Diocletian’s Palace, Croatian food Split, Souvenirs from Split, Split Old Town, Beaches in Split, Split historical sites, Dalmatian coast cities, What to eat in Split",
     summary:
@@ -2736,6 +2793,7 @@ export const posts = [
   {
     slug: "discover-cancun",
     title: "Cancun",
+    region: "North America",
     keywords:
       "Cancun travel guide, Best areas in Cancun Mexico, Cancun beaches, Mexican food Cancun, Souvenirs from Cancun, Cancun Hotel Zone, Isla Mujeres, Cancun historical sites, Yucatan Peninsula cities, What to eat in Cancun",
     summary:
@@ -2789,6 +2847,7 @@ export const posts = [
   {
     slug: "discover-playa-del-carmen",
     title: "Playa del Carmen",
+    region: "North America",
     keywords:
       "Playa del Carmen travel guide, Best areas in Playa del Carmen Mexico, Riviera Maya beaches, Mexican food Playa del Carmen, Souvenirs from Playa del Carmen, Quinta Avenida, Xcaret Park, Playa del Carmen historical sites, Yucatan Peninsula cities, What to eat in Playa del Carmen",
     summary:
@@ -2842,6 +2901,7 @@ export const posts = [
   {
     slug: "discover-kuala-lumpur",
     title: "Kuala Lumpur",
+    region: "Asia",
     keywords:
       "Kuala Lumpur travel guide, Best areas in Kuala Lumpur Malaysia, Kuala Lumpur shopping, Malaysian food Kuala Lumpur, Souvenirs from Kuala Lumpur, Petronas Towers, Batu Caves, Kuala Lumpur historical sites, What to eat in Kuala Lumpur",
     summary:
@@ -2895,6 +2955,7 @@ export const posts = [
   {
     slug: "discover-mumbai",
     title: "Mumbai",
+    region: "Asia",
     keywords:
       "Mumbai travel guide, Best areas in Mumbai India, Mumbai shopping, Indian food Mumbai, Souvenirs from Mumbai, Gateway of India, Elephanta Caves, Mumbai historical sites, What to eat in Mumbai",
     summary:
@@ -2948,6 +3009,7 @@ export const posts = [
   {
     slug: "discover-london",
     title: "London",
+    region: "Europe",
     keywords:
       "London travel guide, Best areas in London, London shopping, British food London, Souvenirs from London, Big Ben, Buckingham Palace, Tower of London, London historical sites, What to eat in London",
     summary:
@@ -3001,6 +3063,7 @@ export const posts = [
   {
     slug: "discover-stockholm",
     title: "Stockholm",
+    region: "Europe",
     keywords:
       "Stockholm travel guide, Best areas in Stockholm, Stockholm shopping, Swedish food, Souvenirs from Stockholm, Gamla Stan, Vasa Museum, Royal Palace Stockholm, Stockholm historical sites, What to eat in Stockholm",
     summary:
@@ -3054,6 +3117,7 @@ export const posts = [
   {
     slug: "discover-brugge",
     title: "Brugge",
+    region: "Europe",
     keywords:
       "Brugge travel guide, Best areas in Bruges Belgium, Bruges canals, Belgian food Bruges, Souvenirs from Bruges, Bruges Old Town, Markt Square, Bruges historical sites, Flemish cities, What to eat in Bruges",
     summary:
@@ -3107,6 +3171,7 @@ export const posts = [
   {
     slug: "discover-bergen",
     title: "Bergen",
+    region: "Europe",
     keywords:
       "Bergen travel guide, Best areas in Bergen Norway, Bergen fjords, Norwegian food Bergen, Souvenirs from Bergen, Bryggen Wharf, Mount Floyen, Bergen historical sites, Fjord cities, What to eat in Bergen",
     summary:
@@ -3160,6 +3225,7 @@ export const posts = [
   {
     slug: "discover-flam",
     title: "Flam",
+    region: "Europe",
     keywords:
       "Flam travel guide, Best areas in Flam Norway, Flam Railway, Norwegian food Flam, Souvenirs from Flam, Aurlandsfjord, Flam historical sites, Fjord villages, What to eat in Flam",
     summary:
@@ -3213,6 +3279,7 @@ export const posts = [
   {
     slug: "discover-malaga",
     title: "Malaga",
+    region: "Europe",
     keywords:
       "Malaga travel guide, Best areas in Malaga Spain, Costa del Sol, Spanish food Malaga, Souvenirs from Malaga, Malaga Old Town, Picasso Museum Malaga, Malaga historical sites, Andalusian cities, What to eat in Malaga",
     summary:
@@ -3266,6 +3333,7 @@ export const posts = [
   {
     slug: "discover-prague",
     title: "Prague",
+    region: "Europe",
     keywords:
       "Prague travel guide, Best areas in Prague, Czech Republic tourism, Czech food, Souvenirs from Prague, Prague Old Town, Prague Castle, Charles Bridge, Historical sites Prague, What to eat in Prague",
     summary:
@@ -3319,6 +3387,7 @@ export const posts = [
   {
     slug: "discover-ella",
     title: "Ella",
+    region: "Asia",
     keywords:
       "Ella travel guide, Best areas in Ella Sri Lanka, Sri Lankan tea plantations, Ella foods, Souvenirs from Ella, Little Adam’s Peak, Nine Arches Bridge, Historical sites Ella, What to eat in Ella, Ella attractions",
     summary:
@@ -3372,6 +3441,7 @@ export const posts = [
   {
     slug: "discover-shenzhen",
     title: "Shenzhen",
+    region: "Asia",
     keywords:
       "Shenzhen travel guide, Best areas in Shenzhen China, Shenzhen tech city, Chinese food Shenzhen, Souvenirs from Shenzhen, Nanshan district, OCT Loft, Shenzhen historical sites, What to eat in Shenzhen, Guangdong culture",
     summary:
@@ -3425,6 +3495,7 @@ export const posts = [
   {
     slug: "discover-kilkenny",
     title: "Kilkenny",
+    region: "Europe",
     keywords:
       "Kilkenny travel guide, Best areas in Kilkenny Ireland, Kilkenny Castle, Irish food Kilkenny, Souvenirs from Kilkenny, Medieval Mile, St. Canice’s Cathedral, Kilkenny historical sites, What to eat in Kilkenny, Irish craft products",
     summary:
@@ -3478,6 +3549,7 @@ export const posts = [
   {
     slug: "discover-hamburg",
     title: "Hamburg",
+    region: "Europe",
     keywords:
       "Hamburg travel guide, Best areas in Hamburg Germany, Hamburg Port, German food Hamburg, Souvenirs from Hamburg, Reeperbahn, Speicherstadt, Hamburg historical sites, Elbphilharmonie, What to eat in Hamburg",
     summary:
@@ -3531,6 +3603,7 @@ export const posts = [
   {
     slug: "discover-canggu",
     title: "Canggu",
+    region: "Asia",
     keywords:
       "Canggu travel guide, Best areas in Canggu Bali, Bali surf spots, Indonesian food Canggu, Souvenirs from Canggu, Canggu beaches, Tanah Lot Temple, Bali historical sites, Canggu cafes, What to eat in Canggu",
     summary:
@@ -3584,6 +3657,7 @@ export const posts = [
   {
     slug: "discover-sevilla",
     title: "Sevilla",
+    region: "Europe",
     keywords:
       "Seville travel guide, Best areas in Seville, Sevilla attractions, Andalusian food, Spanish souvenirs, Seville tapas, Flamenco culture, Seville Cathedral, Plaza de Espana, Alcazar of Seville, What to eat in Seville",
     summary:
@@ -3637,6 +3711,7 @@ export const posts = [
   {
     slug: "discover-valencia",
     title: "Valencia",
+    region: "Europe",
     keywords:
       "Valencia travel guide, Best areas in Valencia Spain, Valencia beaches, Valencian food, Paella Valencia, Spanish souvenirs, City of Arts and Sciences, Valencia Old Town, Turia Gardens, What to eat in Valencia",
     summary:
@@ -3690,6 +3765,7 @@ export const posts = [
   {
     slug: "discover-krakow",
     title: "Krakow",
+    region: "Europe",
     keywords:
       "Krakow travel guide, Best areas in Krakow Poland, Wawel Castle, Polish food Krakow, Souvenirs from Krakow, Krakow Old Town, Kazimierz district, Krakow historical sites, Lesser Poland cities, What to eat in Krakow",
     summary:
@@ -3743,6 +3819,7 @@ export const posts = [
   {
     slug: "discover-cape-town",
     title: "Cape Town",
+    region: "Africa",
     keywords:
       "Cape Town travel guide, Best areas in Cape Town, Table Mountain, South African food Cape Town, Souvenirs from Cape Town, Cape Town beaches, V&A Waterfront, Cape Town historical sites, Western Cape tourism, What to eat in Cape Town",
     summary:
@@ -3796,6 +3873,7 @@ export const posts = [
   {
     slug: "discover-boracay",
     title: "Boracay",
+    region: "Asia",
     keywords:
       "Boracay travel guide, Best areas in Boracay Philippines, White Beach Boracay, Boracay island food, Souvenirs from Boracay, Boracay beaches, Ariel’s Point, Boracay historical sites, What to eat in Boracay, Filipino island cuisine",
     summary:
@@ -3849,6 +3927,7 @@ export const posts = [
   {
     slug: "discover-tbilisi",
     title: "Tbilisi",
+    region: "Asia",
     keywords:
       "Tbilisi travel guide, Best areas in Tbilisi Georgia, Tbilisi Old Town, Georgian food Tbilisi, Souvenirs from Tbilisi, Narikala Fortress, Tbilisi historical sites, What to eat in Tbilisi, Georgian wine, Sulfur baths Tbilisi",
     summary:
@@ -3902,6 +3981,7 @@ export const posts = [
   {
     slug: "discover-montevideo",
     title: "Montevideo",
+    region: "South America",
     keywords:
       "Montevideo travel guide, Best areas in Montevideo Uruguay, Montevideo Old Town, Uruguayan food Montevideo, Souvenirs from Montevideo, Rambla Montevideo, Montevideo historical sites, What to eat in Montevideo, Uruguay culture, Ciudad Vieja",
     summary:
@@ -3955,6 +4035,7 @@ export const posts = [
   {
     slug: "discover-bahamas",
     title: "Bahamas",
+    region: "North America",
     keywords:
       "Bahamas travel guide, Best islands in Bahamas, Nassau attractions, Bahamian food, Souvenirs from Bahamas, Bahamas beaches, Caribbean islands, Bahamas historical sites, What to eat in Bahamas, Exuma travel",
     summary:
@@ -4008,6 +4089,7 @@ export const posts = [
   {
     slug: "does-airhelp-really-pay-out",
     title: "Does AirHelp Really Pay Out?",
+    region: null,
     keywords:
       "Does AirHelp really pay, AirHelp review, AirHelp payout proof, Is AirHelp legit, AirHelp compensation claims, Flight delay compensation, AirHelp trustpilot, AirHelp refund experience, AirHelp affiliate SEO article, AirHelp customer reviews",
     summary:
@@ -4087,6 +4169,7 @@ export const posts = [
   {
     slug: "discover-lima",
     title: "Lima",
+    region: "South America",
     keywords:
       "Lima travel guide, Best areas in Lima Peru, Lima food guide, Peruvian cuisine Lima, Souvenirs from Lima, Miraflores Lima, Barranco district, Lima historical sites, What to eat in Lima, Peru travel destinations",
     summary:
@@ -4140,6 +4223,7 @@ export const posts = [
   {
     slug: "discover-fethiye",
     title: "Fethiye",
+    region: "Europe",
     keywords:
       "Fethiye travel guide, Best areas in Fethiye Turkiye, Oludeniz beach, Fethiye food guide, Souvenirs from Fethiye, Lycian ruins, Fethiye historical sites, What to eat in Fethiye, Turkish Riviera, Fethiye attractions",
     summary:
@@ -4193,6 +4277,7 @@ export const posts = [
   {
     slug: "discover-st-petersburg",
     title: "St. Petersburg",
+    region: "Europe",
     keywords:
       "St Petersburg travel guide, Best areas in St Petersburg Russia, Hermitage Museum, Russian food St Petersburg, Souvenirs from St Petersburg, Nevsky Prospekt, St Petersburg historical sites, White Nights festival, What to eat in St Petersburg, Russian cultural capital",
     summary:
@@ -4246,6 +4331,7 @@ export const posts = [
   {
     slug: "discover-capri",
     title: "Capri",
+    region: "Europe",
     keywords:
       "Capri travel guide, Best areas in Capri Italy, Blue Grotto Capri, Capri food guide, Souvenirs from Capri, Capri island attractions, Capri historical sites, What to eat in Capri, Amalfi Coast islands, Capri luxury travel",
     summary:
@@ -4299,6 +4385,7 @@ export const posts = [
   {
     slug: "discover-curacao",
     title: "Curacao",
+    region: "North America",
     keywords:
       "Curacao travel guide, Best areas in Curacao, Willemstad attractions, Curacao food guide, Souvenirs from Curacao, Caribbean islands travel, Curacao historical sites, What to eat in Curacao, Dutch Caribbean, Curacao beaches",
     summary:
@@ -4352,6 +4439,7 @@ export const posts = [
   {
     slug: "discover-kathmandu",
     title: "Kathmandu",
+    region: "Asia",
     keywords:
       "Kathmandu travel guide, Best areas in Kathmandu Nepal, Kathmandu Durbar Square, Nepalese food Kathmandu, Souvenirs from Kathmandu, Thamel Kathmandu, Kathmandu historical sites, What to eat in Kathmandu, Nepal tourism, UNESCO sites Kathmandu",
     summary:
@@ -4405,6 +4493,7 @@ export const posts = [
   {
     slug: "discover-madrid",
     title: "Madrid",
+    region: "Europe",
     keywords:
       "Madrid travel guide, Best areas in Madrid Spain, Madrid food guide, Spanish cuisine Madrid, Souvenirs from Madrid, Gran Via Madrid, Madrid historical sites, What to eat in Madrid, Spain capital travel, Retiro Park Madrid",
     summary:
@@ -4458,6 +4547,7 @@ export const posts = [
   {
     slug: "discover-rabat",
     title: "Rabat",
+    region: "Africa",
     keywords:
       "Rabat travel guide, Best areas in Rabat Morocco, Hassan Tower Rabat, Moroccan food Rabat, Souvenirs from Rabat, Kasbah of the Udayas, Rabat historical sites, What to eat in Rabat, Morocco capital, Rabat attractions",
     summary:
@@ -4511,6 +4601,7 @@ export const posts = [
   {
     slug: "discover-helsinki",
     title: "Helsinki",
+    region: "Europe",
     keywords:
       "Helsinki travel guide, Best areas in Helsinki Finland, Helsinki food guide, Finnish cuisine Helsinki, Souvenirs from Helsinki, Senate Square Helsinki, Helsinki historical sites, What to eat in Helsinki, Finland travel, Design District Helsinki",
     summary:
@@ -4564,6 +4655,7 @@ export const posts = [
   {
     slug: "discover-hallstatt",
     title: "Hallstatt",
+    region: "Europe",
     keywords:
       "Hallstatt travel guide, Best areas in Hallstatt Austria, Hallstatt Lake, Hallstatt Skywalk, Austrian food Hallstatt, Souvenirs from Hallstatt, Hallstatt historical sites, What to eat in Hallstatt, Salzkammergut travel, Hallstatt attractions",
     summary:
@@ -4617,6 +4709,7 @@ export const posts = [
   {
     slug: "discover-saint-tropez",
     title: "St. Tropez",
+    region: "Europe",
     keywords:
       "Saint-Tropez travel guide, Best areas in Saint-Tropez France, French Riviera, Saint-Tropez beaches, Provencal food Saint-Tropez, Souvenirs from Saint-Tropez, Saint-Tropez historical sites, What to eat in Saint-Tropez, Cote d'Azur travel, Port of Saint-Tropez",
     summary:
@@ -4670,6 +4763,7 @@ export const posts = [
   {
     slug: "discover-como",
     title: "Como",
+    region: "Europe",
     keywords:
       "Como travel guide, Best areas in Como Italy, Lake Como travel, Como food guide, Italian cuisine Como, Souvenirs from Como, Como historical sites, What to eat in Como, Lake Como towns, Como attractions",
     summary:
@@ -4683,6 +4777,7 @@ export const posts = [
   {
     slug: "discover-porto",
     title: "Porto",
+    region: "Europe",
     keywords: "Porto travel guide, Best areas in Porto Portugal, Ribeira Porto, Porto food guide, Portuguese cuisine Porto, Souvenirs from Porto, Porto historical sites, What to eat in Porto, Douro Valley travel, Porto attractions",
     summary: "Porto, Portugal’s atmospheric northern city, combines colorful riverside streets, historic architecture, world-famous port wine, and delicious Portuguese cuisine. From the UNESCO-listed Ribeira district to grand churches and iconic bridges, Porto offers an unforgettable blend of history, culture, and local charm.",
     metaDescription: "Porto travel guide: Ribeira district, port wine cellars, Livraria Lello, azulejo churches and Portuguese food in northern Portugal.",
@@ -4733,6 +4828,7 @@ export const posts = [
   {
     slug: "discover-galapagos",
     title: "Galapagos",
+    region: "South America",
     keywords: "Galapagos travel guide, Best areas in Galapagos, Galapagos Islands Ecuador, Galapagos food guide, Galapagos souvenirs, Galapagos wildlife, Galapagos historical sites, What to eat in Galapagos, Galapagos attractions, Ecuador travel",
     summary: "Discover the Galapagos Islands, a remarkable Ecuadorian destination known for extraordinary wildlife, volcanic landscapes, pristine beaches, and unique island communities shaped by centuries of exploration and conservation.",
     metaDescription: "Galapagos travel guide: unique wildlife, volcanic landscapes, pristine beaches, island hopping tips and local food in Ecuador.",
@@ -4784,6 +4880,7 @@ export const posts = [
     {
       slug: "discover-seoul",
       title: "Seoul",
+      region: "Asia",
       keywords: "Seoul travel guide, Best areas in Seoul South Korea, Seoul food guide, Korean food Seoul, Souvenirs from Seoul, Seoul historical sites, What to eat in Seoul, Bukchon Hanok Village, Gyeongbokgung Palace, Myeongdong Seoul, Hongdae Seoul",
       summary: "Seoul, South Korea’s dynamic capital, combines centuries-old palaces and traditional neighborhoods with cutting-edge fashion, technology, and vibrant pop culture. From historic royal sites to bustling markets and world-famous Korean cuisine, Seoul offers an exciting blend of tradition and modern city life.",
       metaDescription: "Seoul travel guide: Gyeongbokgung Palace, Bukchon Hanok Village, markets, K-pop culture and Korean food in South Korea's capital.",
@@ -4834,6 +4931,7 @@ export const posts = [
     {
       slug: "discover-penang",
       title: "Penang",
+      region: "Asia",
       keywords: "Penang travel guide, Best areas in Penang Malaysia, George Town Penang, Penang food guide, Malaysian cuisine Penang, Souvenirs from Penang, Penang historical sites, What to eat in Penang, Penang attractions, George Town UNESCO",
       summary: "Penang, a vibrant Malaysian destination celebrated for its multicultural heritage, UNESCO-listed George Town, colorful street art, historic architecture, lively markets, and some of Malaysia’s most distinctive street food.",
       metaDescription: "Penang travel guide: UNESCO-listed George Town, street art, heritage architecture, markets and Malaysia's best street food.",
@@ -4885,6 +4983,7 @@ export const posts = [
     {
       slug: "discover-baku",
       title: "Baku",
+      region: "Asia",
       keywords: "Baku travel guide, Best areas in Baku Azerbaijan, Baku Old City, Icherisheher, Azerbaijani food Baku, Souvenirs from Baku, Baku historical sites, What to eat in Baku, Flame Towers, Baku Boulevard, Maiden Tower Baku",
       summary: "Baku, Azerbaijan’s captivating capital on the Caspian Sea, where a UNESCO-listed walled Old City sits beside futuristic skyscrapers, elegant boulevards, lively tea houses, and a rich culinary tradition shaped by the Silk Road.",
       metaDescription: "Baku travel guide: UNESCO Old City, Flame Towers, Caspian boulevard, tea houses and Azerbaijani food in Azerbaijan's capital.",
@@ -4936,6 +5035,7 @@ export const posts = [
     {
       slug: "discover-zagreb",
       title: "Zagreb",
+      region: "Europe",
       keywords: "Zagreb travel guide, Best areas in Zagreb Croatia, Zagreb Upper Town, Gornji Grad, Croatian food Zagreb, Souvenirs from Zagreb, Zagreb historical sites, What to eat in Zagreb, Dolac Market, Zagreb Cathedral, St. Mark's Church Zagreb, Advent in Zagreb",
       summary: "Zagreb, Croatia’s charming capital, where a medieval Upper Town of gas-lit lanes and red-roofed churches meets an elegant Austro-Hungarian Lower Town filled with parks, museums, open-air markets, and a lively cafe culture.",
       metaDescription: "Zagreb travel guide: medieval Upper Town, St. Mark's Church, Dolac Market, cafe culture and hearty Croatian food in Croatia's capital.",
@@ -4988,6 +5088,7 @@ export const posts = [
     {
       slug: "discover-tashkent",
       title: "Tashkent",
+      region: "Asia",
       keywords: "Tashkent travel guide, Best areas in Tashkent Uzbekistan, Chorsu Bazaar, Tashkent Metro, Hazrati Imam Complex, Uzbek food Tashkent, What to eat in Tashkent, Plov Center Tashkent, Souvenirs from Tashkent, Tashkent historical sites, Amir Timur Square, Silk Road Uzbekistan",
       summary: "Tashkent, Uzbekistan’s vibrant capital, where Silk Road heritage, turquoise-domed madrasas, and bustling bazaars meet wide Soviet-era boulevards, palace-like metro stations, and some of the most generous hospitality in Central Asia.",
       metaDescription: "Tashkent travel guide: Chorsu Bazaar, Hazrati Imam Complex, the stunning Tashkent Metro, plov and Uzbek cuisine in Uzbekistan's capital.",
@@ -5041,6 +5142,7 @@ export const posts = [
     {
       slug: "discover-blue-lagoon",
       title: "Blue Lagoon",
+      region: "Europe",
       keywords: "Blue Lagoon Iceland travel guide, Blue Lagoon tickets, Blue Lagoon from Reykjavik, Blue Lagoon from Keflavik Airport, Silica mud mask, Reykjanes Peninsula, Grindavik, Bridge Between Continents, Icelandic food, Lava Restaurant Blue Lagoon, Geothermal spa Iceland, Things to do near Blue Lagoon",
       summary: "The Blue Lagoon, Iceland’s most famous geothermal spa, where milky-blue, mineral-rich waters steam among black lava fields on the Reykjanes Peninsula, just minutes from Keflavik Airport and a short drive from Reykjavik.",
       metaDescription: "Blue Lagoon Iceland travel guide: silica mud masks, geothermal waters, the Reykjanes Peninsula, Icelandic food and nearby sights.",
@@ -5094,6 +5196,7 @@ export const posts = [
     {
       slug: "discover-tibet",
       title: "Tibet",
+      region: "Asia",
       keywords: "Tibet travel guide, Lhasa travel, Potala Palace, Jokhang Temple, Barkhor Street, Tibet travel permit, Mount Everest Base Camp Tibet, Namtso Lake, Yamdrok Lake, Tibetan food, Yak butter tea, Momo, Things to do in Tibet, Best time to visit Tibet",
       summary: "Tibet, the “Roof of the World”, where golden monasteries rise above windswept valleys, prayer flags flutter against snow-capped Himalayan peaks, and ancient Buddhist traditions shape everyday life at more than 3,600 meters above sea level.",
       metaDescription: "Tibet travel guide: Lhasa, the Potala Palace, Everest Base Camp, sacred lakes, Tibetan food, souvenirs and travel permit tips.",
@@ -5150,6 +5253,7 @@ export const posts = [
     {
       slug: "discover-dalyan",
       title: "Dalyan",
+      region: "Europe",
       keywords: "Dalyan travel guide, Dalyan Turkiye, Kaunos rock tombs, Iztuzu Beach, Caretta caretta turtles, Dalyan river boat tour, Sultaniye hot springs, Koycegiz Lake, Dalyan mud baths, Dalyan blue crab, Things to do in Dalyan, Best time to visit Dalyan",
       summary: "Dalyan, a peaceful riverside town on Turkiye’s Aegean–Mediterranean coast, where ancient Lycian rock tombs glow above reed-lined waters, loggerhead turtles nest on a golden beach, and wooden boats drift lazily between lake and sea.",
       metaDescription: "Dalyan travel guide: Kaunos rock tombs, Iztuzu Turtle Beach, river boat tours, mud baths, local food, souvenirs and travel tips.",
@@ -5204,6 +5308,7 @@ export const posts = [
     {
       slug: "discover-marrakech",
       title: "Marrakech",
+      region: "Africa",
       keywords: "Marrakech travel guide, Marrakech Morocco, Jemaa el-Fnaa, Marrakech medina souks, Majorelle Garden, Bahia Palace, Koutoubia Mosque, Moroccan food Marrakech, Marrakech riads, Atlas Mountains day trip, Things to do in Marrakech, Best time to visit Marrakech",
       summary: "Marrakech, Morocco’s legendary Red City, where snake charmers and storytellers fill Jemaa el-Fnaa, labyrinthine souks glow with lanterns and spices, and tranquil riads and gardens hide behind ancient pink walls at the foot of the snow-capped Atlas Mountains.",
       metaDescription: "Marrakech travel guide: Jemaa el-Fnaa, medina souks, Majorelle Garden, Bahia Palace, Moroccan food, souvenirs and travel tips.",
@@ -5259,6 +5364,7 @@ export const posts = [
     {
       slug: "discover-los-angeles",
       title: "Los Angeles",
+      region: "North America",
       keywords: "Los Angeles travel guide, LA travel, Hollywood Walk of Fame, Hollywood Sign, Santa Monica Pier, Venice Beach, Griffith Observatory, Getty Center, Los Angeles food, Best tacos in LA, Things to do in Los Angeles, Best time to visit Los Angeles",
       summary: "Los Angeles, the sun-soaked City of Angels on California’s Pacific coast, where Hollywood glamour meets palm-lined beaches, world-class museums sit beside taco trucks, and every neighborhood feels like a different city under the same endless blue sky.",
       metaDescription: "Los Angeles travel guide: Hollywood, Santa Monica, Venice Beach, Griffith Observatory, the Getty, LA food, souvenirs and travel tips.",
@@ -5314,6 +5420,7 @@ export const posts = [
     {
       slug: "discover-ibiza",
       title: "Ibiza",
+      region: "Europe",
       keywords: "Ibiza travel guide, Ibiza Spain, Dalt Vila, Ibiza beaches, Cala Comte, Es Vedra, Ibiza nightlife, Sant Antoni sunset, Las Dalias hippy market, Ibiza food, Things to do in Ibiza, Best time to visit Ibiza",
       summary: "Ibiza, Spain’s legendary White Isle in the Balearic Sea, where a UNESCO-listed fortress town rises above the harbor, turquoise coves hide beneath pine-covered cliffs, and world-famous sunsets and superclubs share an island with quiet farmhouses and hippy markets.",
       metaDescription: "Ibiza travel guide: Dalt Vila, Cala Comte, Es Vedra, Sant Antoni sunsets, hippy markets, Ibicencan food, souvenirs and travel tips.",
@@ -5369,6 +5476,7 @@ export const posts = [
     {
       slug: "discover-belgrade",
       title: "Belgrade",
+      region: "Europe",
       keywords: "Belgrade travel guide, Belgrade Serbia, Kalemegdan Fortress, Skadarlija, Knez Mihailova Street, Belgrade nightlife, splavovi, Zemun, Temple of Saint Sava, Serbian food, Things to do in Belgrade, Best time to visit Belgrade",
       summary: "Belgrade, Serbia’s energetic capital at the meeting point of the Sava and Danube rivers, where an ancient fortress watches over the water, bohemian cobbled streets fill with music, and legendary river-barge clubs keep the city awake until sunrise.",
       metaDescription: "Belgrade travel guide: Kalemegdan Fortress, Skadarlija, Zemun, Temple of Saint Sava, river nightlife, Serbian food, souvenirs and travel tips.",
@@ -5425,6 +5533,7 @@ export const posts = [
     {
       slug: "discover-lanzhou",
       title: "Lanzhou",
+      region: "Asia",
       keywords: "Lanzhou travel guide, Lanzhou China, Gansu, Yellow River, Lanzhou beef noodles, Zhongshan Bridge, Baita Mountain, Silk Road, Bingling Temple, Mother Yellow River Statue, Things to do in Lanzhou, Best time to visit Lanzhou",
       summary: "Lanzhou, the capital of China’s Gansu Province and the only provincial capital the Yellow River flows through, a historic Silk Road gateway famous for its hand-pulled beef noodles, riverside parks, and ancient Buddhist grottoes hidden among dramatic canyons.",
       metaDescription: "Lanzhou travel guide: Yellow River, Zhongshan Bridge, Baita Mountain, Bingling Temple, beef noodles, Gansu food, souvenirs and travel tips.",
@@ -5480,6 +5589,7 @@ export const posts = [
     {
       slug: "discover-carthage",
       title: "Carthage",
+      region: "Africa",
       keywords: "Carthage travel guide, Carthage Tunisia, Ancient Carthage, Antonine Baths, Byrsa Hill, Punic Ports, Tophet of Salammbo, Sidi Bou Said, La Marsa, Tunisian food, Things to do in Carthage, Best time to visit Carthage",
       summary: "Carthage, the legendary city of Queen Dido and Hannibal on the Gulf of Tunis, where the ruins of a great Punic and Roman capital lie among seaside villas, blue-and-white villages, and Mediterranean beaches just outside Tunisia’s capital.",
       metaDescription: "Carthage travel guide: Byrsa Hill, Antonine Baths, Punic Ports, Roman villas, Sidi Bou Said, Tunisian food, souvenirs and travel tips.",
@@ -5536,6 +5646,7 @@ export const posts = [
     {
       slug: "discover-monte-carlo",
       title: "Monte Carlo",
+      region: "Europe",
       keywords: "Monte Carlo travel guide, Monte Carlo Monaco, Casino de Monte-Carlo, Hotel de Paris, Port Hercule, Monaco-Ville, Prince's Palace of Monaco, Oceanographic Museum, Larvotto Beach, Monaco Grand Prix, Monegasque food, Things to do in Monte Carlo, Best time to visit Monte Carlo",
       summary: "Monte Carlo, the glamorous heart of the Principality of Monaco on the French Riviera, where Belle Epoque palaces, a legendary casino, superyachts, and the Formula 1 street circuit meet clifftop views over the Mediterranean.",
       metaDescription: "Monte Carlo travel guide: Casino de Monte-Carlo, Port Hercule, Prince's Palace, Oceanographic Museum, Monegasque food, souvenirs and travel tips.",
@@ -5592,6 +5703,7 @@ export const posts = [
     {
       slug: "discover-laos",
       title: "Laos",
+      region: "Asia",
       keywords: "Laos travel guide, Luang Prabang, Vientiane, Vang Vieng, Kuang Si Falls, Plain of Jars, 4000 Islands, Si Phan Don, Wat Xieng Thong, Pha That Luang, Mekong River, Lao food, Laap, Things to do in Laos, Best time to visit Laos",
       summary: "Laos, the landlocked heart of Southeast Asia along the Mekong River, where gilded Buddhist temples, French colonial towns, misty limestone mountains, turquoise waterfalls, and a slow, gentle pace of life welcome every traveler.",
       metaDescription: "Laos travel guide: Luang Prabang, Vientiane, Vang Vieng, Kuang Si Falls, Plain of Jars, Lao food, souvenirs and travel tips.",
@@ -5648,6 +5760,7 @@ export const posts = [
     {
       slug: "discover-palawan",
       title: "Palawan",
+      region: "Asia",
       keywords: "Palawan travel guide, El Nido, Coron, Puerto Princesa, Puerto Princesa Underground River, Bacuit Bay, Kayangan Lake, Tubbataha Reefs, Port Barton, San Vicente Long Beach, Island hopping Palawan, Filipino food, Things to do in Palawan, Best time to visit Palawan",
       summary: "Palawan, the long, wild island province of the western Philippines, where towering limestone cliffs, hidden lagoons, white-sand beaches, shipwreck dives, and an extraordinary underground river make it one of the most beautiful islands in the world.",
       metaDescription: "Palawan travel guide: El Nido, Coron, Puerto Princesa Underground River, island hopping, Filipino food, souvenirs and travel tips.",
@@ -5704,6 +5817,7 @@ export const posts = [
     {
       slug: "discover-yokohama",
       title: "Yokohama",
+      region: "Asia",
       keywords: "Yokohama travel guide, Minato Mirai, Yokohama Chinatown, Sankeien Garden, Red Brick Warehouse, Yamashita Park, Cup Noodles Museum, Shin-Yokohama Ramen Museum, Motomachi, Yokohama Landmark Tower, Japanese food, Things to do in Yokohama, Best time to visit Yokohama",
       summary: "Yokohama, Japan’s second-largest city and historic port on Tokyo Bay, where a futuristic waterfront skyline, the country’s biggest Chinatown, Western-style hillside mansions, tranquil gardens, and a legendary ramen scene come together just a short train ride from Tokyo.",
       metaDescription: "Yokohama travel guide: Minato Mirai, Chinatown, Sankeien Garden, Red Brick Warehouse, ramen, Japanese food, souvenirs and travel tips.",
@@ -5760,6 +5874,7 @@ export const posts = [
     {
       slug: "discover-dakar",
       title: "Dakar",
+      region: "Africa",
       keywords: "Dakar travel guide, Senegal, Goree Island, African Renaissance Monument, Lac Rose, Les Almadies, Medina, Sandaga Market, Thieboudienne, Yassa, Senegalese food, Things to do in Dakar, Best time to visit Dakar",
       summary: "Dakar, the vibrant capital of Senegal on the westernmost tip of mainland Africa, where Atlantic surf breaks, colorful markets, a pulsing music scene, the moving history of Goree Island, and some of West Africa’s best food come together in one energetic city.",
       metaDescription: "Dakar travel guide: Goree Island, African Renaissance Monument, Lac Rose, Les Almadies, Senegalese food, souvenirs and travel tips.",
@@ -5816,6 +5931,7 @@ export const posts = [
     {
       slug: "discover-chefchaouen",
       title: "Chefchaouen",
+      region: "Africa",
       keywords: "Chefchaouen travel guide, Blue City Morocco, Chefchaouen medina, Outa el Hammam Square, Kasbah of Chefchaouen, Spanish Mosque, Ras El Maa, Akchour Waterfalls, Rif Mountains, Moroccan food, Things to do in Chefchaouen, Best time to visit Chefchaouen",
       summary: "Chefchaouen, Morocco’s famous Blue City in the Rif Mountains, where a maze of sky-blue alleys, a red-walled kasbah, mountain springs, handwoven blankets, and slow, peaceful days make it one of the most photogenic and relaxing towns in North Africa.",
       metaDescription: "Chefchaouen travel guide: the blue medina, Kasbah, Spanish Mosque, Akchour Waterfalls, Moroccan food, souvenirs and travel tips.",
@@ -5871,6 +5987,7 @@ export const posts = [
     {
       slug: "discover-samarkand",
       title: "Samarkand",
+      region: "Asia",
       keywords: "Samarkand travel guide, Uzbekistan, Registan, Gur-e-Amir, Shah-i-Zinda, Bibi-Khanym Mosque, Ulugh Beg Observatory, Siab Bazaar, Silk Road, Samarkand bread, Plov, Uzbek food, Things to do in Samarkand, Best time to visit Samarkand",
       summary: "Samarkand, one of the oldest cities in Central Asia and the jewel of the Silk Road, where turquoise domes, the majestic Registan, Timur’s mausoleum, colorful bazaars, and legendary Uzbek hospitality bring more than 2,500 years of history to life.",
       metaDescription: "Samarkand travel guide: Registan, Shah-i-Zinda, Gur-e-Amir, Silk Road history, Uzbek food, souvenirs and travel tips.",
@@ -5927,6 +6044,7 @@ export const posts = [
     {
       slug: "discover-matera",
       title: "Matera",
+      region: "Europe",
       keywords: "Matera travel guide, Sassi di Matera, Sasso Caveoso, Sasso Barisano, Matera Cathedral, Murgia Materana Park, Casa Grotta, rock churches, Basilicata, pane di Matera, Italian food, Things to do in Matera, Best time to visit Matera",
       summary: "Matera, the ancient cave city of southern Italy, where homes and churches carved into the rock, the honey-colored Sassi districts, frescoed rock churches, and hearty Basilicata cooking reveal one of the oldest continuously inhabited places on Earth.",
       metaDescription: "Matera travel guide: the Sassi, rock churches, Murgia Park, Matera Cathedral, Basilicata food, souvenirs and travel tips.",
@@ -5983,6 +6101,7 @@ export const posts = [
     {
       slug: "discover-ushuaia",
       title: "Ushuaia",
+      region: "South America",
       keywords: "Ushuaia travel guide, End of the World, Tierra del Fuego National Park, Beagle Channel, Les Eclaireurs Lighthouse, Martial Glacier, Laguna Esmeralda, End of the World Train, Maritime Museum, Antarctica cruises, king crab, Patagonian lamb, Things to do in Ushuaia, Best time to visit Ushuaia",
       summary: "Ushuaia, the southernmost city in the world at the tip of Argentine Patagonia, where snowy peaks meet the Beagle Channel, penguins and sea lions share the islands, a former prison tells stories of the frontier, and Antarctic expeditions begin.",
       metaDescription: "Ushuaia travel guide: Beagle Channel, Tierra del Fuego National Park, Les Eclaireurs Lighthouse, king crab, souvenirs and travel tips.",
@@ -6039,6 +6158,7 @@ export const posts = [
     {
       slug: "discover-hoi-an",
       title: "Hoi An",
+      region: "Asia",
       keywords: "Hoi An travel guide, Hoi An Ancient Town, Japanese Covered Bridge, Thu Bon River, Lantern Festival, An Bang Beach, My Son Sanctuary, Tra Que Village, Cao Lau, Banh Mi Phuong, Vietnamese food, Tailor shops, Things to do in Hoi An, Best time to visit Hoi An",
       summary: "Hoi An, the charming lantern-lit port town on Vietnam’s central coast, where yellow merchant houses, a historic Japanese bridge, riverside markets, custom tailors, golden beaches, and some of the country’s best street food come together.",
       metaDescription: "Hoi An travel guide: Ancient Town, Japanese Covered Bridge, lanterns, An Bang Beach, My Son, Vietnamese food, tailors and travel tips.",
@@ -6095,6 +6215,7 @@ export const posts = [
     {
       slug: "discover-cartagena",
       title: "Cartagena",
+      region: "South America",
       keywords: "Cartagena travel guide, Cartagena Colombia, Walled City, Getsemani, Castillo San Felipe de Barajas, Rosario Islands, Playa Blanca, Clock Tower, Bocagrande, Colombian food, Arepa de Huevo, Things to do in Cartagena, Best time to visit Cartagena",
       summary: "Cartagena, Colombia’s colorful Caribbean port city, where a walled colonial old town full of flower-covered balconies meets street art in Getsemaní, mighty Spanish fortresses, island beaches, and some of the liveliest food and music in South America.",
       metaDescription: "Cartagena travel guide: the Walled City, Getsemaní, Castillo San Felipe, Rosario Islands, Colombian food, souvenirs and travel tips.",
@@ -6151,6 +6272,7 @@ export const posts = [
     {
       slug: "discover-luang-prabang",
       title: "Luang Prabang",
+      region: "Asia",
       keywords: "Luang Prabang travel guide, Luang Prabang Laos, Wat Xieng Thong, Royal Palace Museum, Mount Phousi, Kuang Si Falls, Pak Ou Caves, Tak Bat alms giving, Mekong River, Night Market, Lao food, Things to do in Luang Prabang, Best time to visit Luang Prabang",
       summary: "Luang Prabang, the peaceful former royal capital of Laos, where golden temples, saffron-robed monks, French colonial houses, turquoise waterfalls, and the slow-flowing Mekong River create one of the most serene destinations in Southeast Asia.",
       metaDescription: "Luang Prabang travel guide: Wat Xieng Thong, Royal Palace, Mount Phousi, Kuang Si Falls, alms giving, Lao food and travel tips.",
@@ -6207,6 +6329,7 @@ export const posts = [
     {
       slug: "discover-valletta",
       title: "Valletta",
+      region: "Europe",
       keywords: "Valletta travel guide, Valletta Malta, St John's Co-Cathedral, Upper Barrakka Gardens, Grand Harbour, Three Cities, Fort St Elmo, Grand Master's Palace, Mdina, Gozo, Pastizzi, Maltese food, Things to do in Valletta, Best time to visit Valletta",
       summary: "Valletta, Malta’s tiny golden-stone capital, a fortified Baroque city built by the Knights of St John, with a cathedral that holds Caravaggio’s masterpiece, breathtaking harbor views, colorful balconies, and easy trips to Mdina, Gozo, and the Blue Lagoon.",
       metaDescription: "Valletta travel guide: St John's Co-Cathedral, Upper Barrakka Gardens, Grand Harbour, Three Cities, Maltese food, souvenirs and travel tips.",
@@ -6263,6 +6386,7 @@ export const posts = [
     {
       slug: "discover-mardin",
       title: "Mardin",
+      region: "Europe",
       keywords: "Mardin travel guide, Mardin Turkiye, Mardin old town, Mesopotamian plain, Deyrulzafaran Monastery, Zinciriye Madrasa, Kasimiye Madrasa, Grand Mosque of Mardin, Midyat, Mor Gabriel Monastery, Dara Ancient City, Turkish food, Things to do in Mardin, Best time to visit Mardin",
       summary: "Mardin, the honey-colored stone city of southeastern Türkiye, built on a hillside overlooking the endless Mesopotamian plain, where mosques, ancient Syriac monasteries, madrasas, and rooftop terraces tell the story of thousands of years of shared cultures.",
       metaDescription: "Mardin travel guide: old town, Grand Mosque, Zinciriye Madrasa, Deyrulzafaran Monastery, Midyat, Dara, local food and travel tips.",
@@ -6319,6 +6443,7 @@ export const posts = [
     {
       slug: "discover-tromso",
       title: "Tromso",
+      region: "Europe",
       keywords: "Tromso travel guide, Tromso Norway, Northern Lights, Arctic Cathedral, Fjellheisen cable car, Polaria, Polar Museum, Whale watching Tromso, Husky sledding, Sami culture, Kvaloya, Sommaroy, Lyngen Alps, Norwegian food, Things to do in Tromso, Best time to visit Tromso",
       summary: "Tromso, Norway’s vibrant Arctic city, one of the best places in the world to see the Northern Lights, where snowy fjords, the iconic Arctic Cathedral, whale safaris, husky sledding, Sami culture, and the midnight sun create unforgettable adventures.",
       metaDescription: "Tromso travel guide: Northern Lights, Arctic Cathedral, Fjellheisen cable car, whale watching, husky sledding, Norwegian food and travel tips.",
@@ -6375,6 +6500,7 @@ export const posts = [
     {
       slug: "discover-kyoto",
       title: "Kyoto",
+      region: "Asia",
       keywords: "Kyoto travel guide, Kyoto Japan, Fushimi Inari Taisha, Kinkaku-ji, Kiyomizu-dera, Arashiyama Bamboo Grove, Gion, Geisha district, Nijo Castle, Philosopher's Path, Nishiki Market, Kaiseki, Matcha, Things to do in Kyoto, Best time to visit Kyoto",
       summary: "Kyoto, Japan’s former imperial capital for more than a thousand years, where thousands of temples and shrines, the red torii gates of Fushimi Inari, the geisha streets of Gion, peaceful Zen gardens, and refined kaiseki cuisine reveal the traditional soul of Japan.",
       metaDescription: "Kyoto travel guide: Fushimi Inari, Kinkaku-ji, Kiyomizu-dera, Arashiyama, Gion, Japanese food, shopping and travel tips.",
@@ -6434,6 +6560,7 @@ export const posts = [
     {
       slug: "discover-quebec-city",
       title: "Quebec City",
+      region: "North America",
       keywords: "Quebec City travel guide, Quebec City Canada, Old Quebec, Chateau Frontenac, Petit-Champlain, Citadelle of Quebec, Plains of Abraham, Montmorency Falls, Ile d'Orleans, Quebec Winter Carnival, Poutine, Maple syrup, Things to do in Quebec City, Best time to visit Quebec City",
       summary: "Quebec City, the charming French-speaking capital of Quebec, where the fairytale Chateau Frontenac, the only fortified city walls north of Mexico, cobblestone streets of Petit-Champlain, maple treats, and a famous winter carnival bring a piece of old Europe to North America.",
       metaDescription: "Quebec City travel guide: Old Quebec, Chateau Frontenac, Petit-Champlain, Citadelle, Montmorency Falls, Quebec food, shopping and travel tips.",
@@ -6491,6 +6618,7 @@ export const posts = [
     {
       slug: "discover-cusco",
       title: "Cusco",
+      region: "South America",
       keywords: "Cusco travel guide, Cusco Peru, Machu Picchu, Sacred Valley, Plaza de Armas Cusco, San Blas, Sacsayhuaman, Qorikancha, Rainbow Mountain, Inca Empire, Inti Raymi, Peruvian food, Things to do in Cusco, Best time to visit Cusco",
       summary: "Cusco, the historic capital of the Inca Empire high in the Peruvian Andes, where massive Inca stone walls meet colonial churches, colorful markets sell alpaca textiles, and the Sacred Valley and Machu Picchu are just a train ride away.",
       metaDescription: "Cusco travel guide: Machu Picchu, Sacred Valley, Plaza de Armas, Sacsayhuaman, Qorikancha, Rainbow Mountain, Peruvian food and travel tips.",
@@ -6548,6 +6676,7 @@ export const posts = [
     {
       slug: "discover-cairo",
       title: "Cairo",
+      region: "Africa",
       keywords: "Cairo travel guide, Cairo Egypt, Pyramids of Giza, Great Sphinx, Grand Egyptian Museum, Egyptian Museum, Khan el-Khalili, Islamic Cairo, Coptic Cairo, Citadel of Saladin, Nile felucca, Koshari, Egyptian food, Things to do in Cairo, Best time to visit Cairo",
       summary: "Cairo, Egypt’s vast and vibrant capital on the Nile, where the Pyramids of Giza and the Great Sphinx rise at the edge of the city, the medieval lanes of Islamic Cairo hide grand mosques and bustling bazaars, and the treasures of Tutankhamun await in world-class museums.",
       metaDescription: "Cairo travel guide: Pyramids of Giza, Sphinx, Grand Egyptian Museum, Khan el-Khalili, Islamic and Coptic Cairo, Egyptian food and travel tips.",
@@ -6606,6 +6735,7 @@ export const posts = [
     {
       slug: "discover-edinburgh",
       title: "Edinburgh",
+      region: "Europe",
       keywords: "Edinburgh travel guide, Edinburgh Scotland, Edinburgh Castle, Royal Mile, Arthur's Seat, Palace of Holyroodhouse, Calton Hill, Edinburgh Festival Fringe, Hogmanay, Old Town, New Town, Dean Village, Scotch whisky, Haggis, Things to do in Edinburgh, Best time to visit Edinburgh",
       summary: "Edinburgh, Scotland’s historic capital, where a medieval castle crowns an ancient volcano, the Royal Mile links the castle to a royal palace, Georgian streets fill the New Town, and the world’s largest arts festival takes over the city every August.",
       metaDescription: "Edinburgh travel guide: Edinburgh Castle, Royal Mile, Arthur's Seat, Holyroodhouse, festivals, Scottish food, whisky and travel tips.",
@@ -6663,6 +6793,7 @@ export const posts = [
     {
       slug: "discover-budapest",
       title: "Budapest",
+      region: "Europe",
       keywords: "Budapest travel guide, Budapest Hungary, Hungarian Parliament Building, Buda Castle, Fisherman's Bastion, Chain Bridge, Szechenyi Thermal Bath, Danube River, Ruin bars, Jewish Quarter, Hungarian goulash, Things to do in Budapest, Best time to visit Budapest",
       summary: "Budapest, Hungary's grand capital on the Danube, where the hills of Buda meet the boulevards of Pest, thermal baths steam year-round, and the Hungarian Parliament Building lights up the river at night.",
       metaDescription: "Budapest travel guide: Hungarian Parliament, Buda Castle, Fisherman's Bastion, thermal baths, ruin bars, Hungarian food and travel tips.",
@@ -6721,6 +6852,7 @@ export const posts = [
     {
       slug: "discover-jaipur",
       title: "Jaipur",
+      region: "Asia",
       keywords: "Jaipur travel guide, Jaipur India, Pink City, Rajasthan, Amber Fort, Hawa Mahal, City Palace Jaipur, Jantar Mantar, Nahargarh Fort, Jal Mahal, Johari Bazaar, Block printing, Dal baati churma, Things to do in Jaipur, Best time to visit Jaipur",
       summary: "Jaipur, the Pink City and capital of Rajasthan, where the honeycomb facade of Hawa Mahal overlooks busy bazaars, Amber Fort rises above the hills, and royal palaces tell the story of the Rajput maharajas.",
       metaDescription: "Jaipur travel guide: Amber Fort, Hawa Mahal, City Palace, Jantar Mantar, bazaars, Rajasthani food, shopping and travel tips.",
@@ -6778,6 +6910,7 @@ export const posts = [
     {
       slug: "discover-queenstown",
       title: "Queenstown",
+      region: "Oceania",
       keywords: "Queenstown travel guide, Queenstown New Zealand, Lake Wakatipu, The Remarkables, Skyline Gondola, Bungy jumping, Kawarau Bridge, Shotover Jet, Milford Sound, Arrowtown, Glenorchy, Coronet Peak, Fergburger, Things to do in Queenstown, Best time to visit Queenstown",
       summary: "Queenstown, New Zealand's adventure capital on the shores of Lake Wakatipu, where the jagged peaks of The Remarkables meet bungy jumps, jet boats, ski fields, vineyards, and some of the most spectacular scenery in the world.",
       metaDescription: "Queenstown travel guide: Lake Wakatipu, Skyline Gondola, bungy jumping, Milford Sound, Arrowtown, skiing, local food and travel tips.",
@@ -6835,6 +6968,7 @@ export const posts = [
     {
       slug: "discover-buenos-aires",
       title: "Buenos Aires",
+      region: "South America",
       keywords: "Buenos Aires travel guide, Buenos Aires Argentina, Tango, San Telmo, La Boca, Caminito, Recoleta Cemetery, Palermo, Teatro Colon, Obelisco, Casa Rosada, Plaza de Mayo, Asado, Malbec, Things to do in Buenos Aires, Best time to visit Buenos Aires",
       summary: "Buenos Aires, Argentina's passionate capital on the Rio de la Plata, where tango dancers fill the streets of San Telmo, grand boulevards recall Paris, and long dinners of steak and Malbec stretch late into the night.",
       metaDescription: "Buenos Aires travel guide: San Telmo, La Boca, Recoleta, Palermo, Teatro Colon, tango, Argentine food, shopping and travel tips.",
@@ -6893,6 +7027,7 @@ export const posts = [
     {
       slug: "discover-nairobi",
       title: "Nairobi",
+      region: "Africa",
       keywords: "Nairobi travel guide, Nairobi Kenya, Nairobi National Park, Giraffe Centre, Sheldrick Wildlife Trust, Karen Blixen Museum, Nairobi National Museum, Karura Forest, Maasai Market, Safari, Nyama choma, Kenyan coffee, Things to do in Nairobi, Best time to visit Nairobi",
       summary: "Nairobi, Kenya's energetic capital and the gateway to East African safaris, where giraffes and rhinos roam a national park on the edge of the city, baby elephants are cared for at an orphanage, and a vibrant food and culture scene awaits.",
       metaDescription: "Nairobi travel guide: Nairobi National Park, Giraffe Centre, elephant orphanage, Karen Blixen Museum, Kenyan food, shopping and travel tips.",
@@ -6949,7 +7084,7 @@ export const posts = [
       image: "/images/nairobi.jpg"
     }
 
-];
+] satisfies ({ region: Region | null } & Record<string, unknown>)[];
 
 export async function getPostBySlug(slug: string) {
   return posts.find((post) => post.slug === slug);

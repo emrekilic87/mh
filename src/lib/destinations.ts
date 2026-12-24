@@ -1,5 +1,5 @@
 import { posts } from "@/lib/posts";
-import { AFFILIATE_REL, tiqetsTicketLink } from "@/lib/affiliate";
+import { AFFILIATE_REL, klookSearchLink, tiqetsTicketLink } from "@/lib/affiliate";
 
 type Post = (typeof posts)[number];
 
@@ -203,21 +203,31 @@ const escapeRegExp = (value: string) => value.replace(/[.*+?^${}()|[\]\\]/g, "\\
 const mapsUrl = (query: string) =>
   `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
 
+// Tarihi yer bileti için program seçimi. Tiqets Asya'da zayıf (çoğu yer listelenmiyor),
+// Klook ise Asya'da en güçlü program olduğu için oradaki yazılarda Klook kullanılır.
+function ticketLink(post: Post, placeName: string) {
+  if (post.region === "Asia") {
+    return { href: klookSearchLink(placeName, post.slug), program: "Klook", label: "tickets and tours", text: "Tickets &amp; Tours" };
+  }
+  return { href: tiqetsTicketLink(placeName, post.slug), program: "Tiqets", label: "tickets", text: "Tickets" };
+}
+
 // "Popular Areas" ve "Historical Places" başlıklı listelerdeki her yer adının yanına Google Maps linki ekler.
-// Tarihi yerlere ayrıca Tiqets bilet linki eklenir (turlar için yazı içindeki Klook kutusu kullanılır).
+// Tarihi yerlere ayrıca bilet linki eklenir: Asya'da Klook, diğer bölgelerde Tiqets (bkz. ticketLink).
 function addPlaceLinks(post: Post, html: string): string {
   return html.replace(/(<h2>[^<]*?(Popular Areas|Historical(?: and Natural)? Places)[^<]*<\/h2>\s*<ul>)([\s\S]*?)(<\/ul>)/g, (_, open, section, items, close) =>
     open +
     items.replace(/(<li>\s*<strong>)([^<]+)(<\/strong>)/g, (_: string, before: string, name: string, after: string) => {
       const place = name.replace(/:\s*$/, "").replace(/&amp;/g, "&").trim();
-      // "Fushimi Inari Shrine (Kyoto)" → Klook araması için "Fushimi Inari Shrine"
+      // "Fushimi Inari Shrine (Kyoto)" → bilet araması için "Fushimi Inari Shrine"
       const placeName = place.replace(/\s*\([^)]*\)\s*$/, "");
       const links = [
         `<a href="${mapsUrl(`${place}, ${post.title}`)}" target="_blank" rel="noopener noreferrer" class="map-link" aria-label="${place} on Google Maps">📍 Map</a>`,
       ];
       if (section.startsWith("Historical")) {
+        const ticket = ticketLink(post, placeName);
         links.push(
-          `<a href="${tiqetsTicketLink(placeName, post.slug)}" target="_blank" rel="${AFFILIATE_REL}" class="map-link" aria-label="${placeName} tickets on Tiqets">🎟️ Tickets</a>`
+          `<a href="${ticket.href}" target="_blank" rel="${AFFILIATE_REL}" class="map-link" aria-label="${placeName} ${ticket.label} on ${ticket.program}">🎟️ ${ticket.text}</a>`
         );
       }
       return `${before}${name} (${links.join(" · ")})${after}`;
