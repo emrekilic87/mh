@@ -2,10 +2,29 @@
 const TP_MARKER = "629078";
 const TP_TRS = "414250";
 
-// Klook programının Travelpayouts kimlikleri.
-// Travelpayouts panelinde Klook → "Links" aracıyla üretilen bir linkteki p ve campaign_id ile aynı olmalı.
-const KLOOK_PROGRAM_ID = "4110";
-const KLOOK_CAMPAIGN_ID = "137";
+// Travelpayouts programları. id / campaignId, panelde o programın "Links" aracıyla üretilen
+// bir tp.media linkindeki p ve campaign_id ile aynı olmalı. searchUrl affiliate'siz hedef URL'dir.
+const PROGRAMS = {
+  // Klook: turlar, günübirlik geziler, aktiviteler (Asya'da çok güçlü).
+  klook: {
+    id: "4110",
+    campaignId: "137",
+    searchUrl: (q: string) => `https://www.klook.com/en-US/search/result/?query=${encodeURIComponent(q)}`,
+  },
+  // Tiqets: müze / tarihi yer / attraction biletleri. Arama tek bir yerle eşleşirse
+  // doğrudan o yerin bilet sayfasına gider (ör. Colosseum → /colosseum-tickets-l145769/).
+  tiqets: {
+    id: "2074",
+    campaignId: "89",
+    searchUrl: (q: string) => `https://www.tiqets.com/en/search?q=${encodeURIComponent(q)}`,
+  },
+} as const;
+
+export type AffiliateProgram = keyof typeof PROGRAMS;
+
+export function isAffiliateProgram(value: string): value is AffiliateProgram {
+  return Object.hasOwn(PROGRAMS, value);
+}
 
 // Hedef URL'yi Travelpayouts yönlendirmesiyle sarar. subId, panelde hangi yazının kazandırdığını gösterir.
 function travelpayoutsLink(url: string, programId: string, campaignId: string, subId?: string): string {
@@ -19,23 +38,30 @@ function travelpayoutsLink(url: string, programId: string, campaignId: string, s
   return `https://tp.media/r?${params.toString()}`;
 }
 
-// Affiliate'siz düz Klook arama URL'si (botlar buraya gönderilir).
-export function klookSearchUrl(query: string): string {
-  return `https://www.klook.com/en-US/search/result/?query=${encodeURIComponent(query)}`;
+// Affiliate'siz düz arama URL'si (botlar buraya gönderilir).
+export function plainSearchUrl(program: AffiliateProgram, query: string): string {
+  return PROGRAMS[program].searchUrl(query);
 }
 
-// Travelpayouts üzerinden giden affiliate Klook linki. Sadece /go/klook route'u kullanır.
-export function klookAffiliateUrl(query: string, subId?: string): string {
-  return travelpayoutsLink(klookSearchUrl(query), KLOOK_PROGRAM_ID, KLOOK_CAMPAIGN_ID, subId);
+// Travelpayouts üzerinden giden affiliate linki. Sadece /go/[program] route'u kullanır.
+export function affiliateUrl(program: AffiliateProgram, query: string, subId?: string): string {
+  const { id, campaignId } = PROGRAMS[program];
+  return travelpayoutsLink(plainSearchUrl(program, query), id, campaignId, subId);
 }
 
-// Sayfalara konan link: kendi /go/klook endpoint'imiz. Bot filtresi orada yapılır
-// (bkz. src/app/go/klook/route.ts), böylece Travelpayouts paneline bot tıkları düşmez.
-export function klookSearchLink(query: string, subId?: string): string {
+// Sayfalara konan link: kendi /go/<program> endpoint'imiz. Bot filtresi orada yapılır
+// (bkz. src/app/go/[program]/route.ts), böylece Travelpayouts paneline bot tıkları düşmez.
+export function goLink(program: AffiliateProgram, query: string, subId?: string): string {
   const params = new URLSearchParams({ q: query });
   if (subId) params.set("s", subId);
-  return `/go/klook?${params.toString()}`;
+  return `/go/${program}?${params.toString()}`;
 }
+
+// Tur / aktivite araması (Klook).
+export const klookSearchLink = (query: string, subId?: string) => goLink("klook", query, subId);
+
+// Tarihi yer / müze bileti (Tiqets).
+export const tiqetsTicketLink = (query: string, subId?: string) => goLink("tiqets", query, subId);
 
 // Bot / crawler / link önizleme user-agent'ları. Bunlar affiliate linkine gönderilmez.
 const BOT_UA =

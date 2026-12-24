@@ -1,5 +1,5 @@
 import { posts } from "@/lib/posts";
-import { AFFILIATE_REL, klookSearchLink } from "@/lib/affiliate";
+import { AFFILIATE_REL, tiqetsTicketLink } from "@/lib/affiliate";
 
 type Post = (typeof posts)[number];
 
@@ -204,7 +204,7 @@ const mapsUrl = (query: string) =>
   `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
 
 // "Popular Areas" ve "Historical Places" başlıklı listelerdeki her yer adının yanına Google Maps linki ekler.
-// Tarihi yerlere ayrıca Klook bilet/tur linki eklenir.
+// Tarihi yerlere ayrıca Tiqets bilet linki eklenir (turlar için yazı içindeki Klook kutusu kullanılır).
 function addPlaceLinks(post: Post, html: string): string {
   return html.replace(/(<h2>[^<]*?(Popular Areas|Historical(?: and Natural)? Places)[^<]*<\/h2>\s*<ul>)([\s\S]*?)(<\/ul>)/g, (_, open, section, items, close) =>
     open +
@@ -217,7 +217,7 @@ function addPlaceLinks(post: Post, html: string): string {
       ];
       if (section.startsWith("Historical")) {
         links.push(
-          `<a href="${klookSearchLink(placeName, post.slug)}" target="_blank" rel="${AFFILIATE_REL}" class="map-link" aria-label="${placeName} tickets and tours on Klook">🎟️ Tickets &amp; Tours</a>`
+          `<a href="${tiqetsTicketLink(placeName, post.slug)}" target="_blank" rel="${AFFILIATE_REL}" class="map-link" aria-label="${placeName} tickets on Tiqets">🎟️ Tickets</a>`
         );
       }
       return `${before}${name} (${links.join(" · ")})${after}`;
