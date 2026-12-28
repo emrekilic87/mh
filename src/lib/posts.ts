@@ -7082,6 +7082,299 @@ export const posts = [
 
       `,
       image: "/images/nairobi.jpg"
+    },
+    {
+      slug: "discover-ljubljana",
+      title: "Ljubljana",
+      region: "Europe",
+      keywords: "Ljubljana travel guide, Ljubljana Slovenia, Ljubljana Castle, Triple Bridge, Dragon Bridge, Preseren Square, Ljubljanica River, Central Market, Tivoli Park, Lake Bled, Postojna Cave, Kranjska klobasa, Potica, Things to do in Ljubljana, Best time to visit Ljubljana",
+      summary: "Ljubljana, Slovenia's green and charming capital, where a castle overlooks a car-free old town, Plecnik's bridges cross the Ljubljanica River, and Lake Bled and Postojna Cave are just a short trip away.",
+      metaDescription: "Ljubljana travel guide: Ljubljana Castle, Triple Bridge, Dragon Bridge, Old Town, Lake Bled day trips, Slovenian food, shopping and travel tips.",
+      content: `
+      <p><strong>Ljubljana</strong> is the capital and largest city of Slovenia, with around 300,000 inhabitants, located in the center of the country on the banks of the Ljubljanica River, between the Alps and the Adriatic coast. The area was home to the Roman town of Emona more than 2,000 years ago, and the medieval town grew up beneath Ljubljana Castle. After an earthquake in 1895, much of the city was rebuilt in Baroque and Art Nouveau styles, and in the 20th century the architect Joze Plecnik gave Ljubljana many of its most famous bridges, squares, and buildings. Ljubljana became the capital of independent Slovenia in 1991 and was named European Green Capital in 2016 thanks to its car-free center and many green spaces. Ljubljana Joze Pucnik Airport is located about 25 kilometers north of the city center. The official language is Slovene, and the currency is the euro (EUR). The best time to visit is from May to September, when the riverside cafés are full and the weather is warm, while December brings festive Christmas markets and lights.</p>
+
+      <h2>What Are the Most Popular Areas to Visit in Ljubljana?</h2>
+      <ul>
+        <li><strong>Old Town:</strong> The historic heart of the city, with cobbled streets, Baroque facades, and riverside cafés along the Ljubljanica.</li>
+        <li><strong>Preseren Square:</strong> The city's main square, home to the pink Franciscan Church of the Annunciation and the statue of the national poet France Preseren.</li>
+        <li><strong>Ljubljanica Riverbanks:</strong> Tree-lined embankments full of restaurants and bars, with boat tours running along the river.</li>
+        <li><strong>Metelkova:</strong> An autonomous cultural center in former army barracks, known for its street art, galleries, and alternative nightlife.</li>
+        <li><strong>Trnovo:</strong> A quiet and charming neighborhood south of the center, with Plecnik's Trnovo Bridge and a relaxed local atmosphere.</li>
+        <li><strong>Congress Square:</strong> An elegant square surrounded by the University of Ljubljana, the Slovenian Philharmonic, and Star Park.</li>
+      </ul>
+
+      <h2>What Are the Best Historical and Natural Places to Visit in Ljubljana?</h2>
+      <ul>
+        <li><strong>Ljubljana Castle:</strong> A medieval castle on a hill above the Old Town, reached by funicular or on foot, with panoramic views of the city and the Alps.</li>
+        <li><strong>Triple Bridge:</strong> Plecnik's famous group of three bridges connecting Preseren Square with the Old Town.</li>
+        <li><strong>Dragon Bridge:</strong> An Art Nouveau bridge guarded by four bronze dragons, the symbol of Ljubljana.</li>
+        <li><strong>Central Market:</strong> An open-air market with Plecnik's riverside colonnade, selling fresh produce, flowers, and local specialties.</li>
+        <li><strong>Ljubljana Cathedral:</strong> The Baroque Cathedral of St. Nicholas, known for its green dome, frescoes, and bronze doors.</li>
+        <li><strong>Tivoli Park:</strong> The largest park in the city, with wide promenades, forest trails, and open-air photo exhibitions.</li>
+        <li><strong>Lake Bled:</strong> A popular day trip about an hour from the city, famous for its island church and clifftop castle.</li>
+      </ul>
+
+      <h2>What Are the Best Products to Buy in Ljubljana?</h2>
+      <ul>
+        <li><strong>Slovenian Honey:</strong> Slovenia has a long beekeeping tradition and is the home of the Carniolan honey bee.</li>
+        <li><strong>Piran Sea Salt:</strong> Hand-harvested salt from the traditional salt pans of the Slovenian coast.</li>
+        <li><strong>Pumpkin Seed Oil:</strong> A dark, nutty oil from eastern Slovenia, used on salads and even ice cream.</li>
+        <li><strong>Idrija Lace:</strong> Delicate handmade bobbin lace from the town of Idrija, a centuries-old Slovenian craft.</li>
+        <li><strong>Slovenian Wine:</strong> Quality wines from regions like Brda, Vipava Valley, and Stajerska.</li>
+        <li><strong>Painted Beehive Panels:</strong> Colorful folk art panels that traditionally decorated the fronts of Slovenian beehives.</li>
+      </ul>
+
+      <h2>What Are the Must-Try Foods in Ljubljana?</h2>
+      <ul>
+        <li><strong>Kranjska Klobasa:</strong> The famous Carniolan sausage, a protected Slovenian specialty usually served with mustard and bread.</li>
+        <li><strong>Potica:</strong> A traditional rolled cake filled with walnuts, poppy seeds, or tarragon, especially popular during holidays.</li>
+        <li><strong>Struklji:</strong> Rolled dumplings with sweet or savory fillings, most often cottage cheese.</li>
+        <li><strong>Idrijski Zlikrofi:</strong> Small dumplings filled with potato and herbs, a specialty from the town of Idrija.</li>
+        <li><strong>Jota:</strong> A hearty stew of sauerkraut, beans, and potatoes, often cooked with smoked pork.</li>
+        <li><strong>Prekmurska Gibanica:</strong> A rich layered cake with poppy seeds, cottage cheese, walnuts, and apples.</li>
+        <li><strong>Bled Cream Cake:</strong> A light vanilla cream and custard slice, originally from Lake Bled.</li>
+      </ul>
+
+      <hr/>
+      <p>Whether you're admiring the city from the walls of Ljubljana Castle, crossing the Triple Bridge to the Old Town, browsing the Central Market, relaxing at a riverside café, or taking a day trip to Lake Bled, Ljubljana offers a charming, green, and easygoing city break that makes it one of the most pleasant capitals in Europe.</p>
+
+      `,
+      image: "/images/ljubljana.jpg"
+    },
+    {
+      slug: "discover-hanoi",
+      title: "Hanoi",
+      region: "Asia",
+      keywords: "Hanoi travel guide, Hanoi Vietnam, Old Quarter, Hoan Kiem Lake, Temple of Literature, Ho Chi Minh Mausoleum, Imperial Citadel of Thang Long, Hoa Lo Prison, West Lake, Pho, Bun cha, Egg coffee, Ha Long Bay, Things to do in Hanoi, Best time to visit Hanoi",
+      summary: "Hanoi, Vietnam's thousand-year-old capital, where motorbikes buzz through the narrow streets of the Old Quarter, temples sit beside peaceful lakes, and some of the world's best street food is served on tiny plastic stools.",
+      metaDescription: "Hanoi travel guide: Old Quarter, Hoan Kiem Lake, Temple of Literature, Imperial Citadel, pho and bun cha, shopping and travel tips.",
+      content: `
+      <p><strong>Hanoi</strong> is the capital of Vietnam and its second-largest city, with more than 8 million inhabitants, located in the north of the country on the banks of the Red River. In 1010 Emperor Ly Thai To moved his capital here and named it Thang Long, meaning "Rising Dragon", and the city celebrated its 1,000th anniversary in 2010. Hanoi later became the capital of French Indochina, and today its mix of ancient temples, French colonial architecture, and lively street life makes it one of the most fascinating cities in Southeast Asia. It is also the main gateway to Ha Long Bay, Ninh Binh, and the mountains of Sapa. Noi Bai International Airport is located about 30 kilometers north of the city center. The official language is Vietnamese, and the currency is the Vietnamese dong (VND). The best time to visit is in autumn from October to December and in spring from March to April, when the weather is mild and dry, while summers are hot, humid, and rainy.</p>
+
+      <h2>What Are the Most Popular Areas to Visit in Hanoi?</h2>
+      <ul>
+        <li><strong>Old Quarter:</strong> A maze of narrow streets, many traditionally named after the goods once sold there, packed with shops, street food stalls, and cafés.</li>
+        <li><strong>Hoan Kiem Lake:</strong> The heart of Hanoi, a scenic lake with the red Huc Bridge and Ngoc Son Temple, where locals gather to exercise in the early morning.</li>
+        <li><strong>French Quarter:</strong> An elegant area with wide boulevards and colonial landmarks such as the Hanoi Opera House.</li>
+        <li><strong>West Lake (Tay Ho):</strong> The city's largest lake, surrounded by cafés, restaurants, and the Tran Quoc Pagoda.</li>
+        <li><strong>Ba Dinh:</strong> The political center of Vietnam, home to the Ho Chi Minh Mausoleum, the Presidential Palace, and the One Pillar Pagoda.</li>
+        <li><strong>Hanoi Train Street:</strong> A narrow residential street where trains pass just a few meters from homes and cafés.</li>
+      </ul>
+
+      <h2>What Are the Best Historical and Natural Places to Visit in Hanoi?</h2>
+      <ul>
+        <li><strong>Temple of Literature:</strong> Built in 1070 and dedicated to Confucius, it housed Vietnam's first national university and is famous for its peaceful courtyards.</li>
+        <li><strong>Imperial Citadel of Thang Long:</strong> A UNESCO World Heritage Site that was the political center of Vietnam for more than a thousand years.</li>
+        <li><strong>Ho Chi Minh Mausoleum:</strong> The monumental resting place of Vietnam's revolutionary leader, set on Ba Dinh Square.</li>
+        <li><strong>One Pillar Pagoda:</strong> A small Buddhist temple built on a single pillar rising from a lotus pond, one of Vietnam's most iconic temples.</li>
+        <li><strong>Hoa Lo Prison:</strong> A former French colonial prison, later used during the Vietnam War, now a museum.</li>
+        <li><strong>Tran Quoc Pagoda:</strong> The oldest Buddhist pagoda in Hanoi, set on a small island in West Lake.</li>
+        <li><strong>Ha Long Bay:</strong> A UNESCO World Heritage Site with thousands of limestone islands, a popular overnight cruise destination from Hanoi.</li>
+      </ul>
+
+      <h2>What Are the Best Products to Buy in Hanoi?</h2>
+      <ul>
+        <li><strong>Vietnamese Coffee:</strong> Strong Robusta and Arabica coffee, often sold with a traditional phin filter.</li>
+        <li><strong>Silk:</strong> Scarves, clothing, and fabrics, including silk from the nearby Van Phuc silk village.</li>
+        <li><strong>Bat Trang Ceramics:</strong> Pottery and porcelain from a centuries-old ceramics village just outside Hanoi.</li>
+        <li><strong>Lacquerware:</strong> Hand-painted lacquer boxes, trays, and artworks, a traditional Vietnamese craft.</li>
+        <li><strong>Non La:</strong> The iconic Vietnamese conical hat made from palm leaves.</li>
+        <li><strong>Embroidery:</strong> Hand-embroidered pictures, tablecloths, and bags, widely sold in the Old Quarter.</li>
+        <li><strong>Tailor-Made Clothing:</strong> Suits and ao dai dresses made to measure by local tailors.</li>
+      </ul>
+
+      <h2>What Are the Must-Try Foods in Hanoi?</h2>
+      <ul>
+        <li><strong>Pho:</strong> Vietnam's famous noodle soup with beef or chicken, which originated in northern Vietnam and is eaten for breakfast in Hanoi.</li>
+        <li><strong>Bun Cha:</strong> Grilled pork patties and pork belly served with rice noodles, fresh herbs, and a sweet and sour dipping sauce.</li>
+        <li><strong>Cha Ca:</strong> Turmeric-marinated fish fried with dill and spring onions, served with noodles and peanuts.</li>
+        <li><strong>Egg Coffee:</strong> A Hanoi invention of strong coffee topped with a creamy whipped egg yolk foam.</li>
+        <li><strong>Banh Cuon:</strong> Thin steamed rice rolls filled with minced pork and wood ear mushrooms.</li>
+        <li><strong>Bun Thang:</strong> A delicate noodle soup with shredded chicken, egg, and pork sausage.</li>
+        <li><strong>Banh Mi:</strong> A crispy baguette sandwich filled with meats, pate, pickled vegetables, and herbs.</li>
+      </ul>
+
+      <hr/>
+      <p>Whether you're watching the morning tai chi at Hoan Kiem Lake, getting lost in the streets of the Old Quarter, exploring the Temple of Literature, sipping egg coffee in a hidden café, or slurping a bowl of pho on a plastic stool, Hanoi offers an unforgettable mix of history, culture, and food that captures the true spirit of Vietnam.</p>
+
+      `,
+      image: "/images/hanoi.jpg"
+    },
+    {
+      slug: "discover-luxor",
+      title: "Luxor",
+      region: "Africa",
+      keywords: "Luxor travel guide, Luxor Egypt, Karnak Temple, Luxor Temple, Valley of the Kings, Temple of Hatshepsut, Colossi of Memnon, Valley of the Queens, Nile cruise, Hot air balloon Luxor, Ancient Thebes, Koshari, Things to do in Luxor, Best time to visit Luxor",
+      summary: "Luxor, the ancient city of Thebes on the banks of the Nile, often called the world's greatest open-air museum, home to the vast temples of Karnak and Luxor and the royal tombs of the Valley of the Kings.",
+      metaDescription: "Luxor travel guide: Karnak Temple, Luxor Temple, Valley of the Kings, Temple of Hatshepsut, Nile cruises, Egyptian food, shopping and travel tips.",
+      content: `
+      <p><strong>Luxor</strong> is a city in southern Egypt with around half a million inhabitants, located on the banks of the Nile River about 650 kilometers south of Cairo. It stands on the site of ancient Thebes, the capital of Egypt during much of the New Kingdom, when pharaohs such as Hatshepsut, Thutmose III, Amenhotep III, and Ramesses II built enormous temples and tombs here. Ancient Thebes and its necropolis are a UNESCO World Heritage Site, and the city is often called the world's greatest open-air museum. The Nile divides Luxor into two parts: the East Bank, with the modern city and the temples of Karnak and Luxor, and the West Bank, with the Valley of the Kings and other royal tombs and mortuary temples. Luxor is also a starting and ending point for many Nile cruises to Aswan. Luxor International Airport is located about 6 kilometers east of the city. The official language is Arabic, and the currency is the Egyptian pound (EGP). The best time to visit is from October to April, when temperatures are pleasant, as summers in Luxor are extremely hot.</p>
+
+      <h2>What Are the Most Popular Areas to Visit in Luxor?</h2>
+      <ul>
+        <li><strong>East Bank:</strong> The modern city center, home to Karnak Temple, Luxor Temple, the Luxor Museum, and most hotels and restaurants.</li>
+        <li><strong>West Bank:</strong> The ancient city of the dead, with the Valley of the Kings, the Temple of Hatshepsut, and quiet farming villages.</li>
+        <li><strong>Corniche el-Nil:</strong> A riverside promenade where visitors can watch felucca sailboats and Nile cruise ships, especially at sunset.</li>
+        <li><strong>Luxor Souk:</strong> A lively market with spices, textiles, souvenirs, and local crafts.</li>
+        <li><strong>Avenue of Sphinxes:</strong> An ancient processional road almost 3 kilometers long, lined with sphinx statues and linking Karnak and Luxor Temple.</li>
+        <li><strong>Banana Island:</strong> A small island on the Nile reached by felucca, with banana plantations and a peaceful rural atmosphere.</li>
+      </ul>
+
+      <h2>What Are the Best Historical and Natural Places to Visit in Luxor?</h2>
+      <ul>
+        <li><strong>Karnak Temple:</strong> One of the largest religious complexes ever built, famous for its Great Hypostyle Hall with 134 giant columns.</li>
+        <li><strong>Luxor Temple:</strong> A grand temple in the heart of the city, built mainly by Amenhotep III and Ramesses II and beautifully illuminated at night.</li>
+        <li><strong>Valley of the Kings:</strong> The burial place of New Kingdom pharaohs, with richly decorated tombs including that of Tutankhamun.</li>
+        <li><strong>Temple of Hatshepsut:</strong> A striking terraced mortuary temple at Deir el-Bahari, built into the cliffs for Egypt's famous female pharaoh.</li>
+        <li><strong>Valley of the Queens:</strong> The burial site of royal wives and children, home to the beautifully painted tomb of Queen Nefertari.</li>
+        <li><strong>Colossi of Memnon:</strong> Two massive stone statues of Amenhotep III that once guarded his mortuary temple.</li>
+        <li><strong>Medinet Habu:</strong> The well-preserved mortuary temple of Ramesses III, with colorful reliefs and inscriptions.</li>
+      </ul>
+
+      <h2>What Are the Best Products to Buy in Luxor?</h2>
+      <ul>
+        <li><strong>Alabaster:</strong> Vases, bowls, and statues carved from alabaster in workshops on the West Bank.</li>
+        <li><strong>Papyrus:</strong> Paintings on papyrus showing ancient Egyptian scenes, gods, and hieroglyphs.</li>
+        <li><strong>Egyptian Cotton:</strong> High-quality cotton towels, scarves, and clothing.</li>
+        <li><strong>Spices:</strong> Cumin, coriander, saffron, and spice mixes sold in the Luxor Souk.</li>
+        <li><strong>Hibiscus Tea:</strong> Dried hibiscus flowers used to make karkade, a popular Egyptian drink.</li>
+        <li><strong>Scarab Amulets:</strong> Small carved scarab beetles, an ancient Egyptian symbol of rebirth and good luck.</li>
+        <li><strong>Galabeya:</strong> The traditional long, loose robe worn in Egypt.</li>
+      </ul>
+
+      <h2>What Are the Must-Try Foods in Luxor?</h2>
+      <ul>
+        <li><strong>Koshari:</strong> Egypt's national dish of rice, lentils, pasta, and chickpeas topped with spicy tomato sauce and fried onions.</li>
+        <li><strong>Ful Medames:</strong> Slow-cooked fava beans with olive oil, cumin, and lemon, a traditional Egyptian breakfast.</li>
+        <li><strong>Taameya:</strong> Egyptian falafel made from fava beans and fresh herbs.</li>
+        <li><strong>Molokhia:</strong> A green soup made from jute leaves, often served with rice and chicken.</li>
+        <li><strong>Hamam Mahshi:</strong> Pigeon stuffed with spiced rice or freekeh, a classic Egyptian specialty.</li>
+        <li><strong>Feteer Meshaltet:</strong> A flaky layered pastry served sweet with honey or savory with cheese.</li>
+        <li><strong>Karkade:</strong> A refreshing hibiscus drink served hot or cold.</li>
+      </ul>
+
+      <hr/>
+      <p>Whether you're walking among the giant columns of Karnak, exploring the painted tombs of the Valley of the Kings, floating over the West Bank in a hot air balloon at sunrise, sailing on a felucca along the Nile, or enjoying a plate of koshari, Luxor offers an extraordinary journey into the heart of ancient Egypt that no traveler will forget.</p>
+
+      `,
+      image: "/images/luxor.jpg"
+    },
+    {
+      slug: "discover-salvador",
+      title: "Salvador",
+      region: "South America",
+      keywords: "Salvador travel guide, Salvador Bahia, Salvador Brazil, Pelourinho, Lacerda Elevator, Barra Lighthouse, Mercado Modelo, Church of Sao Francisco, Bonfim Church, Afro-Brazilian culture, Capoeira, Acaraje, Moqueca, Carnival Salvador, Things to do in Salvador, Best time to visit Salvador",
+      summary: "Salvador, Brazil's first capital and the heart of Afro-Brazilian culture, where the colorful colonial streets of Pelourinho echo with drums and capoeira, and golden churches overlook tropical beaches on the Bay of All Saints.",
+      metaDescription: "Salvador travel guide: Pelourinho, Lacerda Elevator, Barra Lighthouse, Bonfim Church, Bahian food like acaraje and moqueca, shopping and travel tips.",
+      content: `
+      <p><strong>Salvador</strong> is the capital of the Brazilian state of Bahia and one of the largest cities in Brazil, with around 2.4 million inhabitants, located on a peninsula between the Atlantic Ocean and the Bay of All Saints. Founded by the Portuguese in 1549, it was the first capital of Brazil until 1763 and one of the most important ports in the Americas. Salvador has a deep African heritage, and today it is considered the center of Afro-Brazilian culture, visible in its music, religion, cuisine, and capoeira. Its historic center, Pelourinho, was declared a UNESCO World Heritage Site in 1985 for its colorful colonial buildings and Baroque churches. The city is also famous for its Carnival, one of the largest street parties in the world. Salvador International Airport is located about 28 kilometers northeast of the city center. The official language is Portuguese, and the currency is the Brazilian real (BRL). Salvador is warm all year, and the best time to visit is from September to March, when there is less rain, while February is the time for Carnival.</p>
+
+      <h2>What Are the Most Popular Areas to Visit in Salvador?</h2>
+      <ul>
+        <li><strong>Pelourinho:</strong> The colorful historic center with cobbled streets, colonial houses, churches, music schools, and live drumming.</li>
+        <li><strong>Barra:</strong> A popular seaside neighborhood with beaches, the Barra Lighthouse, and a lively promenade.</li>
+        <li><strong>Rio Vermelho:</strong> A bohemian neighborhood known for its bars, restaurants, and famous acaraje stalls.</li>
+        <li><strong>Santo Antonio Alem do Carmo:</strong> A charming historic neighborhood next to Pelourinho, with boutique guesthouses and views over the bay.</li>
+        <li><strong>Comercio:</strong> The Lower City, home to the Mercado Modelo and the base of the Lacerda Elevator.</li>
+        <li><strong>Itapua:</strong> A beach neighborhood with a historic lighthouse, coconut palms, and a relaxed atmosphere.</li>
+      </ul>
+
+      <h2>What Are the Best Historical and Natural Places to Visit in Salvador?</h2>
+      <ul>
+        <li><strong>Church and Convent of Sao Francisco:</strong> A Baroque masterpiece famous for its interior covered in gold leaf and its blue and white Portuguese tiles.</li>
+        <li><strong>Lacerda Elevator:</strong> An Art Deco elevator built in 1873 that connects the Upper City and Lower City, with great views over the Bay of All Saints.</li>
+        <li><strong>Barra Lighthouse:</strong> A lighthouse inside the Fort of Santo Antonio da Barra, one of the best places in the city to watch the sunset.</li>
+        <li><strong>Church of Nosso Senhor do Bonfim:</strong> The city's most famous pilgrimage church, where visitors tie colorful Bonfim ribbons on the railings.</li>
+        <li><strong>Mercado Modelo:</strong> A historic market building in the Lower City, filled with handicrafts and souvenirs.</li>
+        <li><strong>Salvador Cathedral:</strong> The 17th-century cathedral on Terreiro de Jesus, one of the oldest churches in the historic center.</li>
+        <li><strong>Abaete Lagoon:</strong> A dark freshwater lagoon surrounded by white sand dunes near Itapua.</li>
+      </ul>
+
+      <h2>What Are the Best Products to Buy in Salvador?</h2>
+      <ul>
+        <li><strong>Bonfim Ribbons:</strong> Colorful ribbons tied around the wrist with three knots, each representing a wish.</li>
+        <li><strong>Cachaca:</strong> Brazil's famous sugarcane spirit, the base of the caipirinha.</li>
+        <li><strong>Berimbau:</strong> The traditional musical bow used in capoeira.</li>
+        <li><strong>Bahian Chocolate:</strong> Chocolate made from cocoa grown in southern Bahia.</li>
+        <li><strong>Handmade Lace:</strong> Delicate lace and embroidered textiles, a traditional craft of Bahia.</li>
+        <li><strong>Baiana Dolls:</strong> Dolls dressed in the white lace dresses and turbans of the traditional Baianas.</li>
+      </ul>
+
+      <h2>What Are the Must-Try Foods in Salvador?</h2>
+      <ul>
+        <li><strong>Acaraje:</strong> A deep-fried ball of black-eyed pea dough, cooked in palm oil and filled with shrimp and vatapa.</li>
+        <li><strong>Moqueca Baiana:</strong> A rich fish or shrimp stew cooked with coconut milk, palm oil, tomatoes, and peppers.</li>
+        <li><strong>Vatapa:</strong> A creamy paste of bread, shrimp, coconut milk, peanuts, and palm oil.</li>
+        <li><strong>Abara:</strong> Black-eyed pea dough wrapped in banana leaves and steamed.</li>
+        <li><strong>Caruru:</strong> A dish of okra cooked with dried shrimp, onions, and palm oil.</li>
+        <li><strong>Bobo de Camarao:</strong> Shrimp in a thick cassava and coconut milk sauce.</li>
+        <li><strong>Cocada:</strong> A sweet coconut candy sold by street vendors across the city.</li>
+      </ul>
+
+      <hr/>
+      <p>Whether you're wandering the colorful streets of Pelourinho, riding the Lacerda Elevator over the Bay of All Saints, tying a ribbon at the Bonfim Church, watching the sunset at the Barra Lighthouse, or tasting acaraje from a street stall, Salvador offers a vibrant mix of history, music, and Afro-Brazilian culture that makes it one of the most captivating cities in Brazil.</p>
+
+      `,
+      image: "/images/salvador.jpg"
+    },
+    {
+      slug: "discover-melbourne",
+      title: "Melbourne",
+      region: "Oceania",
+      keywords: "Melbourne travel guide, Melbourne Australia, Melbourne laneways, Federation Square, Flinders Street Station, Queen Victoria Market, Royal Botanic Gardens, Royal Exhibition Building, St Kilda, Great Ocean Road, Phillip Island, Melbourne coffee, Things to do in Melbourne, Best time to visit Melbourne",
+      summary: "Melbourne, Australia's cultural capital, known for its hidden laneways, world-class coffee and food, Victorian architecture, and easy trips to the Great Ocean Road and the penguins of Phillip Island.",
+      metaDescription: "Melbourne travel guide: laneways, Federation Square, Queen Victoria Market, St Kilda, Great Ocean Road, Australian food, shopping and travel tips.",
+      content: `
+      <p><strong>Melbourne</strong> is the capital of the Australian state of Victoria and the second-largest city in Australia, with around 5 million inhabitants, located on Port Phillip Bay at the mouth of the Yarra River in the southeast of the country. Founded in 1835, the city grew rapidly during the Victorian gold rush of the 1850s and became one of the richest cities in the world, which explains its many grand Victorian buildings. Melbourne served as the temporary capital of Australia from 1901 to 1927, until Canberra was ready. Today it is known as Australia's cultural and sporting capital, famous for its coffee culture, street art, multicultural food scene, and major events like the Australian Open and the Melbourne Cup. Melbourne Airport is located about 23 kilometers northwest of the city center. The official language is English, and the currency is the Australian dollar (AUD). The best time to visit is in spring from September to November and in autumn from March to May, when the weather is mild, as Melbourne is known for having "four seasons in one day".</p>
+
+      <h2>What Are the Most Popular Areas to Visit in Melbourne?</h2>
+      <ul>
+        <li><strong>CBD and Laneways:</strong> The city center with its famous laneways such as Degraves Street and Hosier Lane, full of cafés, bars, and street art.</li>
+        <li><strong>Southbank:</strong> A riverside area with restaurants, the Arts Centre Melbourne, and views of the city skyline.</li>
+        <li><strong>Fitzroy:</strong> A creative and bohemian neighborhood with vintage shops, galleries, live music venues, and cafés.</li>
+        <li><strong>St Kilda:</strong> A seaside suburb with a beach, a historic pier, Luna Park, and a lively food scene.</li>
+        <li><strong>Carlton:</strong> Melbourne's Little Italy, known for Lygon Street and its Italian restaurants and cafés.</li>
+        <li><strong>South Yarra:</strong> An upscale area with fashion boutiques along Chapel Street and the Prahran Market.</li>
+      </ul>
+
+      <h2>What Are the Best Historical and Natural Places to Visit in Melbourne?</h2>
+      <ul>
+        <li><strong>Federation Square:</strong> The city's main public square, with striking modern architecture, galleries, and events.</li>
+        <li><strong>Flinders Street Station:</strong> Melbourne's iconic Edwardian railway station with its yellow facade and famous row of clocks.</li>
+        <li><strong>Royal Exhibition Building:</strong> A 19th-century exhibition hall in Carlton Gardens and a UNESCO World Heritage Site.</li>
+        <li><strong>Queen Victoria Market:</strong> A historic market operating since 1878, selling fresh produce, deli goods, and souvenirs.</li>
+        <li><strong>Royal Botanic Gardens:</strong> Beautiful gardens along the Yarra River, home to thousands of plant species.</li>
+        <li><strong>Shrine of Remembrance:</strong> A grand war memorial with panoramic views of the city from its balcony.</li>
+        <li><strong>Great Ocean Road:</strong> One of the world's most scenic coastal drives, leading to the famous Twelve Apostles rock formations.</li>
+      </ul>
+
+      <h2>What Are the Best Products to Buy in Melbourne?</h2>
+      <ul>
+        <li><strong>Australian Wine:</strong> Excellent wines from nearby regions such as the Yarra Valley and Mornington Peninsula.</li>
+        <li><strong>Aboriginal Art:</strong> Paintings and crafts by Indigenous artists, best purchased from ethical galleries.</li>
+        <li><strong>Opals:</strong> Australia produces most of the world's opals, sold as jewelry and loose stones.</li>
+        <li><strong>Merino Wool:</strong> Soft and warm Australian merino wool clothing and accessories.</li>
+        <li><strong>Sheepskin Boots:</strong> Comfortable Australian-style sheepskin boots, popular souvenirs.</li>
+        <li><strong>Specialty Coffee:</strong> Freshly roasted beans from Melbourne's many independent roasters.</li>
+        <li><strong>Australian Snacks:</strong> Classic treats like Tim Tams and Vegemite.</li>
+      </ul>
+
+      <h2>What Are the Must-Try Foods in Melbourne?</h2>
+      <ul>
+        <li><strong>Flat White:</strong> Melbourne's beloved espresso coffee with velvety steamed milk, a must in the city's famous cafés.</li>
+        <li><strong>Brunch:</strong> Melbourne is famous for its creative brunch culture, with dishes like smashed avocado on toast.</li>
+        <li><strong>Meat Pie:</strong> Australia's classic hand-held pie filled with minced meat and gravy.</li>
+        <li><strong>Dim Sim:</strong> A large dumpling created in Melbourne, sold steamed or fried in shops across the city.</li>
+        <li><strong>Chicken Parma:</strong> Crumbed chicken topped with tomato sauce and melted cheese, a pub favorite.</li>
+        <li><strong>Lamington:</strong> A sponge cake coated in chocolate and desiccated coconut.</li>
+        <li><strong>Pavlova:</strong> A meringue dessert with a crisp crust, soft center, cream, and fresh fruit.</li>
+      </ul>
+
+      <hr/>
+      <p>Whether you're exploring the street art of Hosier Lane, sipping a flat white in a hidden laneway café, browsing the Queen Victoria Market, strolling along St Kilda Beach, or driving the spectacular Great Ocean Road, Melbourne offers a creative, multicultural, and food-loving city experience that makes it one of the most livable and exciting cities in the world.</p>
+
+      `,
+      image: "/images/melbourne.jpg"
     }
 
 ] satisfies ({ region: Region | null } & Record<string, unknown>)[];
