@@ -42,3 +42,6 @@ next-env.d.ts
 
 # claude code skills
 .claude/skills/yeni-sehirler/SKILL.md
+
+# videos
+/public/videos/
