@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { ThemeToggle } from "./ThemeToggle";
+import { Map as MapIcon } from "lucide-react";
 import SearchInput from "./searchInput";
 
 const YoutubeIcon = ({ className }: { className?: string }) => (
@@ -37,6 +38,9 @@ const Header = () => {
         <SearchInput />
 
         <div className="flex items-center space-x-2">
+          <Link href="/map" aria-label="Travel map" title="Travel map">
+            <MapIcon className="h-4 w-4 md:h-6 md:w-6 text-black dark:text-white hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors" />
+          </Link>
           <Link href="https://www.youtube.com/@multihatsvideo" target="_blank" aria-label="YouTube">
             <YoutubeIcon className="h-4 w-4 md:h-6 md:w-6 text-black dark:text-white hover:text-red-600 dark:hover:text-red-600 transition-colors" />
           </Link>

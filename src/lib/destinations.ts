@@ -4,7 +4,7 @@ import { AFFILIATE_REL, klookSearchLink, tiqetsTicketLink } from "@/lib/affiliat
 type Post = (typeof posts)[number];
 
 // Her destinasyonun ülke anahtarı. Ülke yazısı varsa slug'ı `discover-${ülke}` olur.
-const countryBySlug: Record<string, string> = {
+export const countryBySlug: Record<string, string> = {
   "discover-japan": "japan",
   "discover-tokyo": "japan",
   "discover-mexico": "mexico",
