@@ -138,12 +138,14 @@ const countryBySlug: Record<string, string> = {
   "discover-luxor": "egypt",
   "discover-salvador": "brazil",
   "discover-melbourne": "australia",
+  "discover-lisbon": "portugal",
+  "discover-siem-reap": "cambodia",
 };
 
 const continentByCountry: Record<string, string> = {
   japan: "asia", "south-korea": "asia", indonesia: "asia", thailand: "asia", malaysia: "asia",
   singapore: "asia", vietnam: "asia", india: "asia", "sri-lanka": "asia", china: "asia",
-  philippines: "asia", nepal: "asia", uzbekistan: "asia", laos: "asia",
+  philippines: "asia", nepal: "asia", uzbekistan: "asia", laos: "asia", cambodia: "asia",
   france: "europe", portugal: "europe", italy: "europe", spain: "europe", croatia: "europe",
   montenegro: "europe", turkiye: "europe", ireland: "europe", austria: "europe", norway: "europe",
   luxembourg: "europe", greece: "europe", uk: "europe", sweden: "europe", belgium: "europe",

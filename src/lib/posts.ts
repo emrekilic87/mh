@@ -7375,6 +7375,121 @@ export const posts = [
 
       `,
       image: "/images/melbourne.jpg"
+    },
+    {
+      slug: "discover-lisbon",
+      title: "Lisbon",
+      region: "Europe",
+      keywords: "Lisbon travel guide, Lisbon Portugal, Alfama, Baixa, Bairro Alto, Belem Tower, Jeronimos Monastery, Sao Jorge Castle, Tram 28, Sintra, Pasteis de Nata, Fado, Things to do in Lisbon, Best time to visit Lisbon",
+      summary: "Lisbon, Portugal's sunny hilltop capital, known for its historic trams, colorful tiled facades, fado music, Age of Discovery monuments in Belem, and easy day trips to fairytale Sintra.",
+      metaDescription: "Lisbon travel guide: Alfama, Baixa, Belem Tower, Jeronimos Monastery, Tram 28, Sintra, Portuguese food, shopping and travel tips.",
+      content: `
+      <p><strong>Lisbon</strong> is the capital and largest city of Portugal, with around 550,000 inhabitants in the city itself and nearly 3 million in its metropolitan area, located on seven hills along the estuary of the Tagus River where it meets the Atlantic Ocean. It is one of the oldest cities in Western Europe, ruled over the centuries by Phoenicians, Romans, and Moors before being conquered by the Portuguese in 1147. In the 15th and 16th centuries, Lisbon was the starting point of the great voyages of the Age of Discovery, including Vasco da Gama's sea route to India. The city was largely destroyed by the great earthquake of 1755 and rebuilt with the elegant grid of the Baixa district. Today Lisbon is known for its yellow trams, azulejo tiles, miradouros (viewpoints), fado music, and lively nightlife. Humberto Delgado Airport is located only about 7 kilometers from the city center and is connected by metro. The official language is Portuguese, and the currency is the euro (EUR). The best time to visit is in spring from March to May and in autumn from September to October, when the weather is warm and sunny but less crowded than in midsummer.</p>
+
+      <h2>What Are the Most Popular Areas to Visit in Lisbon?</h2>
+      <ul>
+        <li><strong>Alfama:</strong> The oldest neighborhood in Lisbon, a maze of narrow streets, small squares, and fado houses below Sao Jorge Castle.</li>
+        <li><strong>Baixa:</strong> The elegant downtown rebuilt after the 1755 earthquake, with Rua Augusta and the grand Praca do Comercio on the river.</li>
+        <li><strong>Chiado:</strong> A stylish district with historic cafés, theaters, bookshops, and shopping streets.</li>
+        <li><strong>Bairro Alto:</strong> A hilltop neighborhood that is quiet by day and turns into the city's busiest nightlife area after dark.</li>
+        <li><strong>Belem:</strong> A riverside district with the city's most important monuments from the Age of Discovery and the famous custard tart bakery.</li>
+        <li><strong>LX Factory:</strong> A former industrial complex under the 25 de Abril Bridge, now full of shops, restaurants, and street art.</li>
+      </ul>
+
+      <h2>What Are the Best Historical and Natural Places to Visit in Lisbon?</h2>
+      <ul>
+        <li><strong>Belem Tower:</strong> A 16th-century fortified tower on the Tagus River and a UNESCO World Heritage Site.</li>
+        <li><strong>Jeronimos Monastery:</strong> A masterpiece of Manueline architecture and the resting place of Vasco da Gama, also on the UNESCO list.</li>
+        <li><strong>Sao Jorge Castle:</strong> A Moorish castle on the highest hill of the old town, with panoramic views over Lisbon.</li>
+        <li><strong>Tram 28:</strong> The historic yellow tram line that winds through Graca, Alfama, Baixa, and Estrela.</li>
+        <li><strong>Padrao dos Descobrimentos:</strong> The Monument to the Discoveries in Belem, honoring the Portuguese explorers.</li>
+        <li><strong>Miradouro da Senhora do Monte:</strong> One of the highest viewpoints in the city, especially beautiful at sunset.</li>
+        <li><strong>Sintra:</strong> A nearby UNESCO-listed town in green hills, famous for the colorful Pena Palace and romantic estates.</li>
+      </ul>
+
+      <h2>What Are the Best Products to Buy in Lisbon?</h2>
+      <ul>
+        <li><strong>Azulejo Tiles:</strong> Hand-painted ceramic tiles, the most typical Portuguese souvenir.</li>
+        <li><strong>Port Wine:</strong> Sweet fortified wine from the Douro Valley, sold in many specialty shops.</li>
+        <li><strong>Cork Products:</strong> Bags, wallets, and accessories made from cork, as Portugal is the world's largest cork producer.</li>
+        <li><strong>Canned Fish:</strong> Beautifully packaged Portuguese sardines and other preserved fish.</li>
+        <li><strong>Ginjinha:</strong> A traditional sour cherry liqueur, often sold in small bottles.</li>
+        <li><strong>Portuguese Soaps:</strong> Elegantly wrapped soaps from historic Portuguese brands.</li>
+        <li><strong>Filigree Jewelry:</strong> Delicate traditional gold and silver jewelry.</li>
+      </ul>
+
+      <h2>What Are the Must-Try Foods in Lisbon?</h2>
+      <ul>
+        <li><strong>Pastel de Nata:</strong> The famous Portuguese custard tart with a crispy pastry, best enjoyed warm with cinnamon.</li>
+        <li><strong>Bacalhau:</strong> Salted cod, the national ingredient of Portugal, prepared in countless ways such as bacalhau a bras.</li>
+        <li><strong>Grilled Sardines:</strong> A summer classic, especially during the Santo Antonio festivities in June.</li>
+        <li><strong>Bifana:</strong> A simple and delicious sandwich with marinated pork in a soft roll.</li>
+        <li><strong>Ameijoas a Bulhao Pato:</strong> Clams cooked with garlic, olive oil, coriander, and lemon.</li>
+        <li><strong>Caldo Verde:</strong> A comforting soup made with kale, potatoes, and slices of chorizo.</li>
+      </ul>
+
+      <hr/>
+      <p>Whether you're riding the historic Tram 28 through Alfama, listening to fado in a small tavern, admiring the monuments of Belem, enjoying a warm pastel de nata, or taking a day trip to the palaces of Sintra, Lisbon offers a charming, sunny, and soulful city experience that makes it one of the most beloved capitals in Europe.</p>
+
+      `,
+      image: "/images/lisbon.jpg"
+    },
+    {
+      slug: "discover-siem-reap",
+      title: "Siem Reap",
+      region: "Asia",
+      keywords: "Siem Reap travel guide, Siem Reap Cambodia, Angkor Wat, Angkor Thom, Bayon Temple, Ta Prohm, Banteay Srei, Pub Street, Tonle Sap, Kulen Mountain, Fish Amok, Things to do in Siem Reap, Best time to visit Siem Reap",
+      summary: "Siem Reap, the gateway to the temples of Angkor in Cambodia, known for Angkor Wat at sunrise, jungle-covered Ta Prohm, floating villages on Tonle Sap Lake, lively night markets, and Khmer cuisine.",
+      metaDescription: "Siem Reap travel guide: Angkor Wat, Bayon, Ta Prohm, Pub Street, Tonle Sap Lake, Cambodian food, shopping and travel tips.",
+      content: `
+      <p><strong>Siem Reap</strong> is a city in northwestern Cambodia and the capital of Siem Reap Province, with around 250,000 inhabitants, located near the northern shore of Tonle Sap, the largest freshwater lake in Southeast Asia. The city is the gateway to the Angkor Archaeological Park, the former capital of the Khmer Empire, which ruled much of Southeast Asia from the 9th to the 15th century. The temples of Angkor, including Angkor Wat, the largest religious monument in the world, were declared a UNESCO World Heritage Site in 1992. Since then, Siem Reap has grown from a small town into one of the most visited destinations in Asia, with a relaxed riverside center, colorful markets, and a lively nightlife. The city is served by Siem Reap-Angkor International Airport, which opened in 2023 about 40 kilometers east of the city. The official language is Khmer, and the currency is the Cambodian riel (KHR), although US dollars are widely accepted. The best time to visit is during the dry and cooler season from November to February, while the rainy season from May to October turns the countryside green but brings heavy afternoon showers.</p>
+
+      <h2>What Are the Most Popular Areas to Visit in Siem Reap?</h2>
+      <ul>
+        <li><strong>Pub Street:</strong> The lively heart of the city's nightlife, full of bars, restaurants, and street food.</li>
+        <li><strong>Old Market (Psar Chas):</strong> A traditional market selling souvenirs, spices, textiles, and fresh produce.</li>
+        <li><strong>Siem Reap River:</strong> A peaceful riverside area with shady paths, small bridges, and cafés.</li>
+        <li><strong>Wat Bo Area:</strong> A quieter neighborhood east of the river with boutique hotels and the historic Wat Bo pagoda.</li>
+        <li><strong>Angkor Night Market:</strong> An evening market with handicrafts, clothing, and local snacks.</li>
+        <li><strong>Phare, the Cambodian Circus:</strong> A popular evening performance combining acrobatics, theater, and music.</li>
+      </ul>
+
+      <h2>What Are the Best Historical and Natural Places to Visit in Siem Reap?</h2>
+      <ul>
+        <li><strong>Angkor Wat:</strong> The iconic 12th-century temple complex and national symbol of Cambodia, especially spectacular at sunrise.</li>
+        <li><strong>Angkor Thom:</strong> The last great capital of the Khmer Empire, entered through monumental gates decorated with stone faces.</li>
+        <li><strong>Bayon Temple:</strong> The temple at the center of Angkor Thom, famous for its many serene smiling stone faces.</li>
+        <li><strong>Ta Prohm:</strong> A temple partly swallowed by the jungle, with giant tree roots growing over its walls.</li>
+        <li><strong>Banteay Srei:</strong> A small 10th-century temple made of pink sandstone with remarkably fine carvings.</li>
+        <li><strong>Tonle Sap Lake:</strong> A huge lake with floating and stilted villages such as Kampong Phluk.</li>
+        <li><strong>Phnom Kulen:</strong> A sacred mountain with waterfalls, a reclining Buddha, and ancient carvings in the riverbed.</li>
+      </ul>
+
+      <h2>What Are the Best Products to Buy in Siem Reap?</h2>
+      <ul>
+        <li><strong>Krama Scarves:</strong> The traditional checkered Cambodian cotton scarf, used in daily life.</li>
+        <li><strong>Silk Products:</strong> Hand-woven Cambodian silk scarves, clothing, and fabrics.</li>
+        <li><strong>Kampot Pepper:</strong> World-famous pepper from southern Cambodia, available in black, red, and white varieties.</li>
+        <li><strong>Stone and Wood Carvings:</strong> Handmade sculptures inspired by Angkor's temples, made by local artisans.</li>
+        <li><strong>Palm Sugar:</strong> Natural sweetener made from the sap of the sugar palm, Cambodia's national tree.</li>
+        <li><strong>Lacquerware:</strong> Decorative boxes, bowls, and trays with traditional designs.</li>
+      </ul>
+
+      <h2>What Are the Must-Try Foods in Siem Reap?</h2>
+      <ul>
+        <li><strong>Fish Amok:</strong> Cambodia's signature dish, a fragrant fish curry with coconut milk, steamed in banana leaves.</li>
+        <li><strong>Lok Lak:</strong> Stir-fried beef served with a lime and black pepper dipping sauce, rice, and fresh vegetables.</li>
+        <li><strong>Nom Banh Chok:</strong> Fresh rice noodles topped with a green fish curry and herbs, a popular breakfast dish.</li>
+        <li><strong>Bai Sach Chrouk:</strong> Grilled pork with broken rice, another classic Cambodian breakfast.</li>
+        <li><strong>Kuy Teav:</strong> A noodle soup with pork or beef broth, garnished with herbs and lime.</li>
+        <li><strong>Num Ansom:</strong> Sticky rice cakes wrapped in banana leaves and filled with mung beans and pork or banana.</li>
+      </ul>
+
+      <hr/>
+      <p>Whether you're watching the sunrise over Angkor Wat, exploring the jungle-covered ruins of Ta Prohm, gazing at the stone faces of Bayon, visiting the floating villages of Tonle Sap, or enjoying fish amok on Pub Street, Siem Reap offers an unforgettable mix of ancient history, Khmer culture, and warm hospitality that makes it one of the most remarkable destinations in Asia.</p>
+
+      `,
+      image: "/images/siem-reap.jpg"
     }
 
 ] satisfies ({ region: Region | null } & Record<string, unknown>)[];
