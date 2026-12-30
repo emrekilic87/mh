@@ -140,6 +140,8 @@ export const countryBySlug: Record<string, string> = {
   "discover-melbourne": "australia",
   "discover-lisbon": "portugal",
   "discover-siem-reap": "cambodia",
+  "discover-dubrovnik": "croatia",
+  "discover-oaxaca": "mexico",
 };
 
 const continentByCountry: Record<string, string> = {

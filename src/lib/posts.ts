@@ -7490,6 +7490,121 @@ export const posts = [
 
       `,
       image: "/images/siem-reap.jpg"
+    },
+    {
+      slug: "discover-dubrovnik",
+      title: "Dubrovnik",
+      region: "Europe",
+      keywords: "Dubrovnik travel guide, Dubrovnik Croatia, Dubrovnik Old Town, City Walls of Dubrovnik, Stradun, Lokrum Island, Mount Srd, Fort Lovrijenac, Rector's Palace, Banje Beach, Things to do in Dubrovnik, Best time to visit Dubrovnik",
+      summary: "Dubrovnik, the walled Pearl of the Adriatic in southern Croatia, known for its UNESCO-listed Old Town, medieval city walls, marble-paved Stradun, island trips to Lokrum, and fresh Dalmatian seafood.",
+      metaDescription: "Dubrovnik travel guide: Old Town, City Walls, Stradun, Lokrum Island, Mount Srd, Croatian food, shopping and travel tips.",
+      content: `
+      <p><strong>Dubrovnik</strong> is a city on the Adriatic coast in the far south of Croatia, in the region of Dalmatia, with around 40,000 inhabitants. Often called the Pearl of the Adriatic, it was for centuries the center of the Republic of Ragusa, a maritime republic that flourished through trade and diplomacy from the 14th century until 1808. Its Old Town, surrounded by massive stone walls nearly two kilometers long, was declared a UNESCO World Heritage Site in 1979. The city was heavily damaged during the siege of 1991 and 1992, but it was carefully restored and is today one of the most visited destinations on the Mediterranean, also known worldwide as a filming location for the series Game of Thrones. The city is served by Dubrovnik Airport in Cilipi, about 20 kilometers southeast of the center. The official language is Croatian, and the currency is the euro (EUR), which Croatia adopted in 2023. The best time to visit is in May, June, September, and early October, when the weather is warm and the sea is pleasant, while July and August are very hot and crowded with cruise visitors.</p>
+
+      <h2>What Are the Most Popular Areas to Visit in Dubrovnik?</h2>
+      <ul>
+        <li><strong>Stradun:</strong> The main limestone-paved street of the Old Town, lined with cafés, shops, and historic buildings.</li>
+        <li><strong>Old Port:</strong> The small historic harbor where boats leave for Lokrum and the Elaphiti Islands.</li>
+        <li><strong>Pile Gate:</strong> The main western entrance to the Old Town and the starting point for most visits.</li>
+        <li><strong>Banje Beach:</strong> The city's most popular pebble beach, with views of the Old Town walls.</li>
+        <li><strong>Lapad Peninsula:</strong> A greener residential area with hotels, a seaside promenade, and family-friendly beaches.</li>
+        <li><strong>Gruz:</strong> The main port district with the ferry terminal and a local morning market.</li>
+      </ul>
+
+      <h2>What Are the Best Historical and Natural Places to Visit in Dubrovnik?</h2>
+      <ul>
+        <li><strong>City Walls of Dubrovnik:</strong> A walk along the medieval walls offers spectacular views of the terracotta rooftops and the sea.</li>
+        <li><strong>Fort Lovrijenac:</strong> A fortress on a cliff outside the walls, guarding the western approach to the city.</li>
+        <li><strong>Rector's Palace:</strong> The Gothic-Renaissance seat of the government of the Republic of Ragusa, now a museum.</li>
+        <li><strong>Franciscan Monastery:</strong> Home to one of the oldest still-operating pharmacies in Europe, founded in 1317.</li>
+        <li><strong>Dubrovnik Cathedral:</strong> A Baroque cathedral with a treasury of religious relics and art.</li>
+        <li><strong>Lokrum Island:</strong> A short boat ride from the Old Port, with pine forests, a botanical garden, and peacocks.</li>
+        <li><strong>Mount Srd:</strong> The hill above the city, reached by cable car, with panoramic views over the Old Town and islands.</li>
+      </ul>
+
+      <h2>What Are the Best Products to Buy in Dubrovnik?</h2>
+      <ul>
+        <li><strong>Konavle Embroidery:</strong> Traditional hand embroidery from the Konavle region south of the city.</li>
+        <li><strong>Croatian Olive Oil:</strong> High-quality olive oil from Dalmatian olive groves.</li>
+        <li><strong>Dalmatian Wines:</strong> Red wines such as Plavac Mali and Dingac from the nearby Peljesac Peninsula.</li>
+        <li><strong>Candied Orange Peel (Arancini):</strong> A traditional Dubrovnik sweet made from local citrus.</li>
+        <li><strong>Lavender Products:</strong> Lavender oils, soaps, and sachets from the Dalmatian islands.</li>
+        <li><strong>Neckties (Kravata):</strong> Croatia is the birthplace of the necktie, and stylish ties are a popular souvenir.</li>
+      </ul>
+
+      <h2>What Are the Must-Try Foods in Dubrovnik?</h2>
+      <ul>
+        <li><strong>Black Risotto (Crni Rizot):</strong> Risotto made with cuttlefish or squid ink, a Dalmatian classic.</li>
+        <li><strong>Ston Oysters:</strong> Fresh oysters from the bay of Ston, a short drive from the city.</li>
+        <li><strong>Grilled Fish:</strong> Freshly caught Adriatic fish, grilled and served with olive oil and Swiss chard.</li>
+        <li><strong>Pasticada:</strong> Slow-cooked beef in a sweet wine sauce, usually served with gnocchi.</li>
+        <li><strong>Peka:</strong> Meat or octopus slowly baked with vegetables under a bell-shaped iron lid.</li>
+        <li><strong>Rozata:</strong> Dubrovnik's traditional custard pudding with caramel, flavored with a local rose liqueur.</li>
+      </ul>
+
+      <hr/>
+      <p>Whether you're walking along the medieval City Walls, strolling down the polished Stradun, taking the cable car up Mount Srd, swimming at Banje Beach, or enjoying black risotto by the Old Port, Dubrovnik offers a stunning blend of history, sea, and Mediterranean charm that makes it one of the most beautiful cities in Europe.</p>
+
+      `,
+      image: "/images/dubrovnik.jpg"
+    },
+    {
+      slug: "discover-oaxaca",
+      title: "Oaxaca",
+      region: "North America",
+      keywords: "Oaxaca travel guide, Oaxaca de Juarez, Oaxaca Mexico, Monte Alban, Hierve el Agua, Santo Domingo de Guzman, Mitla, Arbol del Tule, Mole, Mezcal, Things to do in Oaxaca, Best time to visit Oaxaca",
+      summary: "Oaxaca, the colorful colonial capital of southern Mexico, known for its UNESCO-listed historic center, the ancient Zapotec city of Monte Alban, the petrified waterfalls of Hierve el Agua, mole, mezcal, and vibrant crafts.",
+      metaDescription: "Oaxaca travel guide: Santo Domingo, Monte Alban, Hierve el Agua, Mitla, mole and mezcal, Mexican crafts and travel tips.",
+      content: `
+      <p><strong>Oaxaca</strong>, officially Oaxaca de Juarez, is the capital of the state of Oaxaca in southern Mexico, located in a high valley of the Sierra Madre del Sur at about 1,550 meters above sea level, with around 300,000 inhabitants in the city and more in the surrounding metropolitan area. The valley was home to the Zapotec civilization, whose capital Monte Alban dominated the region for more than a thousand years. The Spanish founded the colonial city in the 16th century, and its historic center, with green stone buildings and grand churches, was declared a UNESCO World Heritage Site in 1987 together with Monte Alban. Today Oaxaca is considered one of the cultural capitals of Mexico, famous for its indigenous traditions, colorful markets, folk art, Day of the Dead celebrations, and the Guelaguetza festival held every July. The city is served by Oaxaca International Airport, about 10 kilometers south of the center. The official language is Spanish, though many indigenous languages such as Zapotec and Mixtec are still widely spoken in the region, and the currency is the Mexican peso (MXN). The best time to visit is during the dry season from October to April, with late October and early November being especially popular for the Day of the Dead.</p>
+
+      <h2>What Are the Most Popular Areas to Visit in Oaxaca?</h2>
+      <ul>
+        <li><strong>Historic Center:</strong> A grid of colorful colonial streets with churches, galleries, and restaurants.</li>
+        <li><strong>Zocalo:</strong> The main square of the city, shaded by trees and surrounded by cafés and the cathedral.</li>
+        <li><strong>Andador Macedonio Alcala:</strong> A pedestrian street connecting the Zocalo with the Santo Domingo church.</li>
+        <li><strong>Jalatlaco:</strong> A charming old neighborhood with cobblestone streets, murals, and small cafés.</li>
+        <li><strong>Mercado 20 de Noviembre:</strong> A food market famous for its smoky grilled meat hall and local dishes.</li>
+        <li><strong>Mercado Benito Juarez:</strong> A busy traditional market selling crafts, chocolate, spices, and textiles.</li>
+      </ul>
+
+      <h2>What Are the Best Historical and Natural Places to Visit in Oaxaca?</h2>
+      <ul>
+        <li><strong>Monte Alban:</strong> The ancient Zapotec capital on a flattened mountaintop, with pyramids, plazas, and a ball court.</li>
+        <li><strong>Templo de Santo Domingo de Guzman:</strong> A magnificent Baroque church with a richly gilded interior.</li>
+        <li><strong>Museo de las Culturas de Oaxaca:</strong> A museum in the former Santo Domingo monastery, displaying treasures from Monte Alban's Tomb 7.</li>
+        <li><strong>Ethnobotanical Garden:</strong> A garden next to Santo Domingo showcasing native plants of the state of Oaxaca.</li>
+        <li><strong>Mitla:</strong> An archaeological site known for its unique geometric stone mosaics.</li>
+        <li><strong>Hierve el Agua:</strong> Mineral formations that look like frozen waterfalls, with natural pools overlooking the valley.</li>
+        <li><strong>Arbol del Tule:</strong> A giant Montezuma cypress in Santa Maria del Tule with one of the widest trunks in the world.</li>
+      </ul>
+
+      <h2>What Are the Best Products to Buy in Oaxaca?</h2>
+      <ul>
+        <li><strong>Mezcal:</strong> Oaxaca is the heart of mezcal production, with many small family distilleries.</li>
+        <li><strong>Oaxacan Chocolate:</strong> Stone-ground chocolate with cinnamon and sugar, used for hot chocolate drinks.</li>
+        <li><strong>Alebrijes:</strong> Brightly painted wooden figures of fantastic animals from villages like San Martin Tilcajete.</li>
+        <li><strong>Barro Negro Pottery:</strong> Shiny black clay pottery from San Bartolo Coyotepec.</li>
+        <li><strong>Handwoven Rugs:</strong> Wool rugs made with natural dyes in the weaving village of Teotitlan del Valle.</li>
+        <li><strong>Mole Paste:</strong> Ready-made mole pastes to take home and prepare the famous sauce.</li>
+      </ul>
+
+      <h2>What Are the Must-Try Foods in Oaxaca?</h2>
+      <ul>
+        <li><strong>Mole Negro:</strong> A rich, dark sauce made with chiles, spices, and chocolate, often served with chicken.</li>
+        <li><strong>Tlayudas:</strong> Large, crispy tortillas topped with bean paste, quesillo cheese, and meat.</li>
+        <li><strong>Quesillo:</strong> Oaxaca's famous stringy cheese, wound into balls.</li>
+        <li><strong>Tasajo and Cecina:</strong> Thinly sliced grilled beef and chile-marinated pork, best tried at the market grills.</li>
+        <li><strong>Memelas:</strong> Thick corn cakes topped with pork lard, beans, and cheese.</li>
+        <li><strong>Chapulines:</strong> Toasted grasshoppers seasoned with lime, garlic, and chile, a local snack.</li>
+        <li><strong>Tejate:</strong> A traditional pre-Hispanic drink made from corn and cacao.</li>
+      </ul>
+
+      <hr/>
+      <p>Whether you're exploring the ancient ruins of Monte Alban, admiring the golden interior of Santo Domingo, swimming in the pools of Hierve el Agua, tasting mezcal in a village distillery, or enjoying mole negro in a lively market, Oaxaca offers a rich blend of indigenous culture, colonial beauty, and unforgettable cuisine that makes it one of the most fascinating cities in Mexico.</p>
+
+      `,
+      image: "/images/oaxaca.jpg"
     }
 
 ] satisfies ({ region: Region | null } & Record<string, unknown>)[];
