@@ -7605,6 +7605,122 @@ export const posts = [
 
       `,
       image: "/images/oaxaca.jpg"
+    },
+    {
+      slug: "discover-fes",
+      title: "Fes",
+      region: "Africa",
+      keywords: "Fes travel guide, Fez Morocco, Fes el-Bali, Fes medina, Chouara Tannery, Al-Qarawiyyin, Bou Inania Madrasa, Bab Bou Jeloud, Merinid Tombs, Things to do in Fes, Best time to visit Fes",
+      summary: "Fes, the oldest of Morocco's imperial cities, known for its UNESCO-listed medina of Fes el-Bali, the historic Chouara Tannery, the University of al-Qarawiyyin, ornate madrasas, leather crafts, and traditional Moroccan cuisine.",
+      metaDescription: "Fes travel guide: Fes el-Bali medina, Chouara Tannery, Al-Qarawiyyin, Bou Inania Madrasa, pastilla and leather goods, Moroccan travel tips.",
+      content: `
+      <p><strong>Fes</strong>, also spelled Fez, is one of the largest cities in Morocco, located in the north of the country between the Rif and Middle Atlas mountains, with more than a million inhabitants. Founded by Idris I at the end of the 8th century and expanded by his son Idris II in the early 9th century, it is the oldest of Morocco's four imperial cities and served as the capital several times, reaching its golden age under the Marinid dynasty in the 13th and 14th centuries. Its old medina, Fes el-Bali, is one of the best preserved medieval Islamic cities in the world and is considered one of the largest car-free urban areas anywhere, with thousands of narrow alleys where donkeys still carry goods. Fes el-Bali was declared a UNESCO World Heritage Site in 1981, and the city is also home to the University of al-Qarawiyyin, founded in 859 by Fatima al-Fihri and often described as the oldest continuously operating university in the world. The city is served by Fes-Saiss Airport, about 15 kilometers south of the center. The official languages are Arabic and Amazigh, Moroccan Arabic (Darija) is spoken in daily life, and French is widely understood. The currency is the Moroccan dirham (MAD). The best time to visit is in spring (March to May) and autumn (September to November), when temperatures are mild, while summers can be very hot and winters cool and rainy.</p>
+
+      <h2>What Are the Most Popular Areas to Visit in Fes?</h2>
+      <ul>
+        <li><strong>Fes el-Bali:</strong> The vast old medina, a maze of souks, workshops, mosques, and hidden riads.</li>
+        <li><strong>Bab Bou Jeloud:</strong> The famous Blue Gate, decorated with blue and green tiles, and the main entrance to the medina.</li>
+        <li><strong>Talaa Kebira:</strong> The main street of the medina, lined with shops, food stalls, and historic buildings.</li>
+        <li><strong>Place Seffarine:</strong> A small square where coppersmiths hammer pots and trays by hand.</li>
+        <li><strong>Fes el-Jdid:</strong> The "new" Fes built by the Marinids, home to the Royal Palace and the old Jewish quarter, the Mellah.</li>
+        <li><strong>Ville Nouvelle:</strong> The modern district built during the French era, with wide avenues, cafés, and restaurants.</li>
+      </ul>
+
+      <h2>What Are the Best Historical and Natural Places to Visit in Fes?</h2>
+      <ul>
+        <li><strong>Chouara Tannery:</strong> The largest and most famous tannery in the city, where leather is still dyed in stone pits as it was centuries ago.</li>
+        <li><strong>Al-Qarawiyyin Mosque and University:</strong> One of the oldest religious and educational institutions in the Islamic world.</li>
+        <li><strong>Bou Inania Madrasa:</strong> A 14th-century Marinid religious school with carved cedar wood, stucco, and zellige tilework.</li>
+        <li><strong>Al-Attarine Madrasa:</strong> A smaller Marinid madrasa near the spice market, known for its exquisite decoration.</li>
+        <li><strong>Royal Palace Gates:</strong> The monumental golden brass doors of Dar el-Makhzen in Fes el-Jdid.</li>
+        <li><strong>Nejjarine Museum of Wooden Arts:</strong> A beautifully restored caravanserai displaying traditional woodwork.</li>
+        <li><strong>Merinid Tombs:</strong> Ruined tombs on a hill north of the medina, offering a panoramic view over the old city, especially at sunset.</li>
+      </ul>
+
+      <h2>What Are the Best Products to Buy in Fes?</h2>
+      <ul>
+        <li><strong>Leather Goods:</strong> Bags, jackets, belts, and poufs made from leather tanned in the city's historic tanneries.</li>
+        <li><strong>Babouches:</strong> Traditional Moroccan leather slippers in many colors.</li>
+        <li><strong>Fes Blue Pottery:</strong> Hand-painted ceramics in the city's characteristic cobalt blue.</li>
+        <li><strong>Brass and Copper Lanterns:</strong> Handcrafted lamps and trays from the workshops around Place Seffarine.</li>
+        <li><strong>Argan Oil:</strong> Morocco's famous oil, used both in cooking and in cosmetics.</li>
+        <li><strong>Spices:</strong> Ras el hanout, cumin, saffron, and other spice blends from the medina's markets.</li>
+      </ul>
+
+      <h2>What Are the Must-Try Foods in Fes?</h2>
+      <ul>
+        <li><strong>Pastilla:</strong> A flaky pastry filled with spiced meat, almonds, and cinnamon, a specialty associated with Fes.</li>
+        <li><strong>Tagine:</strong> Slow-cooked stews of meat or vegetables, often with preserved lemons, olives, or prunes.</li>
+        <li><strong>Couscous:</strong> Steamed semolina served with vegetables and meat, traditionally eaten on Fridays.</li>
+        <li><strong>Bissara:</strong> A thick fava bean soup with olive oil and cumin, a popular breakfast in Fes.</li>
+        <li><strong>Harira:</strong> A hearty soup of tomatoes, lentils, and chickpeas, especially popular during Ramadan.</li>
+        <li><strong>Msemen:</strong> Square, layered flatbread often served with honey or butter.</li>
+        <li><strong>Mint Tea:</strong> Sweet green tea with fresh mint, the symbol of Moroccan hospitality.</li>
+      </ul>
+
+      <hr/>
+      <p>Whether you're getting lost in the alleys of Fes el-Bali, watching the dyers at work in the Chouara Tannery, admiring the tilework of the Bou Inania Madrasa, enjoying the sunset from the Merinid Tombs, or tasting pastilla in a traditional riad, Fes offers an authentic journey into Morocco's history and craftsmanship that makes it one of the most fascinating cities in North Africa.</p>
+
+      `,
+      image: "/images/fes.jpg"
+    },
+    {
+      slug: "discover-chiang-mai",
+      title: "Chiang Mai",
+      region: "Asia",
+      keywords: "Chiang Mai travel guide, Chiang Mai Thailand, Northern Thailand, Doi Suthep, Wat Chedi Luang, Wat Phra Singh, Old City Chiang Mai, Nimmanhaemin, Doi Inthanon, Khao Soi, Things to do in Chiang Mai, Best time to visit Chiang Mai",
+      summary: "Chiang Mai, the cultural capital of northern Thailand and former seat of the Lanna Kingdom, known for its moated Old City, hundreds of Buddhist temples, the mountaintop Wat Phra That Doi Suthep, lively night markets, and khao soi.",
+      metaDescription: "Chiang Mai travel guide: Old City temples, Doi Suthep, Doi Inthanon, night markets, khao soi, northern Thai crafts and travel tips.",
+      content: `
+      <p><strong>Chiang Mai</strong> is the largest city in northern Thailand, located in a valley along the Ping River surrounded by forested mountains, about 700 kilometers north of Bangkok. The city itself has more than 100,000 inhabitants, while its wider urban area is home to around a million people. Chiang Mai was founded in 1296 by King Mangrai as the capital of the Lanna Kingdom, and its square Old City, still surrounded by a moat and remains of the brick walls, preserves many of the temples built during that era. Today Chiang Mai is known as the cultural capital of the north, famous for its more than 300 temples, handicraft villages, cooking schools, and festivals such as Yi Peng and Loy Krathong in November and Songkran in April. The city is served by Chiang Mai International Airport, just a few kilometers southwest of the Old City. The official language is Thai, and the local Northern Thai dialect is widely spoken. The currency is the Thai baht (THB). The best time to visit is during the cool and dry season from November to February, while the hot season from March to April can bring smoky air from agricultural burning.</p>
+
+      <h2>What Are the Most Popular Areas to Visit in Chiang Mai?</h2>
+      <ul>
+        <li><strong>Old City:</strong> The historic center inside the moat, full of temples, guesthouses, cafés, and quiet lanes.</li>
+        <li><strong>Tha Phae Gate:</strong> The best-known gate of the old city walls and a lively meeting point.</li>
+        <li><strong>Nimmanhaemin Road:</strong> A trendy area with coffee shops, boutiques, restaurants, and nightlife.</li>
+        <li><strong>Sunday Walking Street:</strong> A huge weekly market along Ratchadamnoen Road selling crafts, clothes, and street food.</li>
+        <li><strong>Night Bazaar:</strong> An evening market on Chang Khlan Road with souvenirs, food courts, and live music.</li>
+        <li><strong>Warorot Market:</strong> A busy local market near the Ping River, great for snacks, dried goods, and northern Thai specialties.</li>
+      </ul>
+
+      <h2>What Are the Best Historical and Natural Places to Visit in Chiang Mai?</h2>
+      <ul>
+        <li><strong>Wat Phra That Doi Suthep:</strong> A sacred golden temple on a mountain overlooking the city, reached by a long naga staircase.</li>
+        <li><strong>Wat Chedi Luang:</strong> A temple with a massive ruined chedi that once housed the Emerald Buddha.</li>
+        <li><strong>Wat Phra Singh:</strong> One of the most revered temples in the city, a fine example of classic Lanna architecture.</li>
+        <li><strong>Wat Chiang Man:</strong> Believed to be the oldest temple in Chiang Mai, founded by King Mangrai.</li>
+        <li><strong>Wat Umong:</strong> A peaceful forest temple known for its ancient meditation tunnels.</li>
+        <li><strong>Doi Inthanon National Park:</strong> Home to the highest mountain in Thailand, with waterfalls, cloud forest, and twin royal pagodas.</li>
+        <li><strong>Bua Thong Sticky Waterfalls:</strong> Limestone falls north of the city that you can climb barefoot thanks to their grippy surface.</li>
+      </ul>
+
+      <h2>What Are the Best Products to Buy in Chiang Mai?</h2>
+      <ul>
+        <li><strong>Bo Sang Umbrellas:</strong> Hand-painted paper and cotton umbrellas from the village of Bo Sang.</li>
+        <li><strong>Thai Silk and Textiles:</strong> Woven fabrics, scarves, and hill tribe embroidery.</li>
+        <li><strong>Silverware:</strong> Handcrafted silver jewelry and bowls from the silversmiths of Wualai Road.</li>
+        <li><strong>Celadon Pottery:</strong> Jade-green glazed ceramics with a long tradition in northern Thailand.</li>
+        <li><strong>Wood Carvings:</strong> Decorative carvings and furniture from craft villages around the city.</li>
+        <li><strong>Northern Thai Coffee:</strong> Arabica coffee grown in the mountains of northern Thailand.</li>
+      </ul>
+
+      <h2>What Are the Must-Try Foods in Chiang Mai?</h2>
+      <ul>
+        <li><strong>Khao Soi:</strong> The signature dish of Chiang Mai, a curry noodle soup topped with crispy fried noodles.</li>
+        <li><strong>Sai Ua:</strong> A spicy northern Thai sausage flavored with lemongrass, galangal, and herbs.</li>
+        <li><strong>Nam Prik Num:</strong> A smoky green chili dip served with vegetables and pork cracklings.</li>
+        <li><strong>Gaeng Hang Lay:</strong> A rich, mildly sweet pork curry with Burmese influences.</li>
+        <li><strong>Khao Niao:</strong> Sticky rice, the staple of northern Thai meals, eaten by hand.</li>
+        <li><strong>Khantoke Dinner:</strong> A traditional northern meal of several dishes served on a low round tray, often with dance performances.</li>
+        <li><strong>Mango Sticky Rice:</strong> Sweet sticky rice with coconut milk and fresh mango.</li>
+      </ul>
+
+      <hr/>
+      <p>Whether you're exploring the temples of the Old City, climbing the steps to Wat Phra That Doi Suthep, browsing the Sunday Walking Street, hiking in Doi Inthanon National Park, or enjoying a bowl of khao soi, Chiang Mai offers a relaxed blend of Lanna culture, mountain nature, and delicious food that makes it one of the most charming cities in Southeast Asia.</p>
+
+      `,
+      image: "/images/chiang-mai.jpg"
     }
 
 ] satisfies ({ region: Region | null } & Record<string, unknown>)[];

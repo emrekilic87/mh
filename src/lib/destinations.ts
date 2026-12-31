@@ -142,6 +142,8 @@ export const countryBySlug: Record<string, string> = {
   "discover-siem-reap": "cambodia",
   "discover-dubrovnik": "croatia",
   "discover-oaxaca": "mexico",
+  "discover-fes": "morocco",
+  "discover-chiang-mai": "thailand",
 };
 
 const continentByCountry: Record<string, string> = {
@@ -177,6 +179,7 @@ const aliasesBySlug: Record<string, string[]> = {
   "discover-cancun": ["Cancun"],
   "discover-turkiye": ["Turkiye"],
   "discover-monte-carlo": ["Monte-Carlo"],
+  "discover-fes": ["Fez"],
 };
 
 const getCountry = (slug: string) => countryBySlug[slug];

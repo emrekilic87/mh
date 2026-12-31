@@ -141,6 +141,8 @@ const coordinatesBySlug: Record<string, [number, number]> = {
   "discover-siem-reap": [103.86, 13.36],
   "discover-dubrovnik": [18.09, 42.65],
   "discover-oaxaca": [-96.73, 17.07],
+  "discover-fes": [-5.0, 34.03],
+  "discover-chiang-mai": [98.99, 18.79],
 };
 
 // destinations.ts'deki ülke anahtarı → world-atlas'taki ISO 3166-1 sayısal kodu
