@@ -143,6 +143,8 @@ const coordinatesBySlug: Record<string, [number, number]> = {
   "discover-oaxaca": [-96.73, 17.07],
   "discover-fes": [-5.0, 34.03],
   "discover-chiang-mai": [98.99, 18.79],
+  "discover-muscat": [58.41, 23.59],
+  "discover-vancouver": [-123.12, 49.28],
 };
 
 // destinations.ts'deki ülke anahtarı → world-atlas'taki ISO 3166-1 sayısal kodu
@@ -159,6 +161,7 @@ const isoByCountry: Record<string, string> = {
   azerbaijan: "031", uzbekistan: "860", iceland: "352", serbia: "688", tunisia: "788",
   monaco: "492", laos: "418", senegal: "686", colombia: "170", malta: "470", canada: "124",
   egypt: "818", hungary: "348", kenya: "404", slovenia: "705", cambodia: "116",
+  oman: "512",
 };
 
 export type MapPlace = {

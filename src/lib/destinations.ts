@@ -144,12 +144,15 @@ export const countryBySlug: Record<string, string> = {
   "discover-oaxaca": "mexico",
   "discover-fes": "morocco",
   "discover-chiang-mai": "thailand",
+  "discover-muscat": "oman",
+  "discover-vancouver": "canada",
 };
 
 const continentByCountry: Record<string, string> = {
   japan: "asia", "south-korea": "asia", indonesia: "asia", thailand: "asia", malaysia: "asia",
   singapore: "asia", vietnam: "asia", india: "asia", "sri-lanka": "asia", china: "asia",
   philippines: "asia", nepal: "asia", uzbekistan: "asia", laos: "asia", cambodia: "asia",
+  oman: "asia",
   france: "europe", portugal: "europe", italy: "europe", spain: "europe", croatia: "europe",
   montenegro: "europe", turkiye: "europe", ireland: "europe", austria: "europe", norway: "europe",
   luxembourg: "europe", greece: "europe", uk: "europe", sweden: "europe", belgium: "europe",

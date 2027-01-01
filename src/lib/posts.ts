@@ -7721,6 +7721,123 @@ export const posts = [
 
       `,
       image: "/images/chiang-mai.jpg"
+    },
+    {
+      slug: "discover-muscat",
+      title: "Muscat",
+      region: "Asia",
+      keywords: "Muscat travel guide, Muscat Oman, Sultan Qaboos Grand Mosque, Mutrah Souq, Mutrah Corniche, Royal Opera House Muscat, Old Muscat, Al Jalali Fort, Wadi Shab, Omani halwa, Things to do in Muscat, Best time to visit Muscat",
+      summary: "Muscat, the capital of Oman, set between rugged mountains and the Gulf of Oman, known for the Sultan Qaboos Grand Mosque, the Mutrah Souq and Corniche, Portuguese-era forts, frankincense, and easy trips to wadis and desert.",
+      metaDescription: "Muscat travel guide: Sultan Qaboos Grand Mosque, Mutrah Souq, Old Muscat forts, wadis, frankincense, Omani halwa and travel tips.",
+      content: `
+      <p><strong>Muscat</strong> is the capital and largest city of Oman, stretching along the coast of the Gulf of Oman between the sea and the rocky Al Hajar Mountains. The wider Muscat Governorate is home to around 1.5 million people. For centuries Muscat was an important trading port linking Arabia, Persia, India, and East Africa, and it was controlled by the Portuguese in the 16th and 17th centuries, who left behind the forts of Al Jalali and Al Mirani guarding the old harbor. Today the city is known for its low white buildings, clean corniches, grand mosque, and traditional souqs, making it one of the most relaxed and authentic capitals in the Gulf. The city is served by Muscat International Airport, located in the Seeb area northwest of the center. The official language is Arabic, and English is widely spoken. The currency is the Omani rial (OMR). The best time to visit is from October to April, when temperatures are pleasant, while the summer months are extremely hot.</p>
+
+      <h2>What Are the Most Popular Areas to Visit in Muscat?</h2>
+      <ul>
+        <li><strong>Mutrah Corniche:</strong> A scenic seafront promenade lined with traditional houses, dhows, and mountain views.</li>
+        <li><strong>Mutrah Souq:</strong> One of the oldest markets in Arabia, a maze of alleys selling frankincense, silver, textiles, and spices.</li>
+        <li><strong>Old Muscat:</strong> The historic walled quarter with Al Alam Palace, museums, and the old harbor.</li>
+        <li><strong>Qurum:</strong> A modern district with a long sandy beach, parks, cafés, and shopping.</li>
+        <li><strong>Shatti Al Qurum:</strong> An upscale beachfront area popular for evening walks and restaurants.</li>
+        <li><strong>Al Mouj Muscat:</strong> A waterfront development with a marina, beach, golf course, and dining.</li>
+      </ul>
+
+      <h2>What Are the Best Historical and Natural Places to Visit in Muscat?</h2>
+      <ul>
+        <li><strong>Sultan Qaboos Grand Mosque:</strong> The country's main mosque, famous for its huge hand-woven prayer carpet and crystal chandelier.</li>
+        <li><strong>Royal Opera House Muscat:</strong> An elegant performing arts venue combining Omani and Islamic architecture.</li>
+        <li><strong>Al Jalali and Al Mirani Forts:</strong> Twin Portuguese-era forts overlooking the harbor of Old Muscat.</li>
+        <li><strong>Mutrah Fort:</strong> A hilltop fort above the corniche with views over the harbor.</li>
+        <li><strong>National Museum of Oman:</strong> A museum presenting the history, maritime heritage, and culture of Oman.</li>
+        <li><strong>Bimmah Sinkhole:</strong> A natural limestone sinkhole filled with turquoise water, on the coastal road southeast of the city.</li>
+        <li><strong>Wadi Shab:</strong> A spectacular canyon with emerald pools and a hidden cave waterfall, a popular day trip from Muscat.</li>
+      </ul>
+
+      <h2>What Are the Best Products to Buy in Muscat?</h2>
+      <ul>
+        <li><strong>Frankincense:</strong> Aromatic resin from southern Oman, sold in the souqs along with traditional burners.</li>
+        <li><strong>Omani Silver:</strong> Handcrafted jewelry, boxes, and ornaments with traditional designs.</li>
+        <li><strong>Khanjar:</strong> The curved Omani dagger, a national symbol, often sold as decorative pieces.</li>
+        <li><strong>Amouage Perfume:</strong> Luxury fragrances from an Omani perfume house.</li>
+        <li><strong>Omani Dates:</strong> High-quality dates in many varieties, often sold in gift boxes.</li>
+        <li><strong>Kuma Caps and Pashminas:</strong> Embroidered Omani caps and colorful shawls.</li>
+      </ul>
+
+      <h2>What Are the Must-Try Foods in Muscat?</h2>
+      <ul>
+        <li><strong>Shuwa:</strong> Marinated lamb or goat slow-cooked for many hours in an underground oven, a festive dish.</li>
+        <li><strong>Majboos:</strong> Spiced rice cooked with meat or chicken, a staple across the Gulf.</li>
+        <li><strong>Mashuai:</strong> Grilled kingfish served with lemon rice.</li>
+        <li><strong>Omani Halwa:</strong> A sticky sweet made with sugar, rosewater, saffron, and nuts, served with coffee.</li>
+        <li><strong>Kahwa:</strong> Omani coffee flavored with cardamom, traditionally served with dates.</li>
+        <li><strong>Mishkak:</strong> Grilled skewered meat sold as street food, especially in the evenings.</li>
+        <li><strong>Harees:</strong> A comforting dish of slow-cooked wheat and meat, popular during Ramadan.</li>
+      </ul>
+
+      <hr/>
+      <p>Whether you're admiring the Sultan Qaboos Grand Mosque, bargaining for frankincense in the Mutrah Souq, strolling the corniche at sunset, swimming in the pools of Wadi Shab, or sipping kahwa with dates and halwa, Muscat offers a calm and authentic taste of Arabian hospitality between mountains and sea.</p>
+
+      `,
+      image: "/images/muscat.jpg"
+    },
+    {
+      slug: "discover-vancouver",
+      title: "Vancouver",
+      region: "North America",
+      keywords: "Vancouver travel guide, Vancouver Canada, British Columbia, Stanley Park, Granville Island, Gastown, Capilano Suspension Bridge, Grouse Mountain, English Bay, Pacific Spirit, Things to do in Vancouver, Best time to visit Vancouver",
+      summary: "Vancouver, a coastal city in British Columbia, Canada, surrounded by mountains and the Pacific Ocean, known for Stanley Park, Granville Island, historic Gastown, diverse neighborhoods, and outstanding seafood and Asian cuisine.",
+      metaDescription: "Vancouver travel guide: Stanley Park, Granville Island, Gastown, Capilano Suspension Bridge, Grouse Mountain, local food and travel tips.",
+      content: `
+      <p><strong>Vancouver</strong> is a major coastal city in the province of British Columbia in western Canada, located between the Pacific Ocean and the Coast Mountains, near the border with the United States. The city has around 660,000 inhabitants, while Metro Vancouver is home to more than 2.6 million people, making it the third-largest metropolitan area in Canada. The area has been home to the Musqueam, Squamish, and Tsleil-Waututh peoples for thousands of years. The city was incorporated in 1886, the same year the Canadian Pacific Railway reached the coast, and it is named after the British navigator George Vancouver. Today Vancouver is known for its scenic setting, green spaces, multicultural population, and as a gateway to outdoor adventures, and it co-hosted the 2010 Winter Olympics with Whistler. The city is served by Vancouver International Airport (YVR), located in Richmond south of the city. The main languages are English and French as official languages of Canada, with English spoken everywhere. The currency is the Canadian dollar (CAD). The best time to visit is from June to September, when the weather is warm and driest, while winter is mild and rainy in the city and snowy in the nearby mountains.</p>
+
+      <h2>What Are the Most Popular Areas to Visit in Vancouver?</h2>
+      <ul>
+        <li><strong>Gastown:</strong> The oldest neighborhood in the city, with cobblestone streets, the famous Steam Clock, boutiques, and restaurants.</li>
+        <li><strong>Granville Island:</strong> A lively peninsula with a public market, artisan studios, theaters, and waterfront cafés.</li>
+        <li><strong>Downtown and Robson Street:</strong> The central shopping street with stores, cafés, and busy sidewalks.</li>
+        <li><strong>Chinatown:</strong> One of the largest Chinatowns in North America, with historic buildings and traditional shops.</li>
+        <li><strong>Kitsilano:</strong> A relaxed neighborhood with a popular beach, yoga studios, and cafés.</li>
+        <li><strong>Yaletown:</strong> A former warehouse district turned into a stylish area of restaurants and bars.</li>
+        <li><strong>Canada Place:</strong> A waterfront landmark with white sail-like roofs, the cruise ship terminal, and harbor views.</li>
+      </ul>
+
+      <h2>What Are the Best Historical and Natural Places to Visit in Vancouver?</h2>
+      <ul>
+        <li><strong>Stanley Park:</strong> A vast urban park surrounded by the Seawall, with forest trails, beaches, and totem poles at Brockton Point.</li>
+        <li><strong>Capilano Suspension Bridge Park:</strong> A famous suspension bridge high above the Capilano River in a rainforest setting.</li>
+        <li><strong>Grouse Mountain:</strong> A mountain in North Vancouver reached by the Skyride gondola, with city views, hiking, and skiing.</li>
+        <li><strong>Dr. Sun Yat-Sen Classical Chinese Garden:</strong> A tranquil Ming dynasty-style garden in Chinatown.</li>
+        <li><strong>Museum of Anthropology at UBC:</strong> A renowned museum displaying First Nations art, including monumental carved poles.</li>
+        <li><strong>Queen Elizabeth Park:</strong> A hilltop park with gardens, the Bloedel Conservatory, and panoramic views.</li>
+        <li><strong>English Bay Beach:</strong> A popular city beach known for its sunsets along the West End.</li>
+      </ul>
+
+      <h2>What Are the Best Products to Buy in Vancouver?</h2>
+      <ul>
+        <li><strong>Indigenous Art:</strong> Prints, carvings, and jewelry by Northwest Coast First Nations artists.</li>
+        <li><strong>Smoked Salmon:</strong> Wild Pacific salmon, often sold in gift packs that travel well.</li>
+        <li><strong>Maple Syrup:</strong> The classic Canadian souvenir, along with maple candies and cookies.</li>
+        <li><strong>Ice Wine:</strong> A sweet dessert wine from Canadian wineries, including those in British Columbia.</li>
+        <li><strong>Outdoor Clothing:</strong> Vancouver is the home of brands such as Arc'teryx and Lululemon.</li>
+        <li><strong>Local Crafts:</strong> Handmade ceramics, jewelry, and art from the studios of Granville Island.</li>
+      </ul>
+
+      <h2>What Are the Must-Try Foods in Vancouver?</h2>
+      <ul>
+        <li><strong>Pacific Salmon:</strong> Fresh wild salmon, grilled, cedar-planked, or served as sashimi.</li>
+        <li><strong>Sushi:</strong> Vancouver is known for excellent and affordable sushi, thanks to its large Japanese community and fresh Pacific seafood.</li>
+        <li><strong>Dim Sum:</strong> Some of the best Cantonese dim sum outside Asia, especially in Richmond and Chinatown.</li>
+        <li><strong>Japadog:</strong> Hot dogs with Japanese toppings such as teriyaki, seaweed, and miso, a local street food favorite.</li>
+        <li><strong>Nanaimo Bars:</strong> A no-bake dessert from British Columbia with a crumb base, custard filling, and chocolate top.</li>
+        <li><strong>Poutine:</strong> The Canadian classic of fries, cheese curds, and gravy.</li>
+        <li><strong>Dungeness Crab:</strong> Sweet local crab, a highlight of Pacific Northwest seafood.</li>
+      </ul>
+
+      <hr/>
+      <p>Whether you're cycling the Seawall around Stanley Park, browsing the Granville Island Public Market, crossing the Capilano Suspension Bridge, riding up Grouse Mountain, or enjoying fresh salmon and dim sum, Vancouver offers a rare combination of city life, ocean, and mountains that makes it one of the most livable and beautiful cities in the world.</p>
+
+      `,
+      image: "/images/vancouver.jpg"
     }
 
 ] satisfies ({ region: Region | null } & Record<string, unknown>)[];
