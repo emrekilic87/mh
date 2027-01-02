@@ -146,6 +146,8 @@ export const countryBySlug: Record<string, string> = {
   "discover-chiang-mai": "thailand",
   "discover-muscat": "oman",
   "discover-vancouver": "canada",
+  "discover-kigali": "rwanda",
+  "discover-victoria-falls": "zimbabwe",
 };
 
 const continentByCountry: Record<string, string> = {
@@ -164,7 +166,7 @@ const continentByCountry: Record<string, string> = {
   chile: "south-america", argentina: "south-america", brazil: "south-america", peru: "south-america",
   ecuador: "south-america", uruguay: "south-america", colombia: "south-america",
   tanzania: "africa", "south-africa": "africa", morocco: "africa", tunisia: "africa",
-  senegal: "africa", egypt: "africa", kenya: "africa",
+  senegal: "africa", egypt: "africa", kenya: "africa", rwanda: "africa", zimbabwe: "africa",
   "new-zealand": "oceania", australia: "oceania",
 };
 

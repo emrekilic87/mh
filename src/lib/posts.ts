@@ -7838,6 +7838,123 @@ export const posts = [
 
       `,
       image: "/images/vancouver.jpg"
+    },
+    {
+      slug: "discover-kigali",
+      title: "Kigali",
+      region: "Africa",
+      keywords: "Kigali travel guide, Kigali Rwanda, Land of a Thousand Hills, Kigali Genocide Memorial, Nyamirambo, Kimironko Market, Kimihurura, Mount Kigali, Nyandungu Eco-Park, Rwandan coffee, Things to do in Kigali, Best time to visit Kigali",
+      summary: "Kigali, the capital of Rwanda, spread across green hills in the heart of the country, known for its clean streets, moving memorials, lively markets, contemporary art, excellent coffee, and as the starting point for gorilla trekking trips.",
+      metaDescription: "Kigali travel guide: Kigali Genocide Memorial, Nyamirambo, Kimironko Market, Mount Kigali, Rwandan crafts, coffee, local food and travel tips.",
+      content: `
+      <p><strong>Kigali</strong> is the capital and largest city of Rwanda, located near the center of the country on a series of green hills and valleys at around 1,500 meters above sea level. The city has around 1.7 million inhabitants. It was founded in 1907 by the German colonial administrator Richard Kandt and became the capital when Rwanda gained independence in 1962. In 1994 the city was devastated during the Genocide against the Tutsi, and it has since been rebuilt into one of the cleanest and most orderly capitals in Africa. Kigali is also the main gateway to Volcanoes National Park, famous for its mountain gorillas, and to Akagera National Park in the east. The city is served by Kigali International Airport (KGL), located in the Kanombe area east of the center. The official languages are Kinyarwanda, English, French, and Swahili, with Kinyarwanda spoken by almost everyone. The currency is the Rwandan franc (RWF). The best time to visit is during the drier months, from June to September and from December to February, and temperatures stay mild all year thanks to the altitude.</p>
+
+      <h2>What Are the Most Popular Areas to Visit in Kigali?</h2>
+      <ul>
+        <li><strong>Nyamirambo:</strong> One of the liveliest neighborhoods in the city, known for its Muslim community, colorful streets, tailors, small restaurants, and community walking tours.</li>
+        <li><strong>Kimihurura:</strong> A hillside district with popular restaurants, cafés, bars, and art spaces.</li>
+        <li><strong>Kiyovu:</strong> A leafy, quiet area near the city center with tree-lined streets, hotels, and embassies.</li>
+        <li><strong>Kimironko Market:</strong> A large and busy market selling fresh fruit, fabrics, baskets, and crafts.</li>
+        <li><strong>Kigali Convention Centre:</strong> A modern landmark with a spiral dome inspired by traditional Rwandan royal architecture, lit up in color at night.</li>
+        <li><strong>Kacyiru:</strong> A hilltop district of government offices, hotels, and art galleries, including the Inema Arts Center.</li>
+        <li><strong>Remera:</strong> An energetic area known for its nightlife, local eateries, and the Amahoro Stadium.</li>
+      </ul>
+
+      <h2>What Are the Best Historical and Natural Places to Visit in Kigali?</h2>
+      <ul>
+        <li><strong>Kigali Genocide Memorial:</strong> The resting place of more than 250,000 victims of the 1994 Genocide against the Tutsi, with a deeply moving exhibition and memorial gardens.</li>
+        <li><strong>Kandt House Museum:</strong> The former residence of Richard Kandt, with displays about Rwanda before, during, and after the colonial period.</li>
+        <li><strong>Campaign Against Genocide Museum:</strong> A museum in the parliament building that tells the story of the military campaign that ended the genocide.</li>
+        <li><strong>Rwanda Art Museum:</strong> A collection of contemporary Rwandan art in the former presidential palace in Kanombe.</li>
+        <li><strong>Mount Kigali:</strong> A forested hill on the western side of the city with walking trails, horse riding, and wide views.</li>
+        <li><strong>Nyandungu Eco-Park:</strong> A restored urban wetland with walking and cycling paths, ponds, and rich birdlife.</li>
+        <li><strong>Nyamata Genocide Memorial:</strong> A former church south of Kigali, preserved as a memorial and part of a UNESCO World Heritage listing since 2023.</li>
+      </ul>
+
+      <h2>What Are the Best Products to Buy in Kigali?</h2>
+      <ul>
+        <li><strong>Agaseke Baskets:</strong> Handwoven baskets with pointed lids, a symbol of peace and one of Rwanda's best-known crafts.</li>
+        <li><strong>Imigongo Art:</strong> Geometric paintings made with cow dung and natural colors, a tradition from eastern Rwanda.</li>
+        <li><strong>Rwandan Coffee:</strong> High-quality Arabica beans grown on the country's volcanic hills.</li>
+        <li><strong>Rwandan Tea:</strong> Fragrant black and green teas from highland plantations.</li>
+        <li><strong>Kitenge Fabric:</strong> Bright printed cotton, sold by the piece or sewn into clothes by local tailors.</li>
+        <li><strong>Akabanga:</strong> A very hot Rwandan chili oil sold in small dropper bottles.</li>
+      </ul>
+
+      <h2>What Are the Must-Try Foods in Kigali?</h2>
+      <ul>
+        <li><strong>Brochettes:</strong> Grilled skewers of goat, beef, or fish, usually served with fried bananas or potatoes.</li>
+        <li><strong>Isombe:</strong> Pounded cassava leaves slowly cooked, often with peanut sauce and vegetables.</li>
+        <li><strong>Ubugari:</strong> A thick dough made from cassava or maize flour, eaten with sauces and stews.</li>
+        <li><strong>Akabenz:</strong> Juicy fried or roasted pork, a favorite in local bars.</li>
+        <li><strong>Sambaza:</strong> Small fish from Lake Kivu, fried until crisp and served as a snack.</li>
+        <li><strong>Ibihaza:</strong> Pumpkin cooked with beans, a simple and filling home-style dish.</li>
+        <li><strong>Ikivuguto:</strong> A traditional fermented milk drink, served cold in the city's milk bars.</li>
+      </ul>
+
+      <hr/>
+      <p>Whether you're reflecting at the Kigali Genocide Memorial, exploring the streets of Nyamirambo, shopping for baskets at Kimironko Market, walking on Mount Kigali, or enjoying brochettes and a cup of Rwandan coffee, Kigali offers a thoughtful and welcoming introduction to the Land of a Thousand Hills.</p>
+
+      `,
+      image: "/images/kigali.jpg"
+    },
+    {
+      slug: "discover-victoria-falls",
+      title: "Victoria Falls",
+      region: "Africa",
+      keywords: "Victoria Falls travel guide, Victoria Falls Zimbabwe, Mosi-oa-Tunya, Zambezi River, Victoria Falls Bridge, Victoria Falls National Park, Batoka Gorge, Zambezi National Park, sunset cruise, Things to do in Victoria Falls, Best time to visit Victoria Falls",
+      summary: "Victoria Falls, a small city in western Zimbabwe beside one of the largest waterfalls in the world, known for its rainforest viewpoints, Zambezi River cruises, historic railway bridge, wildlife, and adventure activities.",
+      metaDescription: "Victoria Falls travel guide: the falls and rainforest, Victoria Falls Bridge, Zambezi cruises, wildlife, local crafts, food and travel tips.",
+      content: `
+      <p><strong>Victoria Falls</strong> is a small city in western Zimbabwe, located on the southern bank of the Zambezi River at the border with Zambia, right next to the waterfall that gives it its name. The city has around 35,000 inhabitants. The falls are known locally as Mosi-oa-Tunya, meaning "The Smoke That Thunders", and the Scottish explorer David Livingstone named them after Queen Victoria in 1855. The settlement grew after the railway arrived in 1904 and the bridge over the gorge opened in 1905, and it was granted city status in 2020. The waterfall is about 1,700 meters wide and just over 100 meters high, forming one of the largest curtains of falling water in the world, and it has been a UNESCO World Heritage Site since 1989, shared by Zimbabwe and Zambia. The city is served by Victoria Falls International Airport (VFA), about 20 km to the south. English is widely spoken, along with Ndebele, Shona, Tonga, and Nambya. The US dollar is widely used by visitors, alongside the local currency, Zimbabwe Gold (ZiG), introduced in 2024. The best time to visit depends on your plans: the falls are usually fullest from March to May, while the dry months from July to October bring clearer views and the best wildlife watching.</p>
+
+      <h2>What Are the Most Popular Areas to Visit in Victoria Falls?</h2>
+      <ul>
+        <li><strong>City Center:</strong> A compact and walkable area around Livingstone Way, with cafés, tour offices, and souvenir shops.</li>
+        <li><strong>Elephant's Walk Shopping Village:</strong> A relaxed complex with craft shops, galleries, and places to eat.</li>
+        <li><strong>Victoria Falls Hotel:</strong> A grand hotel opened in 1904, famous for afternoon tea on a terrace facing the bridge and the spray.</li>
+        <li><strong>Zambezi Riverfront:</strong> The calm stretch of river above the falls, where sunset cruises pass hippos, crocodiles, and elephants.</li>
+        <li><strong>Chinotimba:</strong> The city's oldest residential township, with a busy local market and everyday Zimbabwean life.</li>
+        <li><strong>Lookout Cafe:</strong> A clifftop restaurant above the Batoka Gorge with views of the bridge and zipline activities nearby.</li>
+      </ul>
+
+      <h2>What Are the Best Historical and Natural Places to Visit in Victoria Falls?</h2>
+      <ul>
+        <li><strong>Victoria Falls National Park:</strong> The park facing the waterfall, with a trail of viewpoints through a rainforest kept green by the constant spray.</li>
+        <li><strong>Victoria Falls Bridge:</strong> A steel arch bridge from 1905 linking Zimbabwe and Zambia, known for its views and bungee jumping.</li>
+        <li><strong>Devil's Cataract:</strong> The powerful western section of the falls, close to the park entrance and flowing even in the dry season.</li>
+        <li><strong>David Livingstone Statue:</strong> A bronze monument near Devil's Cataract, overlooking the falls.</li>
+        <li><strong>Batoka Gorge:</strong> A deep basalt gorge below the falls, popular for white-water rafting on the Zambezi.</li>
+        <li><strong>Zambezi National Park:</strong> A riverside park just outside the city, home to elephants, buffalo, antelope, and lions.</li>
+        <li><strong>The Big Tree:</strong> A huge old baobab near the river, a short distance from the city center.</li>
+      </ul>
+
+      <h2>What Are the Best Products to Buy in Victoria Falls?</h2>
+      <ul>
+        <li><strong>Shona Stone Sculptures:</strong> Carvings in serpentine and other local stones, Zimbabwe's most celebrated art form.</li>
+        <li><strong>Wood Carvings:</strong> Hand-carved animals, bowls, and masks sold at the open-air craft markets.</li>
+        <li><strong>Woven Baskets:</strong> Patterned baskets made by Tonga and other local weavers.</li>
+        <li><strong>Batik and Printed Textiles:</strong> Hand-painted tablecloths, cushion covers, and wall hangings with African designs.</li>
+        <li><strong>Beaded Jewelry:</strong> Colorful necklaces and bracelets made by local artisans.</li>
+        <li><strong>Old Zimbabwean Banknotes:</strong> Notes from the hyperinflation years, including the famous 100 trillion dollar bill, sold as a curiosity.</li>
+      </ul>
+
+      <h2>What Are the Must-Try Foods in Victoria Falls?</h2>
+      <ul>
+        <li><strong>Sadza:</strong> A thick maize porridge and the staple of Zimbabwean meals, eaten by hand with meat or vegetables.</li>
+        <li><strong>Nyama:</strong> Beef or goat, grilled or slowly stewed, and served with sadza.</li>
+        <li><strong>Zambezi Bream:</strong> A mild freshwater fish, usually grilled or fried whole.</li>
+        <li><strong>Game Meat:</strong> Dishes such as warthog, kudu, and crocodile, offered at many restaurants.</li>
+        <li><strong>Muriwo Unedovi:</strong> Leafy greens cooked in a creamy peanut butter sauce.</li>
+        <li><strong>Mopane Worms:</strong> Dried caterpillars, fried or stewed with tomato, a traditional and protein-rich snack.</li>
+        <li><strong>Maputi:</strong> Crunchy popped maize, a popular street snack across Zimbabwe.</li>
+      </ul>
+
+      <hr/>
+      <p>Whether you're walking through the rainforest in the spray of the falls, crossing the historic bridge, watching elephants on a Zambezi sunset cruise, rafting the Batoka Gorge, or tasting sadza and fresh bream, Victoria Falls offers an unforgettable mix of natural power, wildlife, and adventure in the heart of southern Africa.</p>
+
+      `,
+      image: "/images/victoria-falls.jpg"
     }
 
 ] satisfies ({ region: Region | null } & Record<string, unknown>)[];
